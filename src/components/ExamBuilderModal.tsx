@@ -233,8 +233,12 @@ export default function ExamBuilderModal({ chapters, onStartExam, onClose }: Pro
                   }`}
                 >
                   <div className="min-w-0 flex-1">
-                    <p className="font-bold text-base text-ink leading-tight truncate">
-                      {chapter.chapter_title || `Chương ${chapter.chapter}`}
+                    <p className="text-[11px] font-black uppercase tracking-wider text-primary leading-none">
+                      Chương {chapter.chapter}
+                    </p>
+                    <p className="font-bold text-sm text-ink leading-snug line-clamp-2 mt-1">
+                      {(chapter.chapter_title || '').replace(`Chương ${chapter.chapter}: `, '') ||
+                        `Chương ${chapter.chapter}`}
                     </p>
                     <p className="text-xs font-semibold text-slate mt-1 tabular-nums">
                       Kho: {maxAvailable} câu

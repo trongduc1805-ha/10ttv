@@ -1,797 +1,620 @@
 [
-    {
-        "_id": "6af82acc33e5f4efe635d260",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "medium",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Theo quy định về hồ sơ thành lập công ty quản lý quỹ đầu tư chứng khoán, khi cổ đông sáng lập là pháp nhân góp từ 10% vốn điều lệ đã góp trở lên, tài liệu nào sau đây KHÔNG thuộc danh mục hồ sơ bắt buộc phải nộp kèm?",
-            "options": [
-                "Dự thảo điều lệ công ty đề nghị cấp giấy phép thành lập",
-                "Bản sao báo cáo tài chính năm gần nhất của pháp nhân đó, có xác nhận của tổ chức kiểm toán độc lập",
-                "Bản xác nhận số dư tài khoản ngân hàng của cổ đông sáng lập trong sáu tháng gần nhất",
-                "Giấy chứng nhận đăng ký kinh doanh của pháp nhân tham gia góp vốn thành lập công ty"
-            ]
-        },
-        "correct_index": 2,
-        "explanation": "Hồ sơ bắt buộc gồm báo cáo tài chính năm gần nhất có xác nhận kiểm toán độc lập đối với pháp nhân góp vốn từ 10% trở lên, Giấy chứng nhận đăng ký kinh doanh của pháp nhân, dự thảo điều lệ và phương án hoạt động ba năm đầu. Xác nhận số dư tài khoản ngân hàng không nằm trong danh mục này nên là tài liệu cần loại trừ.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2003:40",
-            "task": "NEUR-TTV_b2003",
-            "pid": "26ab21.693",
-            "quote": "+ Bản sao Báo cáo tài chính năm gần nhất có xác nhận của tổ chức",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
-            "rewrite": {
-                "by": "claude-haiku-5-5",
-                "tier": "ok",
-                "src": "consensus-fix-20261123",
-                "mode": "fix",
-                "at": "2026-11-25T14:38:52.000Z",
-                "score": 2,
-                "old_score": null,
-                "of": "neur-gen-2026-11:NEUR-TTV_b2003:40"
-            }
-        },
-        "created_at": "2026-11-25T14:38:52.000Z",
-        "updated_at": "2026-11-25T14:38:52.000Z"
+  {
+    "_id": "6af82a1879ebb8b0aa047ab7",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Định nghĩa nào sau đây mô tả chính xác nhất bản chất của tín thác đầu tư chứng khoán?",
+      "options": [
+        "Việc nhà đầu tư trực tiếp mua bán chứng khoán trên thị trường mở",
+        "Việc đầu tư tài sản được ủy thác vào chứng khoán theo chỉ dẫn người quản lý",
+        "Việc ngân hàng giám sát tự quyết định đầu tư tài sản ủy thác",
+        "Việc công ty quản lý quỹ tự do đầu tư tài sản của mình vào thị trường"
+      ]
     },
-    {
-        "_id": "6af82ec85c5a0c3c7b4e4352",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "medium",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Trong các nội dung dưới đây, nội dung nào không thuộc phạm vi thông tin mà nhà đầu tư có thể tìm thấy trên bảng tổng kết tài sản của công ty?",
-            "options": [
-                "Vốn chủ sở hữu của công ty.",
-                "Lượng tiền mặt mà công ty đang nắm giữ.",
-                "Tổng tài sản của công ty tại thời điểm lập báo cáo.",
-                "Chi phí phát sinh từ hoạt động sản xuất kinh doanh trong kỳ."
-            ]
-        },
-        "correct_index": 3,
-        "explanation": "Bảng tổng kết tài sản (bảng cân đối kế toán) phản ánh tình hình tài sản, nguồn vốn tại một thời điểm, gồm tổng tài sản, vốn chủ sở hữu và tiền mặt. Chi phí sản xuất kinh doanh thuộc báo cáo kết quả hoạt động kinh doanh chứ không nằm trên bảng này. Ba phương án còn lại đều là các khoản mục có trên bảng tổng kết tài sản.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2020:42",
-            "task": "NEUR-TTV_b2020",
-            "pid": "26ab21.719",
-            "quote": "Nhà đầu tư có thể tìm thấy tất cả các thông tin sau trên Bảng",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
-            "rewrite": {
-                "by": "claude-haiku-5-5",
-                "tier": "ok",
-                "src": "consensus-fix-20261123",
-                "mode": "fix",
-                "at": "2026-11-25T14:38:52.000Z",
-                "score": 2,
-                "old_score": null,
-                "of": "neur-gen-2026-11:NEUR-TTV_b2020:42"
-            }
-        },
-        "created_at": "2026-11-25T14:38:52.000Z",
-        "updated_at": "2026-11-25T14:38:52.000Z"
+    "correct_index": 1,
+    "explanation": "Tín thác đầu tư chứng khoán là quá trình đầu tư tài sản đã được ủy thác vào các chứng khoán cụ thể dưới sự chỉ dẫn của người quản lý. Điều này khác với việc nhà đầu tư tự giao dịch hay ngân hàng tự quyết định đầu tư.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:32",
+      "task": "NEUR-TTV_b2000",
+      "pid": "26ab21.670",
+      "quote": "Tín thác đầu tư chứng khoán là việc đầu tư một tài sản đã được ủy thác của Quỹ đầu tư theo mô hình tín thác",
+      "section": "9.2. Phân loại quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4"
     },
-    {
-        "_id": "6af82a1879ebb8b0aa047ab7",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "hard",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Định nghĩa nào sau đây mô tả chính xác nhất bản chất của tín thác đầu tư chứng khoán?",
-            "options": [
-                "Việc nhà đầu tư trực tiếp mua bán chứng khoán trên thị trường mở",
-                "Việc đầu tư tài sản được ủy thác vào chứng khoán theo chỉ dẫn người quản lý",
-                "Việc ngân hàng giám sát tự quyết định đầu tư tài sản ủy thác",
-                "Việc công ty quản lý quỹ tự do đầu tư tài sản của mình vào thị trường"
-            ]
-        },
-        "correct_index": 1,
-        "explanation": "Tín thác đầu tư chứng khoán là quá trình đầu tư tài sản đã được ủy thác vào các chứng khoán cụ thể dưới sự chỉ dẫn của người quản lý. Điều này khác với việc nhà đầu tư tự giao dịch hay ngân hàng tự quyết định đầu tư.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:32",
-            "task": "NEUR-TTV_b2000",
-            "pid": "26ab21.670",
-            "quote": "Tín thác đầu tư chứng khoán là việc đầu tư một tài sản đã được ủy thác của Quỹ đầu tư theo mô hình tín thác",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4"
-        },
-        "created_at": "2026-11-15T02:15:21.000Z",
-        "updated_at": "2026-11-15T02:15:21.000Z"
+    "created_at": "2026-11-15T02:15:21.000Z",
+    "updated_at": "2026-11-15T02:15:21.000Z"
+  },
+  {
+    "_id": "6af82e5019c525da560eecb3",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Quỹ đầu tư trái phiếu địa phương dài hạn (municipal bond fund) thường huy động vốn để tài trợ cho loại dự án nào sau đây?",
+      "options": [
+        "Đầu tư vào các tòa nhà văn phòng hạng sang phục vụ thương mại.",
+        "Xây dựng các công trình phục vụ cộng đồng địa phương như trường học và bệnh viện.",
+        "Mua lại cổ phần của các doanh nghiệp đang gặp khó khăn tài chính.",
+        "Mở rộng nhà máy sản xuất hàng tiêu dùng phục vụ xuất khẩu."
+      ]
     },
-    {
-        "_id": "6af82a18058166c7ff697c37",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "medium",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Việc quyết định chia tách, hợp nhất hoặc giải thể quỹ đầu tư chứng khoán thuộc thẩm quyền của tổ chức nào?",
-            "options": [
-                "Ủy ban Chứng khoán Nhà nước",
-                "Ngân hàng giám sát",
-                "Công ty quản lý quỹ",
-                "Đại hội nhà đầu tư"
-            ]
-        },
-        "correct_index": 3,
-        "explanation": "Đại hội nhà đầu tư là cơ quan có thẩm quyền quyết định các thay đổi cơ bản về cấu trúc và sự tồn tại của quỹ như chia tách, hợp nhất hay giải thể. Các bên khác như công ty quản lý hay ngân hàng giám sát thực hiện theo sự chỉ đạo và không có quyền tự quyết định các vấn đề này.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:29",
-            "task": "NEUR-TTV_b2000",
-            "pid": "26ab21.690",
-            "quote": "Chia tách, hợp nhất, sáp nhập, giải thể quỹ đầu tư chứng khoán",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4"
-        },
-        "created_at": "2026-11-15T02:15:21.000Z",
-        "updated_at": "2026-11-15T02:15:21.000Z"
+    "correct_index": 1,
+    "explanation": "Các quỹ này đầu tư vào trái phiếu do chính quyền địa phương phát hành để cung cấp vốn cho công trình địa phương như trường học, bệnh viện và cầu đường. Các phương án còn lại mô tả mục tiêu của những loại quỹ hoặc hoạt động đầu tư khác, không phải công trình công cộng do địa phương quản lý.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2018:25",
+      "task": "NEUR-TTV_b2018",
+      "pid": "26ab21.665",
+      "quote": "này đầu tư vào các trái phiếu do chính quyền địa phương phát hành nhằm",
+      "section": "9.2. Phân loại quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+      "rewrite": {
+        "by": "claude-haiku-5-5",
+        "tier": "good",
+        "src": "consensus-fix-20261123",
+        "mode": "fix",
+        "at": "2026-11-25T14:38:52.000Z",
+        "score": 4,
+        "old_score": null,
+        "of": "neur-gen-2026-11:NEUR-TTV_b2018:25"
+      }
     },
-    {
-        "_id": "6af82a186ee6bab15b2b5400",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "easy",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Việc quyết định thay đổi chính sách đầu tư và phương án phân phối lợi nhuận của quỹ thuộc thẩm quyền của tổ chức nào?",
-            "options": [
-                "Công ty quản lý quỹ",
-                "Tổ chức kiểm toán",
-                "Ngân hàng giám sát",
-                "Đại hội nhà đầu tư"
-            ]
-        },
-        "correct_index": 3,
-        "explanation": "Đại hội nhà đầu tư là cơ quan đại diện cho các chủ sở hữu chứng chỉ quỹ, có quyền quyết định các thay đổi cơ bản trong chính sách đầu tư và phân phối lợi nhuận. Công ty quản lý quỹ thực hiện theo chỉ dẫn và không có quyền tự ý thay đổi các chính sách này.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:31",
-            "task": "NEUR-TTV_b2000",
-            "pid": "26ab21.690",
-            "quote": "Quyết định các thay đổi cơ bản trong chính sách đầu tư, phương án phân phối lợi nhuận",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4"
-        },
-        "created_at": "2026-11-15T02:15:21.000Z",
-        "updated_at": "2026-11-15T02:15:21.000Z"
+    "created_at": "2026-11-25T14:38:52.000Z",
+    "updated_at": "2026-11-25T14:38:52.000Z"
+  },
+  {
+    "_id": "6af82acc33e5f4efe635d260",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo quy định về hồ sơ thành lập công ty quản lý quỹ đầu tư chứng khoán, khi cổ đông sáng lập là pháp nhân góp từ 10% vốn điều lệ đã góp trở lên, tài liệu nào sau đây KHÔNG thuộc danh mục hồ sơ bắt buộc phải nộp kèm?",
+      "options": [
+        "Dự thảo điều lệ công ty đề nghị cấp giấy phép thành lập",
+        "Bản sao báo cáo tài chính năm gần nhất của pháp nhân đó, có xác nhận của tổ chức kiểm toán độc lập",
+        "Bản xác nhận số dư tài khoản ngân hàng của cổ đông sáng lập trong sáu tháng gần nhất",
+        "Giấy chứng nhận đăng ký kinh doanh của pháp nhân tham gia góp vốn thành lập công ty"
+      ]
     },
-    {
-        "_id": "6af82a18b8feb27c2d3fc06f",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "medium",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Trong các quyền hạn của Đại hội nhà đầu tư quỹ đầu tư chứng khoán, việc thông qua báo cáo tài chính hàng năm thuộc về trách nhiệm của tổ chức nào?",
-            "options": [
-                "Đại hội nhà đầu tư quỹ đầu tư chứng khoán",
-                "Ngân hàng giám sát quỹ đầu tư chứng khoán",
-                "Ban đại diện quỹ đầu tư chứng khoán",
-                "Công ty quản lý quỹ đầu tư chứng khoán"
-            ]
-        },
-        "correct_index": 0,
-        "explanation": "Đại hội nhà đầu tư là cơ quan có thẩm quyền thông qua các báo cáo tài chính và hoạt động hàng năm của quỹ. Các tổ chức như công ty quản lý, ngân hàng giám sát hay ban đại diện có chức năng vận hành và giám sát nhưng không có quyền thông qua báo cáo cuối cùng.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:37",
-            "task": "NEUR-TTV_b2000",
-            "pid": "26ab21.690",
-            "quote": "Thông qua các báo cáo về tình hình tài chính, tài sản và hoạt động hàng năm của quỹ đầu tư chứng khoán",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4"
-        },
-        "created_at": "2026-11-15T02:15:21.000Z",
-        "updated_at": "2026-11-15T02:15:21.000Z"
+    "correct_index": 2,
+    "explanation": "Hồ sơ bắt buộc gồm báo cáo tài chính năm gần nhất có xác nhận kiểm toán độc lập đối với pháp nhân góp vốn từ 10% trở lên, Giấy chứng nhận đăng ký kinh doanh của pháp nhân, dự thảo điều lệ và phương án hoạt động ba năm đầu. Xác nhận số dư tài khoản ngân hàng không nằm trong danh mục này nên là tài liệu cần loại trừ.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2003:40",
+      "task": "NEUR-TTV_b2003",
+      "pid": "26ab21.693",
+      "quote": "+ Bản sao Báo cáo tài chính năm gần nhất có xác nhận của tổ chức",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+      "rewrite": {
+        "by": "claude-haiku-5-5",
+        "tier": "ok",
+        "src": "consensus-fix-20261123",
+        "mode": "fix",
+        "at": "2026-11-25T14:38:52.000Z",
+        "score": 2,
+        "old_score": null,
+        "of": "neur-gen-2026-11:NEUR-TTV_b2003:40"
+      }
     },
-    {
-        "_id": "6af82e5019c525da560eecb3",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "easy",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Quỹ đầu tư trái phiếu địa phương dài hạn (municipal bond fund) thường huy động vốn để tài trợ cho loại dự án nào sau đây?",
-            "options": [
-                "Đầu tư vào các tòa nhà văn phòng hạng sang phục vụ thương mại.",
-                "Xây dựng các công trình phục vụ cộng đồng địa phương như trường học và bệnh viện.",
-                "Mua lại cổ phần của các doanh nghiệp đang gặp khó khăn tài chính.",
-                "Mở rộng nhà máy sản xuất hàng tiêu dùng phục vụ xuất khẩu."
-            ]
-        },
-        "correct_index": 1,
-        "explanation": "Các quỹ này đầu tư vào trái phiếu do chính quyền địa phương phát hành để cung cấp vốn cho công trình địa phương như trường học, bệnh viện và cầu đường. Các phương án còn lại mô tả mục tiêu của những loại quỹ hoặc hoạt động đầu tư khác, không phải công trình công cộng do địa phương quản lý.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2018:25",
-            "task": "NEUR-TTV_b2018",
-            "pid": "26ab21.665",
-            "quote": "này đầu tư vào các trái phiếu do chính quyền địa phương phát hành nhằm",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
-            "rewrite": {
-                "by": "claude-haiku-5-5",
-                "tier": "good",
-                "src": "consensus-fix-20261123",
-                "mode": "fix",
-                "at": "2026-11-25T14:38:52.000Z",
-                "score": 4,
-                "old_score": null,
-                "of": "neur-gen-2026-11:NEUR-TTV_b2018:25"
-            }
-        },
-        "created_at": "2026-11-25T14:38:52.000Z",
-        "updated_at": "2026-11-25T14:38:52.000Z"
+    "created_at": "2026-11-25T14:38:52.000Z",
+    "updated_at": "2026-11-25T14:38:52.000Z"
+  },
+  {
+    "_id": "6af82a18058166c7ff697c37",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Việc quyết định chia tách, hợp nhất hoặc giải thể quỹ đầu tư chứng khoán thuộc thẩm quyền của tổ chức nào?",
+      "options": [
+        "Ủy ban Chứng khoán Nhà nước",
+        "Ngân hàng giám sát",
+        "Công ty quản lý quỹ",
+        "Đại hội nhà đầu tư"
+      ]
     },
-    {
-        "_id": "6af82c34008b395870ff90d2",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "medium",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Chứng quyền (warrant) khác với quyền chọn mua (call option) ở điểm nào?",
-            "options": [
-                "Chứng quyền và quyền chọn mua giống hệt nhau về số lượng cổ phiếu lưu hành sau khi thực hiện",
-                "Chứng quyền và quyền chọn mua đều do cùng một loại chủ thể phát hành là công ty cổ phần",
-                "Chứng quyền luôn có giá thực hiện thấp hơn giá thị trường hiện hành tại mọi thời điểm",
-                "Chứng quyền khi được thực hiện làm tăng số chứng khoán cơ sở đang lưu hành, còn quyền chọn mua thì không làm thay đổi số lượng này"
-            ]
-        },
-        "correct_index": 3,
-        "explanation": "Khi chứng quyền được thực hiện, công ty phát hành thêm chứng khoán cơ sở nên số lượng đang lưu hành tăng; quyền chọn mua chỉ là thỏa thuận giữa các bên nên không làm thay đổi số lượng này. Các phương án còn lại hoặc sai về chủ thể phát hành, hoặc gán một đặc điểm không đúng cho cả hai công cụ.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2009:65",
-            "task": "NEUR-TTV_b2009",
-            "pid": "26ab21.721",
-            "quote": "Chứng quyền (warrant) khác quyền chọn mua (call option) ở",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
-            "rewrite": {
-                "by": "claude-haiku-5-5",
-                "tier": "ok",
-                "src": "consensus-fix-20261123",
-                "mode": "fix",
-                "at": "2026-11-25T14:38:52.000Z",
-                "score": 2,
-                "old_score": null,
-                "of": "neur-gen-2026-11:NEUR-TTV_b2009:65"
-            }
-        },
-        "created_at": "2026-11-25T14:38:52.000Z",
-        "updated_at": "2026-11-25T14:38:52.000Z"
+    "correct_index": 3,
+    "explanation": "Đại hội nhà đầu tư là cơ quan có thẩm quyền quyết định các thay đổi cơ bản về cấu trúc và sự tồn tại của quỹ như chia tách, hợp nhất hay giải thể. Các bên khác như công ty quản lý hay ngân hàng giám sát thực hiện theo sự chỉ đạo và không có quyền tự quyết định các vấn đề này.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:29",
+      "task": "NEUR-TTV_b2000",
+      "pid": "26ab21.690",
+      "quote": "Chia tách, hợp nhất, sáp nhập, giải thể quỹ đầu tư chứng khoán",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4"
     },
-    {
-        "_id": "6af82a18a95094bd089bed0c",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "medium",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Trong quá trình hoạt động, một quỹ đầu tư chứng khoán cần điều chỉnh lại mục tiêu đầu tư và phương án phân phối lợi nhuận để phù hợp với biến động thị trường. Ai là cơ quan có thẩm quyền duy nhất để phê duyệt những thay đổi cơ bản này?",
-            "options": [
-                "Ngân hàng giám sát quỹ",
-                "Ủy ban Chứng khoán Nhà nước",
-                "Đại hội nhà đầu tư của quỹ",
-                "Công ty quản lý quỹ độc lập"
-            ]
-        },
-        "correct_index": 2,
-        "explanation": "Đại hội nhà đầu tư là cơ quan có thẩm quyền quyết định các thay đổi cơ bản như chính sách đầu tư, mục tiêu và phương án phân phối lợi nhuận của quỹ. Công ty quản lý quỹ chỉ thực hiện theo quyết định đã được phê duyệt và không có quyền tự ý thay đổi các yếu tố cốt lõi này. Ngân hàng giám sát và cơ quan quản lý nhà nước có vai trò giám sát và cấp phép nhưng không trực tiếp quyết định các nội dung nội bộ mang tính chiến lược của quỹ.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:8",
-            "task": "NEUR-TTV_b2000",
-            "pid": "26ab21.690",
-            "quote": "Quyết định các thay đổi cơ bản trong chính sách đầu tư, phương án phân phối lợi nhuận, mục tiêu đầu tư của quỹ đầu tư chứng khoán và giải thể quỹ đầu tư chứng khoán.",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4"
-        },
-        "created_at": "2026-11-15T02:15:21.000Z",
-        "updated_at": "2026-11-15T02:15:21.000Z"
+    "created_at": "2026-11-15T02:15:21.000Z",
+    "updated_at": "2026-11-15T02:15:21.000Z"
+  },
+  {
+    "_id": "6af82a186ee6bab15b2b5400",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Việc quyết định thay đổi chính sách đầu tư và phương án phân phối lợi nhuận của quỹ thuộc thẩm quyền của tổ chức nào?",
+      "options": [
+        "Công ty quản lý quỹ",
+        "Tổ chức kiểm toán",
+        "Ngân hàng giám sát",
+        "Đại hội nhà đầu tư"
+      ]
     },
-    {
-        "_id": "6af82a54b18709ce7e025ce4",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "easy",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Loại chứng khoán nào sau đây đại diện cho quyền sở hữu vốn tại một công ty cổ phần?",
-            "options": [
-                "Trái phiếu đầu tư, được phát hành để huy động nguồn vốn vay dài hạn",
-                "Đặc quyền dài hạn mua cổ phiếu, cho phép mua cổ phiếu theo giá định trước",
-                "Cổ phiếu phổ thông, thể hiện phần góp vốn và quyền biểu quyết của cổ đông",
-                "Trái phiếu công ty, thể hiện quan hệ cho vay đối với doanh nghiệp"
-            ]
-        },
-        "correct_index": 2,
-        "explanation": "Cổ phiếu phổ thông là chứng khoán đại diện cho phần vốn góp và quyền sở hữu của cổ đông trong công ty cổ phần. Trái phiếu công ty thể hiện quan hệ chủ nợ, còn trái phiếu đầu tư là công cụ vay nợ dài hạn. Đặc quyền mua cổ phiếu chỉ là quyền chọn mua, chưa phải quyền sở hữu vốn.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2001:49",
-            "task": "NEUR-TTV_b2001",
-            "pid": "26ab21.725",
-            "quote": "Loại chứng khoán nào sau đây đại diện cho quyền sở hữu vốn tại",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
-            "rewrite": {
-                "by": "claude-haiku-5-5",
-                "tier": "good",
-                "src": "consensus-fix-20261123",
-                "mode": "fix",
-                "at": "2026-11-25T14:38:52.000Z",
-                "score": 4,
-                "old_score": null,
-                "of": "neur-gen-2026-11:NEUR-TTV_b2001:49"
-            }
-        },
-        "created_at": "2026-11-25T14:38:52.000Z",
-        "updated_at": "2026-11-25T14:38:52.000Z"
+    "correct_index": 3,
+    "explanation": "Đại hội nhà đầu tư là cơ quan đại diện cho các chủ sở hữu chứng chỉ quỹ, có quyền quyết định các thay đổi cơ bản trong chính sách đầu tư và phân phối lợi nhuận. Công ty quản lý quỹ thực hiện theo chỉ dẫn và không có quyền tự ý thay đổi các chính sách này.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:31",
+      "task": "NEUR-TTV_b2000",
+      "pid": "26ab21.690",
+      "quote": "Quyết định các thay đổi cơ bản trong chính sách đầu tư, phương án phân phối lợi nhuận",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4"
     },
-    {
-        "_id": "6af91478d4777c2d8f09c056",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "medium",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Theo quy định về thẩm quyền của Đại hội nhà đầu tư quỹ đầu tư chứng khoán, nhận định nào sau đây là không chính xác?",
-            "options": [
-                "Đại hội có quyền yêu cầu công ty quản lý quỹ trình sổ sách hoặc giấy tờ giao dịch tại phiên họp",
-                "Đại hội có quyền quyết định việc thay đổi công ty quản lý quỹ và ngân hàng giám sát",
-                "Đại hội có quyền thông qua các báo cáo về tình hình tài chính và hoạt động hàng năm của quỹ",
-                "Đại hội có quyền trực tiếp xử lý vi phạm của công ty quản lý quỹ và ngân hàng giám sát gây tổn thất cho quỹ"
-            ]
-        },
-        "correct_index": 3,
-        "explanation": "Đại hội nhà đầu tư quyết định các vấn đề lớn như thông qua báo cáo, yêu cầu trình sổ sách và thay đổi công ty quản lý quỹ hay ngân hàng giám sát. Việc xem xét và xử lý vi phạm gây tổn thất cho quỹ thuộc phạm vi thẩm quyền được nêu riêng trong quy định, không phải là quyền trực tiếp xử lý của Đại hội. Ba phương án còn lại đều phản ánh đúng thẩm quyền của Đại hội.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b3000:16",
-            "task": "NEUR-TTV_b3000",
-            "pid": "26ab21.690",
-            "quote": "+ Xem xét và xử lý vi phạm của công ty quản lý quỹ đầu tư chứng",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
-            "rewrite": {
-                "by": "claude-haiku-5-5",
-                "tier": "ok",
-                "src": "consensus-fix-20261123",
-                "mode": "fix",
-                "at": "2026-11-25T14:38:52.000Z",
-                "score": 2,
-                "old_score": null,
-                "of": "neur-gen-2026-11:NEUR-TTV_b3000:16"
-            }
-        },
-        "created_at": "2026-11-25T14:38:52.000Z",
-        "updated_at": "2026-11-25T14:38:52.000Z"
+    "created_at": "2026-11-15T02:15:21.000Z",
+    "updated_at": "2026-11-15T02:15:21.000Z"
+  },
+  {
+    "_id": "6af82a18b8feb27c2d3fc06f",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trong các quyền hạn của Đại hội nhà đầu tư quỹ đầu tư chứng khoán, việc thông qua báo cáo tài chính hàng năm thuộc về trách nhiệm của tổ chức nào?",
+      "options": [
+        "Đại hội nhà đầu tư quỹ đầu tư chứng khoán",
+        "Ngân hàng giám sát quỹ đầu tư chứng khoán",
+        "Ban đại diện quỹ đầu tư chứng khoán",
+        "Công ty quản lý quỹ đầu tư chứng khoán"
+      ]
     },
-    {
-        "_id": "6af82a1894c64997a66eaa78",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "medium",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Khi nào thì Đại hội nhà đầu tư quỹ đầu tư chứng khoán có quyền ra quyết định sửa đổi Điều lệ quỹ và hợp đồng giám sát?",
-            "options": [
-                "Khi có sự thay đổi cơ bản trong chính sách đầu tư của quỹ.",
-                "Khi thị trường chứng khoán có biến động lớn về giá cả.",
-                "Khi công ty quản lý quỹ đề xuất thay đổi nhân sự kế toán.",
-                "Khi ngân hàng giám sát yêu cầu thay đổi phương thức thanh toán."
-            ]
-        },
-        "correct_index": 0,
-        "explanation": "Đại hội nhà đầu tư có quyền quyết định sửa đổi Điều lệ và hợp đồng giám sát, đặc biệt khi có các thay đổi cơ bản trong chính sách đầu tư hoặc mục tiêu đầu tư của quỹ. Các tình huống thay đổi nhân sự, phương thức thanh toán, biến động thị trường hay yêu cầu báo cáo không phải là điều kiện trực tiếp để Đại hội thực hiện quyền sửa đổi Điều lệ theo quy định.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:55",
-            "task": "NEUR-TTV_b2000",
-            "pid": "26ab21.690",
-            "quote": "Quyết định sửa đổi, bổ sung Điều lệ quỹ đầu tư chứng khoán, hợp đồng giám sát, quyết định việc niêm yết chứng chỉ quỹ đầu tư của quỹ đầu tư dạng đóng.",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4"
-        },
-        "created_at": "2026-11-15T02:15:21.000Z",
-        "updated_at": "2026-11-15T02:15:21.000Z"
+    "correct_index": 0,
+    "explanation": "Đại hội nhà đầu tư là cơ quan có thẩm quyền thông qua các báo cáo tài chính và hoạt động hàng năm của quỹ. Các tổ chức như công ty quản lý, ngân hàng giám sát hay ban đại diện có chức năng vận hành và giám sát nhưng không có quyền thông qua báo cáo cuối cùng.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:37",
+      "task": "NEUR-TTV_b2000",
+      "pid": "26ab21.690",
+      "quote": "Thông qua các báo cáo về tình hình tài chính, tài sản và hoạt động hàng năm của quỹ đầu tư chứng khoán",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4"
     },
-    {
-        "_id": "6af82a18a36c070876941fc2",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "medium",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Một quỹ đầu tư chứng khoán dạng đóng đang hoạt động gặp sự cố về năng lực quản lý của đơn vị hiện tại và muốn thay đổi ngân hàng giám sát. Hội nghị nhà đầu tư của quỹ này có thể thực hiện hành động nào sau đây để giải quyết vấn đề?",
-            "options": [
-                "Tự động chuyển đổi sang dạng quỹ mở mà không cần phê duyệt",
-                "Yêu cầu kiểm toán viên thay đổi đơn vị kiểm toán độc lập",
-                "Chỉ định lại thành viên ban đại diện quỹ theo ý muốn cá nhân",
-                "Thay đổi công ty quản lý quỹ và ngân hàng giám sát"
-            ]
-        },
-        "correct_index": 3,
-        "explanation": "Đại hội nhà đầu tư có thẩm quyền quyết định việc thay đổi công ty quản lý quỹ và ngân hàng giám sát khi cần thiết để bảo vệ quyền lợi của nhà đầu tư. Các phương án còn lại liên quan đến quyền hạn của kiểm toán viên, thay đổi loại hình quỹ hoặc bổ nhiệm nhân sự nội bộ, không thuộc thẩm quyền quyết định trực tiếp của đại hội trong tình huống này. Việc thay đổi công ty quản lý và ngân hàng giám sát là quyền lực cốt lõi của đại hội nhà đầu tư.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:7",
-            "task": "NEUR-TTV_b2000",
-            "pid": "26ab21.690",
-            "quote": "Quyết định thay đổi công ty quản lý quỹ đầu tư chứng khoán, ngân hàng giám sát.",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4"
-        },
-        "created_at": "2026-11-15T02:15:21.000Z",
-        "updated_at": "2026-11-15T02:15:21.000Z"
+    "created_at": "2026-11-15T02:15:21.000Z",
+    "updated_at": "2026-11-15T02:15:21.000Z"
+  },
+  {
+    "_id": "6af82a18a95094bd089bed0c",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trong quá trình hoạt động, một quỹ đầu tư chứng khoán cần điều chỉnh lại mục tiêu đầu tư và phương án phân phối lợi nhuận để phù hợp với biến động thị trường. Ai là cơ quan có thẩm quyền duy nhất để phê duyệt những thay đổi cơ bản này?",
+      "options": [
+        "Ngân hàng giám sát quỹ",
+        "Ủy ban Chứng khoán Nhà nước",
+        "Đại hội nhà đầu tư của quỹ",
+        "Công ty quản lý quỹ độc lập"
+      ]
     },
-    {
-        "_id": "6af82a1862f93a5f00186f54",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "medium",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Một quỹ đầu tư chứng khoán dạng đóng đang hoạt động muốn thay đổi điều lệ hoạt động và hợp đồng giám sát. Theo quy định, quyết định này cần được thông qua bởi cơ quan nào?",
-            "options": [
-                "Đại hội nhà đầu tư",
-                "Sở Giao dịch Chứng khoán",
-                "Ngân hàng giám sát",
-                "Công ty quản lý quỹ"
-            ]
-        },
-        "correct_index": 0,
-        "explanation": "Đại hội nhà đầu tư là cơ quan có thẩm quyền quyết định việc sửa đổi, bổ sung điều lệ quỹ và hợp đồng giám sát. Công ty quản lý quỹ, ngân hàng giám sát hay Sở Giao dịch không có quyền ra quyết định thay đổi các văn bản pháp lý cốt lõi của quỹ.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:60",
-            "task": "NEUR-TTV_b2000",
-            "pid": "26ab21.690",
-            "quote": "Quyết định sửa đổi, bổ sung Điều lệ quỹ đầu tư chứng khoán, hợp đồng giám sát, quyết định việc niêm yết chứng chỉ quỹ đầu tư của quỹ đầu tư dạng đóng.",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4"
-        },
-        "created_at": "2026-11-15T02:15:21.000Z",
-        "updated_at": "2026-11-15T02:15:21.000Z"
+    "correct_index": 2,
+    "explanation": "Đại hội nhà đầu tư là cơ quan có thẩm quyền quyết định các thay đổi cơ bản như chính sách đầu tư, mục tiêu và phương án phân phối lợi nhuận của quỹ. Công ty quản lý quỹ chỉ thực hiện theo quyết định đã được phê duyệt và không có quyền tự ý thay đổi các yếu tố cốt lõi này. Ngân hàng giám sát và cơ quan quản lý nhà nước có vai trò giám sát và cấp phép nhưng không trực tiếp quyết định các nội dung nội bộ mang tính chiến lược của quỹ.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:8",
+      "task": "NEUR-TTV_b2000",
+      "pid": "26ab21.690",
+      "quote": "Quyết định các thay đổi cơ bản trong chính sách đầu tư, phương án phân phối lợi nhuận, mục tiêu đầu tư của quỹ đầu tư chứng khoán và giải thể quỹ đầu tư chứng khoán.",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4"
     },
-    {
-        "_id": "6af82a18b06f3ae8eae536c5",
-        "set_id": null,
-        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-        "book_id": [
-            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-        ],
-        "subject_id": "6af653007e76483df139f490",
-        "chapter_id": "chuong_9",
-        "level": "hard",
-        "bloom_level": null,
-        "difficulty": 0,
-        "question_type": "mcq_single",
-        "content": {
-            "image": null,
-            "code": null,
-            "question": "Trong quy trình quản trị quỹ đầu tư chứng khoán, ai là cơ quan có thẩm quyền ra quyết định thay thế công ty quản lý quỹ hiện tại và ngân hàng giám sát đang hoạt động?",
-            "options": [
-                "Hội đồng quản trị công ty quản lý quỹ",
-                "Đại hội nhà đầu tư",
-                "Cơ quan đăng ký giao dịch chứng khoán",
-                "Ban kiểm soát quỹ"
-            ]
-        },
-        "correct_index": 1,
-        "explanation": "Đại hội nhà đầu tư là cơ quan có thẩm quyền quyết định việc thay đổi công ty quản lý quỹ và ngân hàng giám sát. Hội đồng quản trị, Ban kiểm soát hay cơ quan đăng ký giao dịch không có quyền ra quyết định thay thế các đơn vị này theo quy định của điều lệ quỹ.",
-        "approved": true,
-        "approved_by": null,
-        "approved_at": null,
-        "source": "ai-generated",
-        "is_visible_for_practice": true,
-        "status": "published",
-        "lang": "vi",
-        "deleted_at": null,
-        "created_via_api_client": null,
-        "external_id": null,
-        "tags": [],
-        "gen_tag": "neur-gen-2026-11",
-        "metadata": {
-            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:58",
-            "task": "NEUR-TTV_b2000",
-            "pid": "26ab21.690",
-            "quote": "Quyết định thay đổi công ty quản lý quỹ đầu tư chứng khoán, ngân hàng giám sát.",
-            "section": "9.4. ĐỊNH GIÁ CHỨNG CHỈ ĐẦU TƯ VÀ ĐÁNH GIÁ",
-            "generator": "qwen3.5-35b-a3b-int4"
-        },
-        "created_at": "2026-11-15T02:15:21.000Z",
-        "updated_at": "2026-11-15T02:15:21.000Z"
-    }
+    "created_at": "2026-11-15T02:15:21.000Z",
+    "updated_at": "2026-11-15T02:15:21.000Z"
+  },
+  {
+    "_id": "6af91478d4777c2d8f09c056",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo quy định về thẩm quyền của Đại hội nhà đầu tư quỹ đầu tư chứng khoán, nhận định nào sau đây là không chính xác?",
+      "options": [
+        "Đại hội có quyền yêu cầu công ty quản lý quỹ trình sổ sách hoặc giấy tờ giao dịch tại phiên họp",
+        "Đại hội có quyền quyết định việc thay đổi công ty quản lý quỹ và ngân hàng giám sát",
+        "Đại hội có quyền thông qua các báo cáo về tình hình tài chính và hoạt động hàng năm của quỹ",
+        "Đại hội có quyền trực tiếp xử lý vi phạm của công ty quản lý quỹ và ngân hàng giám sát gây tổn thất cho quỹ"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Đại hội nhà đầu tư quyết định các vấn đề lớn như thông qua báo cáo, yêu cầu trình sổ sách và thay đổi công ty quản lý quỹ hay ngân hàng giám sát. Việc xem xét và xử lý vi phạm gây tổn thất cho quỹ thuộc phạm vi thẩm quyền được nêu riêng trong quy định, không phải là quyền trực tiếp xử lý của Đại hội. Ba phương án còn lại đều phản ánh đúng thẩm quyền của Đại hội.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b3000:16",
+      "task": "NEUR-TTV_b3000",
+      "pid": "26ab21.690",
+      "quote": "+ Xem xét và xử lý vi phạm của công ty quản lý quỹ đầu tư chứng",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+      "rewrite": {
+        "by": "claude-haiku-5-5",
+        "tier": "ok",
+        "src": "consensus-fix-20261123",
+        "mode": "fix",
+        "at": "2026-11-25T14:38:52.000Z",
+        "score": 2,
+        "old_score": null,
+        "of": "neur-gen-2026-11:NEUR-TTV_b3000:16"
+      }
+    },
+    "created_at": "2026-11-25T14:38:52.000Z",
+    "updated_at": "2026-11-25T14:38:52.000Z"
+  },
+  {
+    "_id": "6af82a1894c64997a66eaa78",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Khi nào thì Đại hội nhà đầu tư quỹ đầu tư chứng khoán có quyền ra quyết định sửa đổi Điều lệ quỹ và hợp đồng giám sát?",
+      "options": [
+        "Khi có sự thay đổi cơ bản trong chính sách đầu tư của quỹ.",
+        "Khi thị trường chứng khoán có biến động lớn về giá cả.",
+        "Khi công ty quản lý quỹ đề xuất thay đổi nhân sự kế toán.",
+        "Khi ngân hàng giám sát yêu cầu thay đổi phương thức thanh toán."
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Đại hội nhà đầu tư có quyền quyết định sửa đổi Điều lệ và hợp đồng giám sát, đặc biệt khi có các thay đổi cơ bản trong chính sách đầu tư hoặc mục tiêu đầu tư của quỹ. Các tình huống thay đổi nhân sự, phương thức thanh toán, biến động thị trường hay yêu cầu báo cáo không phải là điều kiện trực tiếp để Đại hội thực hiện quyền sửa đổi Điều lệ theo quy định.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:55",
+      "task": "NEUR-TTV_b2000",
+      "pid": "26ab21.690",
+      "quote": "Quyết định sửa đổi, bổ sung Điều lệ quỹ đầu tư chứng khoán, hợp đồng giám sát, quyết định việc niêm yết chứng chỉ quỹ đầu tư của quỹ đầu tư dạng đóng.",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4"
+    },
+    "created_at": "2026-11-15T02:15:21.000Z",
+    "updated_at": "2026-11-15T02:15:21.000Z"
+  },
+  {
+    "_id": "6af82a18a36c070876941fc2",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Một quỹ đầu tư chứng khoán dạng đóng đang hoạt động gặp sự cố về năng lực quản lý của đơn vị hiện tại và muốn thay đổi ngân hàng giám sát. Hội nghị nhà đầu tư của quỹ này có thể thực hiện hành động nào sau đây để giải quyết vấn đề?",
+      "options": [
+        "Tự động chuyển đổi sang dạng quỹ mở mà không cần phê duyệt",
+        "Yêu cầu kiểm toán viên thay đổi đơn vị kiểm toán độc lập",
+        "Chỉ định lại thành viên ban đại diện quỹ theo ý muốn cá nhân",
+        "Thay đổi công ty quản lý quỹ và ngân hàng giám sát"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Đại hội nhà đầu tư có thẩm quyền quyết định việc thay đổi công ty quản lý quỹ và ngân hàng giám sát khi cần thiết để bảo vệ quyền lợi của nhà đầu tư. Các phương án còn lại liên quan đến quyền hạn của kiểm toán viên, thay đổi loại hình quỹ hoặc bổ nhiệm nhân sự nội bộ, không thuộc thẩm quyền quyết định trực tiếp của đại hội trong tình huống này. Việc thay đổi công ty quản lý và ngân hàng giám sát là quyền lực cốt lõi của đại hội nhà đầu tư.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:7",
+      "task": "NEUR-TTV_b2000",
+      "pid": "26ab21.690",
+      "quote": "Quyết định thay đổi công ty quản lý quỹ đầu tư chứng khoán, ngân hàng giám sát.",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4"
+    },
+    "created_at": "2026-11-15T02:15:21.000Z",
+    "updated_at": "2026-11-15T02:15:21.000Z"
+  },
+  {
+    "_id": "6af82a1862f93a5f00186f54",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Một quỹ đầu tư chứng khoán dạng đóng đang hoạt động muốn thay đổi điều lệ hoạt động và hợp đồng giám sát. Theo quy định, quyết định này cần được thông qua bởi cơ quan nào?",
+      "options": [
+        "Đại hội nhà đầu tư",
+        "Sở Giao dịch Chứng khoán",
+        "Ngân hàng giám sát",
+        "Công ty quản lý quỹ"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Đại hội nhà đầu tư là cơ quan có thẩm quyền quyết định việc sửa đổi, bổ sung điều lệ quỹ và hợp đồng giám sát. Công ty quản lý quỹ, ngân hàng giám sát hay Sở Giao dịch không có quyền ra quyết định thay đổi các văn bản pháp lý cốt lõi của quỹ.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:60",
+      "task": "NEUR-TTV_b2000",
+      "pid": "26ab21.690",
+      "quote": "Quyết định sửa đổi, bổ sung Điều lệ quỹ đầu tư chứng khoán, hợp đồng giám sát, quyết định việc niêm yết chứng chỉ quỹ đầu tư của quỹ đầu tư dạng đóng.",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4"
+    },
+    "created_at": "2026-11-15T02:15:21.000Z",
+    "updated_at": "2026-11-15T02:15:21.000Z"
+  },
+  {
+    "_id": "6af82a18b06f3ae8eae536c5",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trong quy trình quản trị quỹ đầu tư chứng khoán, ai là cơ quan có thẩm quyền ra quyết định thay thế công ty quản lý quỹ hiện tại và ngân hàng giám sát đang hoạt động?",
+      "options": [
+        "Hội đồng quản trị công ty quản lý quỹ",
+        "Đại hội nhà đầu tư",
+        "Cơ quan đăng ký giao dịch chứng khoán",
+        "Ban kiểm soát quỹ"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Đại hội nhà đầu tư là cơ quan có thẩm quyền quyết định việc thay đổi công ty quản lý quỹ và ngân hàng giám sát. Hội đồng quản trị, Ban kiểm soát hay cơ quan đăng ký giao dịch không có quyền ra quyết định thay thế các đơn vị này theo quy định của điều lệ quỹ.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:58",
+      "task": "NEUR-TTV_b2000",
+      "pid": "26ab21.690",
+      "quote": "Quyết định thay đổi công ty quản lý quỹ đầu tư chứng khoán, ngân hàng giám sát.",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4"
+    },
+    "created_at": "2026-11-15T02:15:21.000Z",
+    "updated_at": "2026-11-15T02:15:21.000Z"
+  }
 ]

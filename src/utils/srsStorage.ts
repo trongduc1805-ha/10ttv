@@ -66,12 +66,41 @@ export interface SrsStats {
   priorityCount: number;
 }
 
+export function normalizeQuestionUid(uid: string): string {
+  const legacyMatch = /^\d+_([a-f0-9]{16,})_\d+$/i.exec(uid);
+  return legacyMatch ? legacyMatch[1] : uid;
+}
+
 export function loadSrsRecords(): Record<string, QuestionSrsRecord> {
   try {
     const raw = localStorage.getItem(SRS_RECORDS_KEY);
     if (!raw) return {};
     const parsed = JSON.parse(raw);
-    return parsed && typeof parsed === 'object' ? parsed : {};
+    if (!parsed || typeof parsed !== 'object') return {};
+
+    const migrated: Record<string, QuestionSrsRecord> = {};
+    let changed = false;
+
+    for (const [key, val] of Object.entries(parsed as Record<string, QuestionSrsRecord>)) {
+      if (!val || typeof val !== 'object') continue;
+      const stableUid = normalizeQuestionUid(key);
+      if (stableUid !== key || val.uid !== stableUid) {
+        changed = true;
+      }
+
+      const existing = migrated[stableUid];
+      if (!existing || (val.lastReviewedAt || 0) >= (existing.lastReviewedAt || 0)) {
+        migrated[stableUid] = {
+          ...val,
+          uid: stableUid,
+        };
+      }
+    }
+
+    if (changed) {
+      saveSrsRecords(migrated);
+    }
+    return migrated;
   } catch {
     return {};
   }
@@ -154,7 +183,33 @@ export function loadSavedSession(): SavedStudySession | null {
     if (!parsed || !Array.isArray(parsed.queueUids) || parsed.queueUids.length === 0) {
       return null;
     }
-    return parsed;
+
+    let changed = false;
+    const normalizedQueueUids = parsed.queueUids.map((u) => {
+      const next = normalizeQuestionUid(u);
+      if (next !== u) changed = true;
+      return next;
+    });
+
+    const normalizedAnswers: Record<string, string> = {};
+    if (parsed.answersMap && typeof parsed.answersMap === 'object') {
+      for (const [k, v] of Object.entries(parsed.answersMap)) {
+        const nextKey = normalizeQuestionUid(k);
+        if (nextKey !== k) changed = true;
+        normalizedAnswers[nextKey] = v;
+      }
+    }
+
+    const result: SavedStudySession = {
+      ...parsed,
+      queueUids: normalizedQueueUids,
+      answersMap: normalizedAnswers,
+    };
+
+    if (changed) {
+      saveStudySession(result);
+    }
+    return result;
   } catch {
     return null;
   }
@@ -455,7 +510,9 @@ export function hydrateQuestionsByUids(chapters: Chapter[], uids: string[]): Que
   chapters.forEach((ch) => {
     ch.questions.forEach((q) => lookup.set(q.uid, q));
   });
-  return uids.map((uid) => lookup.get(uid)).filter((q): q is Question => Boolean(q));
+  return uids
+    .map((uid) => lookup.get(normalizeQuestionUid(uid)))
+    .filter((q): q is Question => Boolean(q));
 }
 
 export function formatMinutesLabel(minutes: number): string {

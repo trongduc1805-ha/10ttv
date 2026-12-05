@@ -8,6 +8,7 @@ import chuong6 from '../data/chuong_6.json';
 import chuong7 from '../data/chuong_7.json';
 import chuong8 from '../data/chuong_8.json';
 import chuong9 from '../data/chuong_9.json';
+import { CHAPTER_CATALOG } from '../data/chapterCatalog';
 
 const LEVEL_LABELS: Record<string, string> = {
   easy: 'Dễ',
@@ -56,7 +57,7 @@ function mapRawQuestion(raw: RawNeuQuestion, chapterNumber: number, index: numbe
 
   return {
     id: index + 1,
-    uid: raw._id ? `${chapterNumber}_${raw._id}_${index}` : `${chapterNumber}_${index + 1}`,
+    uid: raw._id || `${chapterNumber}_${index + 1}`,
     chapterId: chapterNumber,
     difficulty: normalizedLevel,
     bloom_level: raw.bloom_level || undefined,
@@ -90,9 +91,11 @@ export function loadChapters(): Chapter[] {
       mapRawQuestion(item, chapterNumber, idx)
     );
 
+    const catalog = CHAPTER_CATALOG[chapterNumber];
     return {
       chapter: chapterNumber,
-      chapter_title: `Chương ${chapterNumber}`,
+      chapter_title: catalog ? `Chương ${chapterNumber}: ${catalog.title}` : `Chương ${chapterNumber}`,
+      knowledge_map: catalog ? { topics: catalog.sections } : undefined,
       questions,
     };
   });

@@ -18,6 +18,7 @@ interface StudyHubProps {
   scopeTitle: string;
   scopeSubtitle: string;
   chapterNumber?: number;
+  sections?: string[];
   questions: Question[];
   srsRecords: Record<string, QuestionSrsRecord>;
   savedSession: SavedStudySession | null;
@@ -47,6 +48,7 @@ export default function StudyHub({
   scopeTitle,
   scopeSubtitle,
   chapterNumber,
+  sections,
   questions,
   srsRecords,
   savedSession,
@@ -68,6 +70,21 @@ export default function StudyHub({
     () => buildPriorityQueue(questions, srsRecords, unlearnedLimit),
     [questions, srsRecords, unlearnedLimit]
   );
+
+  const sectionStats = useMemo(() => {
+    if (!chapterNumber || !sections || sections.length === 0) return [];
+    return sections.map((secTitle) => {
+      const secQuestions = questions.filter((q) => q.knowledge_area === secTitle);
+      const secSrs = computeSrsStats(secQuestions, srsRecords);
+      return {
+        title: secTitle,
+        questions: secQuestions,
+        total: secSrs.total,
+        mastered: secSrs.mastered,
+        due: secSrs.due,
+      };
+    });
+  }, [chapterNumber, sections, questions, srsRecords]);
 
   const filterCards: Array<{
     key: QuestionFilterGroup;
@@ -185,6 +202,18 @@ export default function StudyHub({
     });
   };
 
+  const handleLaunchSection = (secTitle: string, secQuestions: Question[]) => {
+    audioEngine.unlockSync();
+    if (secQuestions.length === 0) return;
+    onStartStudy({
+      mode: studyMode,
+      title: `Chương ${chapterNumber} · ${secTitle}`,
+      chapterNumber,
+      filterKey: 'all',
+      questions: secQuestions,
+    });
+  };
+
   return (
     <div className="w-full max-w-5xl mx-auto space-y-5 sm:space-y-6">
       {/* Resume Saved Session Banner */}
@@ -224,11 +253,12 @@ export default function StudyHub({
       {/* Scope Header & Study Mode Toggle */}
       <div className="bg-white border-2 sm:border-[3px] border-ink p-4 sm:p-6 shadow-[4px_4px_0px_#141D26] flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div className="min-w-0">
-          <h2 className="heading-bauhaus text-xl sm:text-2xl lg:text-3xl text-ink truncate">
+          <h2 className="heading-bauhaus text-xl sm:text-2xl lg:text-3xl text-ink leading-snug text-balance">
             {scopeTitle}
           </h2>
-          <p className="text-xs sm:text-sm font-medium text-slate mt-1 tabular-nums">
-            {scopeSubtitle} · Tổng {stats.total} · Đã thuộc {stats.mastered} · Chưa học{' '}
+          <p className="text-xs sm:text-sm font-medium text-slate mt-1.5 tabular-nums">
+            {scopeSubtitle}
+            {sectionStats.length > 0 ? ` · ${sectionStats.length} mục` : ''} · Tổng {stats.total} · Đã thuộc {stats.mastered} · Chưa học{' '}
             {stats.unlearned}
           </p>
         </div>
@@ -366,6 +396,57 @@ export default function StudyHub({
           })}
         </div>
       </div>
+
+      {/* Section-Level Filter Grid (visible when a specific chapter is selected) */}
+      {sectionStats.length > 0 && (
+        <div className="space-y-3 pt-1">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="heading-bauhaus text-base sm:text-lg text-ink">
+              LỌC THEO MỤC GIÁO TRÌNH CHƯƠNG {chapterNumber}
+            </h3>
+            <span className="text-xs font-bold text-slate tabular-nums">
+              {sectionStats.filter((s) => s.total > 0).length}/{sectionStats.length} mục có câu hỏi
+            </span>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3">
+            {sectionStats.map((sec) => {
+              const disabled = sec.total === 0;
+              return (
+                <button
+                  key={sec.title}
+                  type="button"
+                  disabled={disabled}
+                  onClick={() => handleLaunchSection(sec.title, sec.questions)}
+                  className={`p-3.5 sm:p-4 border-2 border-ink text-left flex items-center justify-between gap-3 min-h-[76px] transition-all ${
+                    disabled
+                      ? 'bg-surface-soft opacity-55 cursor-not-allowed'
+                      : 'bg-white shadow-[3px_3px_0px_#141D26] hover:-translate-y-0.5 hover:shadow-[4px_4px_0px_#141D26] cursor-pointer'
+                  }`}
+                >
+                  <div className="min-w-0 flex-1">
+                    <p className="text-xs sm:text-sm font-bold text-ink leading-snug line-clamp-2">
+                      {sec.title}
+                    </p>
+                    <p className="text-xs font-medium text-slate mt-1 tabular-nums">
+                      {disabled
+                        ? 'Chưa có câu hỏi trong mục này'
+                        : `Đã thuộc ${sec.mastered}/${sec.total}${sec.due > 0 ? ` · Đến hạn ${sec.due}` : ''}`}
+                    </p>
+                  </div>
+                  <span
+                    className={`shrink-0 min-w-[48px] px-2.5 py-1.5 border-2 border-ink text-sm font-black text-center tabular-nums ${
+                      disabled ? 'bg-canvas text-slate' : 'bg-surface-soft text-ink'
+                    }`}
+                  >
+                    {sec.total}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

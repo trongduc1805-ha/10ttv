@@ -320,6 +320,7 @@ export default function App() {
                 scopeTitle={currentScopeTitle}
                 scopeSubtitle={currentScopeSubtitle}
                 chapterNumber={selectedScopeChapter?.chapter}
+                sections={selectedScopeChapter?.knowledge_map?.topics}
                 questions={currentScopeQuestions}
                 srsRecords={srsRecords}
                 savedSession={savedSession}
