@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <!-- Laptop Screen Outer Frame -->
+  <rect x="14" y="30" width="96" height="66" rx="8" fill="#141D26"/>
+  <!-- Laptop Screen Inner Bezel & Canvas -->
+  <rect x="22" y="38" width="80" height="50" rx="4" fill="#B8BDC4"/>
+  <rect x="22" y="38" width="76" height="47" rx="3" fill="#D5D8DD"/>
+
+  <!-- Candlestick 1 (Green) -->
+  <rect x="33" y="49" width="4" height="30" rx="2" fill="#141D26"/>
+  <rect x="30" y="57" width="10" height="16" rx="2.5" fill="#19A319"/>
+
+  <!-- Candlestick 2 (Green) -->
+  <rect x="48" y="46" width="4" height="27" rx="2" fill="#141D26"/>
+  <rect x="45" y="51" width="10" height="14" rx="2.5" fill="#19A319"/>
+
+  <!-- Candlestick 3 (Red) -->
+  <rect x="63" y="52" width="4" height="29" rx="2" fill="#141D26"/>
+  <rect x="60" y="59" width="10" height="15" rx="2.5" fill="#C91818"/>
+
+  <!-- Candlestick 4 (Green) -->
+  <rect x="78" y="44" width="4" height="26" rx="2" fill="#141D26"/>
+  <rect x="75" y="49" width="10" height="13" rx="2.5" fill="#19A319"/>
+
+  <!-- Right Side Data Bars -->
+  <rect x="90" y="54" width="8" height="3.5" rx="1.75" fill="#141D26"/>
+  <rect x="90" y="61" width="8" height="3.5" rx="1.75" fill="#141D26"/>
+  <rect x="90" y="68" width="8" height="3.5" rx="1.75" fill="#141D26"/>
+  <rect x="90" y="75" width="8" height="3.5" rx="1.75" fill="#141D26"/>
+
+  <!-- Laptop Base -->
+  <path d="M8 94H116C116 102.5 110.5 107 103 107H21C13.5 107 8 102.5 8 94Z" fill="#B2B5BA"/>
+  <path d="M46 94H78V97.5C78 99.7 76.2 101.5 74 101.5H50C47.8 101.5 46 99.7 46 97.5V94Z" fill="#141D26"/>
+
+  <!-- Base Status Dots -->
+  <circle cx="17" cy="100.5" r="2.2" fill="#19A319"/>
+  <circle cx="24" cy="100.5" r="2.2" fill="#19A319"/>
+  <rect x="30" y="98.3" width="8" height="4.4" rx="2.2" fill="#0B84D6"/>
+
+  <!-- Trust Shield Top Right -->
+  <path d="M100 8L117 15.5V28.5C117 38.8 109.7 47.6 100 50.5C90.3 47.6 83 38.8 83 28.5V15.5L100 8Z" fill="#0B84D6"/>
+  <path d="M100 8L117 15.5V28.5C117 38.8 109.7 47.6 100 50.5V8Z" fill="#0671BC"/>
+  <path d="M92.5 29.5L97.8 34.8L108.5 23.5" stroke="#E5E9EE" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

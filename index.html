@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#141D26" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="TT Vốn SRS" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" href="/pwa-192x192.png" />
+    <title>THỊ TRƯỜNG VỐN</title>
+
+    <!-- Open Graph meta tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hệ thống ôn tập trắc nghiệm Thị trường vốn" />
+    <meta property="og:description" content="Website ôn tập và làm trắc nghiệm môn Thị trường vốn. Chinh phục điểm cao dễ dàng!" />
+    <!-- TODO: Thay thế các URL dưới đây bằng tên miền thật của bạn sau khi deploy -->
+    <meta property="og:url" content="https://10diemcnxh.vercel.app/" />
+    <meta property="og:image" content="https://10diemcnxh.vercel.app/anh-bia-share.png" />
+    <script>window.addEventListener('error', function(e) { if (e.message.indexOf('fetch') !== -1 && e.message.indexOf('getter') !== -1) { console.warn('Prevented fetch setter error'); e.preventDefault(); e.stopPropagation(); } });</script>
+    <!-- Fix for environments where fetch cannot be reassigned (like preview iframes) -->
+    <script>
+      const originalFetch = window.fetch;
+      try {
+        const def = { configurable: true, enumerable: true, get: () => originalFetch, set: (v) => { console.warn('Attempted to reassign fetch, ignoring.'); } };
+        Object.defineProperty(window, 'fetch', def);
+        if (typeof Window !== 'undefined') Object.defineProperty(Window.prototype, 'fetch', def);
+      } catch (e) {
+        console.warn('Could not define fetch setter:', e);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

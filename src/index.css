@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #F2F4F7;
+  --color-surface: #FFFFFF;
+  --color-surface-soft: #E9EDF2;
+  --color-ink: #141D26;
+  --color-slate: #475569;
+  --color-primary: #0B84D6;
+  --color-primary-blue: #0B84D6;
+  --color-primary-yellow: #F3C623;
+  --color-charcoal: #24303D;
+
+  --color-semantic-success: #16A34A;
+  --color-semantic-error: #C91818;
+  --color-error: #C91818;
+
+  --font-sans: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: "Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  --shadow-hard: 4px 4px 0px 0px #141D26;
+  --shadow-hard-lg: 6px 6px 0px 0px #141D26;
+  --shadow-hard-hover: 2px 2px 0px 0px #141D26;
+}
+
+body {
+  @apply bg-canvas text-ink font-sans antialiased;
+  background-image: radial-gradient(#CBD5E1 1.5px, transparent 1.5px);
+  background-size: 20px 20px;
+}
+
+@utility btn-primary {
+  @apply bg-primary text-white border-2 sm:border-[3px] border-ink shadow-[4px_4px_0px_0px_#141D26] uppercase font-bold tracking-wider rounded-none transition-all duration-150 outline-none;
+  &:hover {
+    @apply bg-[#0671BC] -translate-y-0.5;
+  }
+  &:active {
+    @apply translate-x-[2px] translate-y-[2px] shadow-none;
+  }
+  &:focus-visible {
+    @apply ring-2 ring-primary ring-offset-2;
+  }
+}
+
+@utility btn-secondary {
+  @apply bg-ink text-white border-2 sm:border-[3px] border-ink shadow-[4px_4px_0px_0px_#0B84D6] uppercase font-bold tracking-wider rounded-none transition-all duration-150 outline-none;
+  &:hover {
+    @apply bg-charcoal -translate-y-0.5;
+  }
+  &:active {
+    @apply translate-x-[2px] translate-y-[2px] shadow-none;
+  }
+  &:focus-visible {
+    @apply ring-2 ring-ink ring-offset-2;
+  }
+}
+
+@utility btn-ghost {
+  @apply bg-white text-ink border-2 sm:border-[3px] border-ink shadow-[4px_4px_0px_0px_#141D26] uppercase font-bold tracking-wider rounded-none transition-all duration-150 outline-none;
+  &:hover {
+    @apply bg-surface-soft -translate-y-0.5;
+  }
+  &:active {
+    @apply translate-x-[2px] translate-y-[2px] shadow-none;
+  }
+}
+
+@utility card-bauhaus {
+  @apply bg-surface border-2 sm:border-[3px] border-ink rounded-none relative transition-transform duration-150;
+  box-shadow: 6px 6px 0px 0px #141D26;
+}
+
+@utility heading-bauhaus {
+  @apply font-black uppercase tracking-tight;
+}
+
+@utility scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

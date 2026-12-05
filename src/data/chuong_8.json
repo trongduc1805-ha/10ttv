@@ -1,0 +1,1685 @@
+[
+    {
+        "_id": "6af743007fab1de37ce7e4b5",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "hard",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong hợp đồng thuê mua có đòn bẩy, khoản tiền thuê người thuê thanh toán được dùng như thế nào?",
+            "options": [
+                "Chuyển thẳng vào tài khoản của tổ chức bảo lãnh phát hành trái phiếu",
+                "Dùng toàn bộ để trả cho người cho thuê, nợ vay do người thuê thanh toán riêng",
+                "Được hoàn lại cho người thuê khi hợp đồng kết thúc sớm",
+                "Dùng để trả nợ vay trước, phần còn lại mới trả cho người cho thuê"
+            ]
+        },
+        "correct_index": 3,
+        "explanation": "Khoản tiền thuê được dùng trước hết để hoàn trả tiền vay, sau khi hết nợ phần còn lại mới trả cho người cho thuê. Các phương án trả toàn bộ cho người cho thuê trước, hoàn lại cho người thuê hay chuyển cho tổ chức bảo lãnh không đúng cơ chế này.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b1014:31",
+            "task": "NEUR-TTV_b1014",
+            "pid": "26ab21.622",
+            "quote": "Sau khi trả hết món nợ vay, khoản tiền thuê còn lại sẽ được trả cho người cho thuê.",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-14T08:30:34.000Z",
+        "updated_at": "2026-11-14T08:30:34.000Z"
+    },
+    {
+        "_id": "6af82c34ef1e472a63d17e26",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Theo tiêu chí chung phân biệt hợp đồng thuê thuần và thuê vận hành, nhận định nào sau đây là đúng?\nI. Thời hạn thuê xấp xỉ bằng đời sống hữu ích của tài sản thì là thuê thuần.\nII. Hiện giá thuần các khoản tiền thuê nhỏ hơn giá trị thị trường tài sản thì chắc chắn là thuê vận hành.\nIII. Hiện giá thuần các khoản tiền thuê tương đương hoặc lớn hơn giá trị thị trường tài sản thì là thuê thuần.",
+            "options": [
+                "I và III",
+                "II và III",
+                "I và II",
+                "I, II và III"
+            ]
+        },
+        "correct_index": 0,
+        "explanation": "Thời hạn thuê chiếm phần lớn đời sống hữu ích của tài sản, hoặc xấp xỉ bằng nó, là dấu hiệu thuê thuần; hiện giá thuần các khoản tiền thuê tương đương hoặc lớn hơn giá trị thị trường cũng là dấu hiệu thuê thuần. Nhận định II sai vì hiện giá nhỏ hơn giá trị thị trường không đủ để kết luận thuê vận hành, bởi hợp đồng có thể vẫn là thuê thuần theo tiêu chí thời gian.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2009:24",
+            "task": "NEUR-TTV_b2009",
+            "pid": "26ab21.617",
+            "quote": "dụng của tài sản không?",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "ok",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 2,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b2009:24"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af82a1870d0b44e8500e348",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Phát biểu nào sau đây là SAI khi nói về vai trò của thuê mua đối với việc nâng cao năng lực sản xuất của các doanh nghiệp trong điều kiện hạn chế về vốn?",
+            "options": [
+                "Thuê mua góp phần thúc đẩy đổi mới công nghệ và thiết bị sản xuất",
+                "Thuê mua giúp doanh nghiệp nâng cao trình độ công nghệ trong điều kiện vốn hạn chế",
+                "Thuê mua là hình thức đầu tư nước ngoài làm tăng khoản nợ nước ngoài",
+                "Thuê mua giúp doanh nghiệp tiếp cận máy móc có trình độ công nghệ tiên tiến"
+            ]
+        },
+        "correct_index": 2,
+        "explanation": "Phát biểu sai là thuê mua làm tăng khoản nợ nước ngoài, vì thực tế hình thức này không làm tăng khoản nợ nước ngoài của quốc gia nhận thiết bị. Các phát biểu còn lại đều đúng với vai trò của thuê mua trong việc tiếp cận công nghệ và nâng cao năng lực sản xuất.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:69",
+            "task": "NEUR-TTV_b2000",
+            "pid": "26ab21.609",
+            "quote": "Thuê mua cũng góp phần thúc đẩy đổi mới công nghệ, thiết bị, cải tiến khoa học kỹ thuật. Thông qua tín dụng thuê mua, các loại máy móc, thiết bị có trình độ công nghệ tiên tiến được đưa vào các doanh nghiệp, góp phần nâng cao trình độ công nghệ của nền sản xuất trong điều kiện vẫn còn hạn chế về năng lực vốn đầu tư.",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-15T02:15:21.000Z",
+        "updated_at": "2026-11-15T02:15:21.000Z"
+    },
+    {
+        "_id": "6af73ff45a59a041db5cec5f",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Điều gì có thể khiến người mua theo hình thức thuê mua trả góp mất quyền sở hữu tài sản?",
+            "options": [
+                "Được hưởng khấu hao nhanh trong suốt thời gian thuê",
+                "Thanh toán đầy đủ đúng hạn các kỳ trả góp và lãi suất",
+                "Không thực hiện đúng tiến độ thanh toán theo hợp đồng",
+                "Chỉ thanh toán một phần giá trị khi hợp đồng có hiệu lực"
+            ]
+        },
+        "correct_index": 2,
+        "explanation": "Người mua có thể mất quyền sở hữu nếu không thực hiện đúng tiến độ thanh toán. Thanh toán đúng hạn là điều kiện để nhận quyền sở hữu nên không dẫn đến mất quyền. Khấu hao nhanh và thanh toán một phần lúc đầu là các điều khoản thường gặp, không trực tiếp gây mất quyền sở hữu.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b1001:22",
+            "task": "NEUR-TTV_b1001",
+            "pid": "26ab21.627",
+            "quote": "Người mua cũng có thể bị mất quyền sở hữu tài sản vào thời điểm kết thúc hợp đồng nếu như họ không thực hiện đúng tiến độ thanh toán",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-13T18:05:36.000Z",
+        "updated_at": "2026-11-13T18:05:36.000Z"
+    },
+    {
+        "_id": "6af82c34e2d16f48a4b292cc",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Khi áp dụng tiêu chí hiện giá thuần để phân loại hợp đồng thuê tài sản, kết luận nào sau đây là đúng?",
+            "options": [
+                "Hiện giá thuần lớn hơn giá trị thị trường của tài sản thì đây là thuê vận hành",
+                "Hiện giá thuần tương đương hoặc lớn hơn giá trị thị trường của tài sản thì đây là thuê thuần",
+                "Hiện giá thuần bằng giá trị thị trường của tài sản thì đây là thuê vận hành",
+                "Hiện giá thuần nhỏ hơn giá trị thị trường của tài sản thì đây là thuê thuần"
+            ]
+        },
+        "correct_index": 1,
+        "explanation": "Theo tiêu chí hiện giá thuần, nếu tổng hiện giá các khoản tiền thuê người thuê phải trả tương đương hoặc lớn hơn giá trị thị trường của tài sản tại thời điểm bắt đầu hợp đồng thì giao dịch là thuê thuần. Trường hợp bằng nhau hoặc lớn hơn đều thuộc thuê thuần, còn khi nhỏ hơn mới là thuê vận hành.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2009:44",
+            "task": "NEUR-TTV_b2009",
+            "pid": "26ab21.617",
+            "quote": "+ Hiện giá thuần của toàn bộ các khoản tiền thuê do người thuê trả",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "ok",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 2,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b2009:44"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af740e4a9ba21fbf059d2a2",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "hard",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Theo nhận định về thị trường trái phiếu doanh nghiệp, tổng giá trị trái phiếu mới phát hành mỗi năm so với cổ phiếu mới phát hành thì như thế nào?",
+            "options": [
+                "Bằng đúng tổng giá trị cổ phiếu mới phát hành mỗi năm",
+                "Nhỏ hơn nhiều so với tổng giá trị cổ phiếu mới phát hành",
+                "Lớn hơn nhiều so với tổng giá trị cổ phiếu mới phát hành",
+                "Không có số liệu để so sánh giữa hai thị trường"
+            ]
+        },
+        "correct_index": 2,
+        "explanation": "Dù dư nợ thị trường trái phiếu doanh nghiệp nhỏ hơn thị trường cổ phiếu, tổng giá trị trái phiếu mới phát hành mỗi năm lại lớn hơn nhiều so với cổ phiếu mới phát hành. Các phương án còn lại đảo ngược hoặc không khớp với nhận định này.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b1005:34",
+            "task": "NEUR-TTV_b1005",
+            "pid": "26ab21.582",
+            "quote": "Tuy rằng tầm cỡ của thị trường trái phiếu doanh nghiệp nhỏ hơn nhiều so với thị trường cổ phiếu",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-13T21:50:49.000Z",
+        "updated_at": "2026-11-13T21:50:49.000Z"
+    },
+    {
+        "_id": "6af65684430fc505b7fe26d3",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong hoạt động thuê mua, ai là bên chịu rủi ro về mặt pháp lý và hao mòn vô hình?",
+            "options": [
+                "Người cho thuê",
+                "Người thuê",
+                "Ngân hàng tài trợ",
+                "Cơ quan quản lý nhà nước"
+            ]
+        },
+        "correct_index": 0,
+        "explanation": "Trong hoạt động thuê mua, mọi rủi ro về mặt pháp lý và hao mòn vô hình đều thuộc về phía người cho thuê do thiết bị vẫn thuộc thẩm quyền sở hữu của họ. Người thuê được hưởng lợi thế này.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:36",
+            "task": "NEUR-TTV_b5",
+            "pid": "26ab21.605",
+            "quote": "mọi rủi ro về mặt pháp lý và những rủi ro hao mòn vô hình đều thuộc về phía người cho thuê",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-13T01:35:01.000Z",
+        "updated_at": "2026-11-13T01:35:01.000Z"
+    },
+    {
+        "_id": "6af91478cb6b208d2883921e",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "easy",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Theo số liệu của Bộ Tài chính, tính đến cuối năm 2017, dư nợ của thị trường trái phiếu doanh nghiệp Việt Nam chiếm tỷ lệ nào so với GDP?",
+            "options": [
+                "Khoảng 6,19% GDP, thấp hơn nhiều so với mức bình quân của các nước trong khu vực",
+                "Khoảng 25% GDP, gần bằng 1/4 quy mô thị trường cổ phiếu",
+                "Khoảng 50% GDP, vượt mức bình quân của các nước trong khu vực",
+                "Khoảng 20% GDP, ngang bằng mức bình quân của các nước trong khu vực"
+            ]
+        },
+        "correct_index": 0,
+        "explanation": "Số liệu cho thấy dư nợ trái phiếu doanh nghiệp đạt 6,19% GDP vào cuối năm 2017, thấp hơn đáng kể so với khoảng 20% - 50% GDP của các nước trong khu vực. Các phương án còn lại nêu mức 20%, 50% hoặc 25% là các con số mô tả mức bình quân khu vực hoặc không khớp với thời điểm và chỉ số được nêu.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b3000:10",
+            "task": "NEUR-TTV_b3000",
+            "pid": "26ab21.582",
+            "quote": "trường trái phiếu doanh nghiệp Việt Nam tương đương 6,19% GDP, thấp",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "ok",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 2,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b3000:10"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af82c70ef876aa7907d01e6",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Khi khối lượng trái phiếu phát hành nhỏ hơn 500 triệu USD, cơ sở nào được dùng để lựa chọn khối lượng trúng thầu của các đơn vị?",
+            "options": [
+                "Tỷ lệ đăng ký cố định được ấn định trước cho mọi đơn vị",
+                "Thứ tự tăng dần của lãi suất đặt thầu trong phạm vi lãi suất trần",
+                "Mức lãi suất trần cao nhất được công bố trên các phương tiện thông tin",
+                "Thứ tự giảm dần của khối lượng đăng ký của từng đơn vị"
+            ]
+        },
+        "correct_index": 1,
+        "explanation": "Với khối lượng phát hành nhỏ hơn 500 triệu USD, khối lượng trúng thầu được chọn theo thứ tự tăng dần của lãi suất đặt thầu, trong phạm vi lãi suất trần. Việc phân chia theo tỷ lệ đăng ký chỉ áp dụng tại mức lãi suất cao nhất khi khối lượng đặt thầu vượt khối lượng phát hành, nên các phương án còn lại không phản ánh đúng quy trình.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2010:42",
+            "task": "NEUR-TTV_b2010",
+            "pid": "26ab21.567",
+            "quote": "trái phiếu trúng thầu sẽ được chọn theo thứ tự tăng dần của lãi suất đặt",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "good",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 3,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b2010:42"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af82a185dba25bc06e4cb4c",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Một doanh nghiệp ký hợp đồng thuê mua tài sản với điều khoản người thuê phải trả tất cả các khoản phí bảo trì, bảo hiểm và thuế tài sản. Kết quả kinh tế nào phù hợp nhất cho người cho thuê trong trường hợp này?",
+            "options": [
+                "Người cho thuê phải chịu rủi ro về chi phí bảo trì và vận hành tài sản",
+                "Người cho thuê chỉ nhận được tiền lãi tín dụng mà không thu hồi được vốn",
+                "Người cho thuê không được hưởng lợi nhuận hợp lý từ việc cho thuê tài sản",
+                "Người cho thuê nhận được khoản tiền thuê tương đương giá trị thuần của tài sản"
+            ]
+        },
+        "correct_index": 3,
+        "explanation": "Do người thuê chịu mọi chi phí và rủi ro, dòng tiền thuê mà người cho thuê nhận được được coi là giá trị thuần của tài sản, bao gồm vốn, lãi và lợi nhuận. Các phương án còn lại sai vì người cho thuê không chịu rủi ro chi phí, vẫn thu hồi vốn và hưởng lợi nhuận hợp lý.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:28",
+            "task": "NEUR-TTV_b2000",
+            "pid": "26ab21.613",
+            "quote": "Vì các khoản phí này đều do người thuê chịu nên các khoản tiền thuê mà người cho thuê nhận được sẽ coi như là giá trị thuần của tài sản",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-15T02:15:21.000Z",
+        "updated_at": "2026-11-15T02:15:21.000Z"
+    },
+    {
+        "_id": "6af82a1813c4f4fbc37e038d",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "hard",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Một tổ chức tài chính phát hành chứng khoán với cam kết trả gốc và lãi dựa trên dòng tiền thu được từ các khoản vay thế chấp nhà ở của cá nhân. Dựa trên cơ chế này, loại chứng khoán được phát hành có đặc điểm gì nổi bật về nguồn thanh toán?",
+            "options": [
+                "Nguồn thanh toán đến từ lợi nhuận kinh doanh bất động sản của tổ chức",
+                "Nguồn thanh toán đến từ ngân sách nhà nước cấp cho quỹ tín dụng",
+                "Nguồn thanh toán đến từ việc bán lại các tài sản thế chấp đã vỡ nợ",
+                "Nguồn thanh toán đến từ dòng tiền thu hồi từ các khoản vay thế chấp nhà ở"
+            ]
+        },
+        "correct_index": 3,
+        "explanation": "Cơ chế chứng khoán hóa trong vay thế chấp nhà ở sử dụng các khoản thanh toán của người vay thế chấp làm nguồn trả nợ cho chứng khoán. Các phương án khác sai vì nguồn tiền không đến từ lợi nhuận kinh doanh, ngân sách nhà nước hay việc bán tài sản vỡ nợ.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:66",
+            "task": "NEUR-TTV_b2000",
+            "pid": "26ab21.592",
+            "quote": "Đó là hình thức mà một cơ quan trực thuộc Chính phủ như GNMA phát hành các chứng khoán thanh toán vốn và lãi bằng các khoản thu từ hoạt động cho vay thế chấp nhà ở",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-15T02:15:21.000Z",
+        "updated_at": "2026-11-15T02:15:21.000Z"
+    },
+    {
+        "_id": "6af7412085e49aeab18c0fdb",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong khoản vay thế chấp, nếu giá trị tài sản là 2 tỷ đồng và phần trả ban đầu là 400 triệu đồng, khoản thế chấp là bao nhiêu?",
+            "options": [
+                "2 tỷ đồng",
+                "0,4 tỷ đồng",
+                "2,4 tỷ đồng",
+                "1,6 tỷ đồng"
+            ]
+        },
+        "correct_index": 3,
+        "explanation": "Khoản thế chấp bằng giá trị tài sản trừ đi phần trả ban đầu: 2 tỷ trừ 0,4 tỷ bằng 1,6 tỷ đồng. Các giá trị khác là kết quả của phép tính sai hoặc lấy nguyên giá trị.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b1006:31",
+            "task": "NEUR-TTV_b1006",
+            "pid": "26ab21.593",
+            "quote": "Khoản thế chấp là giá trị chênh lệch giữa phần trả ban đầu (down payment) và giá trị sẽ phải trả cho tài sản.",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-13T23:36:00.000Z",
+        "updated_at": "2026-11-13T23:36:00.000Z"
+    },
+    {
+        "_id": "6af914f0e63f94533c4ee734",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "easy",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong giao dịch bán và tái thuê, giá mua tài sản được xác định dựa trên yếu tố nào?",
+            "options": [
+                "Quan hệ cung cầu trên thị trường tại thời điểm diễn ra giao dịch",
+                "Mức giá cố định được ấn định trước trong suốt thời hạn thuê",
+                "Giá trị còn lại theo sổ sách kế toán của tài sản tại thời điểm ký hợp đồng",
+                "Mức chi phí sản xuất ban đầu cộng với khấu hao đã tích lũy của tài sản"
+            ]
+        },
+        "correct_index": 0,
+        "explanation": "Trong bán và tái thuê, giá mua tài sản phụ thuộc vào giá cả thị trường theo quan hệ cung cầu tại thời điểm giao dịch, không phải giá sổ sách hay chi phí sản xuất. Giá cố định trong suốt thời hạn là đặc điểm của hợp đồng kỳ hạn, không phải của bán và tái thuê.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b3002:58",
+            "task": "NEUR-TTV_b3002",
+            "pid": "26ab21.624",
+            "quote": "Giá mua tài sản tùy",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "good",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 3,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b3002:58"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af741d495f9c9e1e46ad102",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "easy",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong thời gian thuê tài sản, ai là người hưởng các ưu đãi về thuế và khoản bồi thường bảo hiểm cho tài sản?",
+            "options": [
+                "Nhà cung cấp thiết bị, vì là bên đã bán tài sản ban đầu cho người cho thuê",
+                "Người thuê, vì được quyền sử dụng tài sản nên hưởng toàn bộ ưu đãi thuế và bồi thường",
+                "Cơ quan thuế, vì tài sản thuê được coi là tài sản công trong thời gian thuê",
+                "Người cho thuê, vì giữ quyền sở hữu pháp lý đối với tài sản trong suốt thời gian thuê"
+            ]
+        },
+        "correct_index": 3,
+        "explanation": "Người cho thuê giữ quyền sở hữu pháp lý nên hưởng các ưu đãi thuế và bồi thường bảo hiểm, dù có thể chiết khấu một phần ưu đãi thuế vào tiền thuê. Quyền sử dụng không đồng nghĩa với quyền hưởng ưu đãi, và các phương án còn lại không đúng quan hệ sở hữu.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b1009:15",
+            "task": "NEUR-TTV_b1009",
+            "pid": "26ab21.614",
+            "quote": "Trong suốt thời gian diễn ra hoạt động thuê tài sản, quyền sở hữu pháp lý đối với tài sản thuộc về người cho thuê",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-14T03:05:41.000Z",
+        "updated_at": "2026-11-14T03:05:41.000Z"
+    },
+    {
+        "_id": "6af74300f585d22d71563c13",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong một đợt phát hành trái phiếu chính phủ có khối lượng huy động 500 triệu USD và lãi suất trần 7%/năm, năm nhà đầu tư đặt thầu như sau: A đăng ký 200 triệu USD ở lãi suất 6%/năm, B đăng ký 100 triệu USD ở lãi suất 6,5%/năm, C đăng ký 200 triệu USD ở lãi suất 7%/năm, D đăng ký 200 triệu USD ở lãi suất 7,5%/năm và E đăng ký 100 triệu USD ở lãi suất 8%/năm. Nếu áp dụng phương pháp đấu thầu kiểu Hoa Kỳ, những nhà đầu tư nào trúng thầu và lãi suất mỗi bên được hưởng là bao nhiêu?",
+            "options": [
+                "Ba nhà đầu tư A, B, C; cả ba cùng hưởng lãi suất 7%, mức cao nhất trong số trúng thầu",
+                "Ba nhà đầu tư A, B, C; A hưởng 6%, B hưởng 6,5%, C hưởng 7%, mỗi bên theo mức mình đưa ra",
+                "Bốn nhà đầu tư A, B, C, D; A hưởng 6%, B 6,5%, C 7% và D 7,5%, theo mức mình đăng ký",
+                "Hai nhà đầu tư A, B; A hưởng 6% và B hưởng 6,5%, vì khối lượng 300 triệu USD đã đủ"
+            ]
+        },
+        "correct_index": 1,
+        "explanation": "Theo cách đấu thầu kiểu Hoa Kỳ, mỗi đơn vị trúng thầu được hưởng đúng lãi suất mình đưa ra, không phải một mức chung. Khi cộng dồn từ 6% đến 7% thì tổng đạt 500 triệu USD đúng bằng khối lượng phát hành, còn mức 7,5% và 8% vượt lãi suất trần 7% nên D và E không trúng thầu. Các phương án còn lại nhầm với kiểu đấu thầu Hà Lan khi áp một mức chung cho tất cả, bỏ qua việc cần cộng dồn đủ 500 triệu USD, hoặc bỏ qua lãi suất trần.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b1014:25",
+            "task": "NEUR-TTV_b1014",
+            "pid": "26ab21.566",
+            "quote": "Nếu theo phương pháp đấu thầu kiểu Hoa Kỳ thì mỗi đơn vị trúng",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "ok",
+                "src": "consensus-fix-20261204",
+                "mode": "fix",
+                "at": "2026-12-05T06:26:03.000Z",
+                "score": 2,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b1014:25",
+                "prev_revision": {
+                    "content": {
+                        "image": null,
+                        "code": null,
+                        "question": "Trong đấu thầu trái phiếu kiểu Hoa Kỳ, nếu tổng khối lượng huy động là 500 triệu USD với lãi suất trần 7%, nhà đầu tư nào trúng thầu và lãi suất mỗi bên được hưởng là bao nhiêu?",
+                        "options": [
+                            "Ba đơn vị A, B, C; mỗi bên được hưởng lãi suất 7% theo mức cao nhất",
+                            "Ba đơn vị A, B, C; mỗi bên hưởng đúng mức lãi suất mình đưa ra là 6%, 6,5% và 7%",
+                            "Hai đơn vị A, B; mỗi bên hưởng lãi suất 6% và 6,5% do khối lượng 300 triệu USD đã đủ",
+                            "Năm đơn vị A, B, C, D, E; mỗi bên hưởng lãi suất trần 8% vì tổng đăng ký đã vượt 500 triệu"
+                        ]
+                    },
+                    "correct_index": 1,
+                    "explanation": "Với lãi suất trần 7% và khối lượng 500 triệu USD, ba đơn vị A, B, C trúng thầu. Theo phương pháp kiểu Hoa Kỳ, mỗi bên được hưởng đúng mức lãi suất mình đưa ra, tức 6%, 6,5% và 7%. Phương pháp kiểu Hà Lan mới áp dụng một mức lãi suất chung cao nhất.",
+                    "level": "hard",
+                    "quote": "Nếu khối lượng huy động vốn là 500 triệu USD, lãi suất trần quy định là 7%/năm thì sẽ có 3 đơn vị trúng thầu là A, B, C"
+                }
+            }
+        },
+        "created_at": "2026-11-14T08:30:34.000Z",
+        "updated_at": "2026-12-05T06:26:08.023Z"
+    },
+    {
+        "_id": "6af82a188e0caaa660a265ec",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "hard",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Dựa trên đặc điểm của thị trường trái phiếu doanh nghiệp, một nhà đầu tư khi mua trái phiếu của một công ty quy mô nhỏ sẽ gặp rủi ro gì lớn nhất so với việc mua trái phiếu chính phủ?",
+            "options": [
+                "Khả năng bán lại trái phiếu đó trên thị trường thứ cấp sẽ gặp nhiều khó khăn hơn",
+                "Trái phiếu doanh nghiệp nhỏ không có khả năng chuyển đổi thành cổ phiếu công ty",
+                "Trái phiếu doanh nghiệp nhỏ có mức độ rủi ro tín dụng thấp hơn trái phiếu chính phủ",
+                "Tỷ suất sinh lời của trái phiếu doanh nghiệp nhỏ luôn thấp hơn trái phiếu chính phủ"
+            ]
+        },
+        "correct_index": 0,
+        "explanation": "Trái phiếu của các công ty nhỏ thường có tính thanh khoản thấp hơn nhiều so với trái phiếu chính phủ, khiến nhà đầu tư khó bán lại khi cần tiền. Các phương án khác sai vì trái phiếu doanh nghiệp thường có lãi suất cao hơn, có thể có khả năng chuyển đổi, và rủi ro tín dụng cao hơn trái phiếu chính phủ.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:17",
+            "task": "NEUR-TTV_b2000",
+            "pid": "26ab21.582",
+            "quote": "cả trái phiếu chuyển đổi và không chuyển đổi đối với một công ty xác định nào đó là nhỏ, chúng gần như không thanh khoản bằng các chứng khoán khác, ví dụ các trái phiếu chính phủ Mỹ",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-15T02:15:21.000Z",
+        "updated_at": "2026-11-15T02:15:21.000Z"
+    },
+    {
+        "_id": "6af82a18654abaebef1c7495",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Khi doanh nghiệp thực hiện nghiệp vụ bán và tái thuê tài sản, mục đích tài chính chính của việc này là gì?",
+            "options": [
+                "Giảm chi phí hoạt động hàng năm bằng cách ngừng sử dụng các thiết bị cũ",
+                "Tăng cường sở hữu tài sản cố định để ghi nhận giá trị tăng thêm trên bảng cân đối",
+                "Tránh hoàn toàn các khoản vay nợ từ ngân hàng thương mại trong dài hạn",
+                "Chuyển nguồn tài sản cố định thành tài sản lưu động để tái đầu tư dự án khác"
+            ]
+        },
+        "correct_index": 3,
+        "explanation": "Nghiệp vụ bán và tái thuê giúp doanh nghiệp chuyển đổi tài sản cố định thành tiền mặt (tài sản lưu động), từ đó có nguồn vốn để đầu tư vào các dự án hiệu quả hơn mà vẫn giữ được quyền sử dụng tài sản. Các phương án sai về việc tăng sở hữu, giảm chi phí vận hành trực tiếp, hoặc tránh vay nợ hoàn toàn không phản ánh đúng bản chất của nghiệp vụ này.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:41",
+            "task": "NEUR-TTV_b2000",
+            "pid": "26ab21.603",
+            "quote": "Hơn nữa, thông qua nghiệp vụ bán và tái thuê, các doanh nghiệp có thể chuyển nguồn tài sản cố định thành tài sản lưu động hay chuyển dịch vốn đầu tư cho các dự án kinh doanh khác có hiệu quả cao hơn",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-15T02:15:21.000Z",
+        "updated_at": "2026-11-15T02:15:21.000Z"
+    },
+    {
+        "_id": "6af914f00e72ad9dbedf226c",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "easy",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Theo quy định về phát hành trái phiếu chính phủ, cơ quan nào có thẩm quyền quyết định kỳ hạn và lãi suất của trái phiếu?",
+            "options": [
+                "Kho bạc nhà nước địa phương",
+                "Ngân hàng nhà nước trung ương",
+                "Bộ Tài chính",
+                "Sở giao dịch chứng khoán"
+            ]
+        },
+        "correct_index": 2,
+        "explanation": "Theo quy định, Bộ Tài chính là cơ quan quyết định phương thức phát hành, quy mô, mệnh giá, kỳ hạn và lãi suất của trái phiếu chính phủ. Kho bạc địa phương chỉ tham gia phân phối bán lẻ, ngân hàng trung ương không có thẩm quyền này, còn sở giao dịch chỉ là nơi tổ chức đấu thầu và giao dịch.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b3002:65",
+            "task": "NEUR-TTV_b3002",
+            "pid": "26ab21.561",
+            "quote": "Bộ Tài chính là người quyết định phương thức phát hành,",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "good",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 3,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b3002:65"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af741203a2c345d5932dfe2",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "hard",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Tỷ trọng khối lượng phát hành trái phiếu doanh nghiệp hàng năm so với GDP của Việt Nam hiện ở mức nào?",
+            "options": [
+                "Khoảng 30% so với GDP",
+                "Khoảng 10% so với GDP",
+                "Dưới 1% so với GDP",
+                "Trên 50% so với GDP"
+            ]
+        },
+        "correct_index": 2,
+        "explanation": "Khi quy mô phát hành hàng năm gần như không đổi trong khi GDP tăng lên, tỷ trọng phát hành so với GDP có xu hướng giảm dần và hiện xuống dưới 1%. Các mức 10%, 30% hay trên 50% đều cao hơn nhiều so với thực tế thị trường trái phiếu doanh nghiệp Việt Nam giai đoạn này.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b1006:30",
+            "task": "NEUR-TTV_b1006",
+            "pid": "26ab21.584",
+            "quote": "Do quy mô tuyệt đối không đổi, tỷ trọng khối lượng phát hành hàng năm so với GDP giảm dần và hiện đang ở mức dưới 1% so với GDP",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-13T23:36:00.000Z",
+        "updated_at": "2026-11-13T23:36:00.000Z"
+    },
+    {
+        "_id": "6af82a18285d5d8260ff7756",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "hard",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Một doanh nghiệp đang sở hữu một nhà máy sản xuất lớn nhưng cần vốn lưu động để mở rộng dây chuyền công nghệ mới. Nếu doanh nghiệp thực hiện nghiệp vụ bán và tái thuê tài sản này, kết quả tài chính nào sau đây là hợp lý nhất?",
+            "options": [
+                "Chuyển nguồn tài sản cố định thành tài sản lưu động để tái đầu tư",
+                "Tăng tỷ lệ nợ vay trên tổng tài sản mà không ảnh hưởng đến dòng tiền",
+                "Giữ nguyên trạng thái tài sản cố định nhưng tăng chi phí bảo trì",
+                "Làm giảm giá trị tài sản cố định vĩnh viễn mà không có nguồn thu"
+            ]
+        },
+        "correct_index": 0,
+        "explanation": "Nghiệp vụ bán và tái thuê cho phép doanh nghiệp bán tài sản cố định để thu tiền mặt (tài sản lưu động) và sau đó thuê lại để tiếp tục sử dụng, từ đó giải phóng vốn cho các dự án khác. Phương án này sai khi cho rằng tài sản bị giảm vĩnh viễn hoặc không có nguồn thu. Các phương án khác không phản ánh đúng bản chất của việc chuyển đổi tài sản thành vốn lưu động thông qua nghiệp vụ này.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:10",
+            "task": "NEUR-TTV_b2000",
+            "pid": "26ab21.603",
+            "quote": "Hơn nữa, thông qua nghiệp vụ bán và tái thuê, các doanh nghiệp có thể chuyển nguồn tài sản cố định thành tài sản lưu động hay chuyển dịch vốn đầu tư cho các dự án kinh doanh khác có hiệu quả cao hơn.",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-15T02:15:21.000Z",
+        "updated_at": "2026-11-15T02:15:21.000Z"
+    },
+    {
+        "_id": "6af82f40e424218a358b223e",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "easy",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Doanh nghiệp thuê thiết bị theo hình thức tín dụng thuê mua trả góp với thời hạn 3 năm. Trong suốt thời gian thuê, doanh nghiệp được phép áp dụng phương pháp nào?",
+            "options": [
+                "Yêu cầu bên cho thuê chịu toàn bộ chi phí bảo trì và sửa chữa tài sản",
+                "Bán tài sản cho bên thứ ba mà không cần sự đồng ý của bên cho thuê",
+                "Chuyển giao quyền sở hữu tài sản ngay khi ký hợp đồng thuê mua",
+                "Áp dụng các phương pháp khấu hao nhanh nhằm đảm bảo lịch trình thanh toán"
+            ]
+        },
+        "correct_index": 3,
+        "explanation": "Theo hợp đồng thuê mua trả góp, người thuê được phép áp dụng các phương pháp khấu hao nhanh để đảm bảo lịch trình thanh toán. Quyền sở hữu chỉ chuyển sau khi hoàn tất các điều khoản ở thời điểm đáo hạn, nên không thể chuyển ngay khi ký. Các phương án còn lại không được đề cập là quyền của người thuê trong thời gian thuê.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2022:27",
+            "task": "NEUR-TTV_b2022",
+            "pid": "26ab21.626",
+            "quote": "Trong suốt thời gian thuê, người thuê được phép áp dụng các",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "ok",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 2,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b2022:27"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af82ec856920b130e2c6b06",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Khi công ty cho thuê tài chính thẩm định hồ sơ đề nghị tài trợ, nhóm tài liệu nào sau đây là cần thiết để đánh giá tình hình tài chính của khách hàng trong những năm gần nhất?",
+            "options": [
+                "Hợp đồng lao động, bảng kê tài sản cố định và sổ sách kế toán của năm hiện tại và năm kế tiếp.",
+                "Dự án đầu tư, bảng tổng kết tài sản, báo cáo thu nhập và thuyết minh báo cáo tài chính trong khoảng 2 đến 3 năm gần nhất.",
+                "Giấy phép kinh doanh, báo cáo thuế môn bài và danh sách nhân viên trong khoảng 2 đến 3 năm gần nhất.",
+                "Biên bản họp hội đồng quản trị, hợp đồng thuê mặt bằng và kế hoạch tiếp thị của năm hiện tại."
+            ]
+        },
+        "correct_index": 1,
+        "explanation": "Công ty cho thuê tài chính cần dự án đầu tư, bảng tổng kết tài sản, báo cáo thu nhập và thuyết minh báo cáo tài chính của khoảng 2 đến 3 năm gần nhất để thẩm định. Các phương án còn lại đưa ra giấy phép, thuế, hợp đồng lao động, biên bản họp hay kế hoạch tiếp thị, là những tài liệu không phải nền tảng để đánh giá tình hình tài chính và xếp hạng tín dụng.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2020:29",
+            "task": "NEUR-TTV_b2020",
+            "pid": "26ab21.629",
+            "quote": "cho công ty cho thuê tài chính những thông tin cần thiết như:",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "ok",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 2,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b2020:29"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af82a1839c62481d05034a6",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "hard",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Tại sao hợp đồng thuê mua thuần được xem là hình thức tài trợ vốn mà người cho thuê không chịu rủi ro về tài sản?",
+            "options": [
+                "Vì người thuê phải chịu mọi chi phí bảo trì, vận hành và rủi ro phát sinh",
+                "Vì người cho thuê giữ quyền sở hữu tài sản trong suốt thời hạn hợp đồng",
+                "Vì giá trị thuần của khoản tiền thuê đủ bù đắp chi phí mua tài sản ban đầu",
+                "Vì thời hạn thuê tối thiểu phải bằng 60% thời gian khấu hao tài sản"
+            ]
+        },
+        "correct_index": 0,
+        "explanation": "Đặc điểm cốt lõi khiến hợp đồng này được gọi là thuê mua thuần là việc người thuê chịu mọi chi phí bảo trì, vận hành và rủi ro, do đó dòng tiền thuê coi như giá trị thuần của tài sản. Các phương án khác mô tả đúng các đặc điểm của hợp đồng thuê nhưng không giải thích trực tiếp lý do người cho thuê không chịu rủi ro vận hành.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:26",
+            "task": "NEUR-TTV_b2000",
+            "pid": "26ab21.613",
+            "quote": "Người thuê phải chịu các khoản chi phí bảo trì, vận hành, phí bảo hiểm, thuế tài sản và các loại rủi ro xảy ra",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-15T02:15:21.000Z",
+        "updated_at": "2026-11-15T02:15:21.000Z"
+    },
+    {
+        "_id": "6af82bf86707ba0b0e5afeb3",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong hợp đồng thuê mua tài chính dạng người cho thuê vay tiền để mua tài sản, theo quy định phổ biến ở hầu hết các quốc gia, giá trị khoản vay tối đa so với tổng giá trị tài sản tài trợ là bao nhiêu?",
+            "options": [
+                "Bằng 100% tổng giá trị tài sản tài trợ",
+                "Không quá 50% tổng giá trị tài sản tài trợ",
+                "Không quá 80% tổng giá trị tài sản tài trợ",
+                "Không quá 60% tổng giá trị tài sản tài trợ"
+            ]
+        },
+        "correct_index": 2,
+        "explanation": "Theo quy định của hầu hết các quốc gia, khoản vay trong hợp đồng này không vượt quá 80% giá trị tài sản tài trợ, nên phương án nêu đúng mức trần này là đáp án. Các mức 60%, 100% và 50% không khớp với quy định phổ biến nên đều sai.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2008:5",
+            "task": "NEUR-TTV_b2008",
+            "pid": "26ab21.622",
+            "quote": "Theo quy định của hầu",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "ok",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 2,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b2008:5"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af74300579905f5c7ca913d",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong phương pháp đấu thầu kiểu Hà Lan khi phát hành trái phiếu, mức lãi suất nào được áp dụng cho tất cả các đơn vị trúng thầu?",
+            "options": [
+                "Mức lãi suất thấp nhất trong số các đơn vị trúng thầu",
+                "Mức lãi suất do từng đơn vị tự đưa ra khi đặt thầu",
+                "Mức lãi suất trung bình của tất cả các đơn vị tham gia đấu thầu",
+                "Mức lãi suất cao nhất trong số các đơn vị trúng thầu"
+            ]
+        },
+        "correct_index": 3,
+        "explanation": "Theo phương pháp Hà Lan, mức lãi suất cao nhất trong nhóm trúng thầu được áp dụng thống nhất cho mọi đơn vị trúng thầu. Phương án dùng lãi suất thấp nhất hay lãi suất do từng đơn vị đưa ra là đặc điểm của cách khác, còn lãi suất trung bình không được quy định trong phương pháp này.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b1014:26",
+            "task": "NEUR-TTV_b1014",
+            "pid": "26ab21.566",
+            "quote": "Nếu theo phương pháp đấu thầu kiểu Hà Lan thì mức lãi suất cao",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "good",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 3,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b1014:26",
+                "prev_revision": {
+                    "content": {
+                        "image": null,
+                        "code": null,
+                        "question": "Theo phương pháp đấu thầu kiểu Hà Lan, mức lãi suất áp dụng cho các đơn vị trúng thầu được xác định như thế nào?",
+                        "options": [
+                            "Mức lãi suất thấp nhất trong số các đơn vị trúng thầu áp dụng cho tất cả",
+                            "Mỗi đơn vị trúng thầu được hưởng đúng mức lãi suất do mình đưa ra",
+                            "Mức lãi suất cao nhất trong số các đơn vị trúng thầu áp dụng cho tất cả",
+                            "Mức lãi suất trung bình của toàn bộ đơn vị tham gia đấu thầu áp dụng cho tất cả"
+                        ]
+                    },
+                    "correct_index": 2,
+                    "explanation": "Trong đấu thầu kiểu Hà Lan, mức lãi suất cao nhất của các đơn vị trúng thầu được áp dụng cho tất cả. Phương án mỗi đơn vị hưởng lãi suất riêng là đặc điểm của kiểu Hoa Kỳ, còn mức thấp nhất hay trung bình không đúng.",
+                    "level": "medium",
+                    "quote": "Nếu theo phương pháp đấu thầu kiểu Hà Lan thì mức lãi suất cao nhất sẽ áp dụng cho tất cả các đơn vị trúng thầu."
+                }
+            }
+        },
+        "created_at": "2026-11-14T08:30:34.000Z",
+        "updated_at": "2026-11-25T14:39:09.887Z"
+    },
+    {
+        "_id": "6af82ce8688caf5ec2dbeb99",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "easy",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong quy trình thuê mua ba bên có sự tham gia của nhà cung cấp, bước nào đầu tiên diễn ra?",
+            "options": [
+                "Người cho thuê tiến hành thẩm định, đàm phán và ký kết hợp đồng thuê mua.",
+                "Nhà cung cấp giao thiết bị trực tiếp cho người thuê.",
+                "Người cho thuê trả tiền theo hợp đồng mua thiết bị cho nhà cung cấp.",
+                "Người thuê gửi đề nghị kèm hồ sơ đăng ký thuê mua đến người cho thuê."
+            ]
+        },
+        "correct_index": 3,
+        "explanation": "Theo trình tự của quy trình, người thuê là bên khởi đầu bằng việc gửi đề nghị kèm hồ sơ đăng ký thuê mua cho người cho thuê. Sau đó người cho thuê mới thẩm định và ký hợp đồng thuê mua. Các phương án còn lại đều đảo lộn thứ tự, đặt các bước diễn ra sau lên trước.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2012:3",
+            "task": "NEUR-TTV_b2012",
+            "pid": "26ab21.633",
+            "quote": "tài trợ ba bên có sự tham gia của nhà cung",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "ok",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 2,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b2012:3"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af82c70c4b61f8455c1f973",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "easy",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong hợp đồng thuê mua, yếu tố nào được xem là khoản chi phí lớn nhất, ảnh hưởng mạnh nhất đến giá phí thuê mua?",
+            "options": [
+                "Chi phí marketing phục vụ giao dịch",
+                "Chi phí quản lý của công ty cho thuê",
+                "Chi phí mua tài sản cho thuê",
+                "Chi phí công chứng và hoa hồng môi giới"
+            ]
+        },
+        "correct_index": 2,
+        "explanation": "Chi phí mua tài sản được xác định là khoản chi phí lớn nhất và có ảnh hưởng mạnh đến giá thuê mua, vì nó phụ thuộc vào cơ cấu vốn, quy mô vốn đầu tư, thời hạn thuê và chi phí sử dụng vốn. Chi phí marketing, chi phí quản lý và chi phí công chứng, môi giới chỉ là các khoản phụ, không quyết định mức giá thuê ở mức tương tự.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2010:38",
+            "task": "NEUR-TTV_b2010",
+            "pid": "26ab21.647",
+            "quote": "Đây được xác định là khoản chi phí lớn nhất có ảnh hưởng mạnh",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+            "rewrite": {
+                "by": "claude-haiku-5-5",
+                "tier": "good",
+                "src": "consensus-fix-20261123",
+                "mode": "fix",
+                "at": "2026-11-25T14:38:52.000Z",
+                "score": 3,
+                "old_score": null,
+                "of": "neur-gen-2026-11:NEUR-TTV_b2010:38"
+            }
+        },
+        "created_at": "2026-11-25T14:38:52.000Z",
+        "updated_at": "2026-11-25T14:38:52.000Z"
+    },
+    {
+        "_id": "6af82a1822ff337290d13b0c",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Điều kiện bắt buộc nào về thời gian áp dụng cho hợp đồng thuê mua thuần tại thị trường Việt Nam để đảm bảo tính hợp lệ của giao dịch?",
+            "options": [
+                "Thời hạn hợp đồng phải tương ứng với ít nhất 60% tổng thời gian khấu hao của tài sản thuê.",
+                "Thời hạn hợp đồng phải bằng 75% thời gian khấu hao của tài sản thuê.",
+                "Thời hạn hợp đồng phải bằng 50% thời gian khấu hao của tài sản thuê.",
+                "Thời hạn hợp đồng phải bằng toàn bộ thời gian khấu hao của tài sản thuê."
+            ]
+        },
+        "correct_index": 0,
+        "explanation": "Quy định tại Việt Nam yêu cầu thời hạn thuê mua thuần phải đạt mức tối thiểu bằng 60% thời gian khấu hao của tài sản. Các phương án khác không chính xác vì đưa ra các tỷ lệ phần trăm khác nhau so với quy chuẩn pháp luật hiện hành. Tỷ lệ 50% hoặc 75% đều không phải là ngưỡng pháp lý bắt buộc cho loại hình này.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:61",
+            "task": "NEUR-TTV_b2000",
+            "pid": "26ab21.613",
+            "quote": "Tại Việt Nam, thời hạn thuê ít nhất phải bằng 60% thời gian cần thiết để khấu hao tài sản thuê.",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-15T02:15:21.000Z",
+        "updated_at": "2026-11-15T02:15:21.000Z"
+    },
+    {
+        "_id": "6af82a18451a4a50e4d42fa6",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "hard",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Khi một nhà đầu tư vay tiền để mua bất động sản và dùng chính bất động sản đó làm tài sản đảm bảo cho khoản vay, đặc điểm nào dưới đây mô tả chính xác bản chất của khoản vay này?",
+            "options": [
+                "Đây là công cụ nợ được tài trợ cho hoạt động đầu tư và được đảm bảo bằng tài sản mua",
+                "Đây là công cụ nợ không có tài sản đảm bảo nhưng được bảo lãnh bởi chính phủ",
+                "Đây là công cụ nợ được phát hành dưới dạng chứng khoán để huy động vốn từ công chúng",
+                "Đây là khoản vay ngắn hạn dùng để tài trợ cho các hoạt động kinh doanh thường nhật"
+            ]
+        },
+        "correct_index": 0,
+        "explanation": "Vay thế chấp là công cụ nợ tài trợ cho đầu tư vào tài sản và được đảm bảo bằng chính tài sản đó. Các phương án khác mô tả các hình thức vay vốn khác như vay tín chấp, vay ngắn hạn, hoặc phát hành trái phiếu, không khớp với định nghĩa của vay thế chấp.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:16",
+            "task": "NEUR-TTV_b2000",
+            "pid": "26ab21.592",
+            "quote": "Vay thế chấp là một công cụ nợ tài trợ cho hoạt động đầu tư vào tài sản, khoản nợ này được đảm bảo bằng tài sản sẽ mua",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-15T02:15:21.000Z",
+        "updated_at": "2026-11-15T02:15:21.000Z"
+    },
+    {
+        "_id": "6af82a18ec7dd41bf6476377",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "easy",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Cơ chế nào dưới đây giúp hoạt động thuê mua thúc đẩy quá trình đổi mới công nghệ trong các doanh nghiệp?",
+            "options": [
+                "Cho phép doanh nghiệp sở hữu ngay lập tức tài sản mà không cần trả tiền",
+                "Đưa các loại máy móc có trình độ công nghệ tiên tiến vào sử dụng cho doanh nghiệp",
+                "Giúp doanh nghiệp vay vốn ngân hàng với lãi suất thấp hơn thị trường",
+                "Tăng cường khả năng tích lũy vốn nội bộ thông qua việc bán tài sản cũ"
+            ]
+        },
+        "correct_index": 1,
+        "explanation": "Thuê mua thúc đẩy đổi mới công nghệ bằng cách cho phép doanh nghiệp tiếp cận và sử dụng các thiết bị hiện đại mà không cần sở hữu ngay lập tức. Các phương án sai về việc sở hữu ngay, vay vốn ngân hàng hay bán tài sản cũ không phản ánh đúng cơ chế chính của thuê mua trong việc nâng cao trình độ công nghệ.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b2000:43",
+            "task": "NEUR-TTV_b2000",
+            "pid": "26ab21.609",
+            "quote": "Thuê mua cũng góp phần thúc đẩy đổi mới công nghệ, thiết bị, cải tiến khoa học kỹ thuật. Thông qua tín dụng thuê mua, các loại máy móc, thiết bị có trình độ công nghệ tiên tiến được đưa vào các doanh nghiệp",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-15T02:15:21.000Z",
+        "updated_at": "2026-11-15T02:15:21.000Z"
+    },
+    {
+        "_id": "6af7406c755b40c9ece0b3e2",
+        "set_id": null,
+        "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+        "book_id": [
+            "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+        ],
+        "subject_id": "6af653007e76483df139f490",
+        "chapter_id": "chuong_8",
+        "level": "medium",
+        "bloom_level": null,
+        "difficulty": 0,
+        "question_type": "mcq_single",
+        "content": {
+            "image": null,
+            "code": null,
+            "question": "Trong đấu thầu kết hợp, khối lượng trái phiếu đấu thầu không cạnh tranh lãi suất tối đa là bao nhiêu phần trăm tổng khối lượng thông báo phát hành?",
+            "options": [
+                "70% tổng khối lượng thông báo phát hành",
+                "50% tổng khối lượng thông báo phát hành",
+                "20% tổng khối lượng thông báo phát hành",
+                "30% tổng khối lượng thông báo phát hành"
+            ]
+        },
+        "correct_index": 3,
+        "explanation": "Khi áp dụng đấu thầu kết hợp, khối lượng đấu thầu không cạnh tranh lãi suất không vượt quá 30% tổng khối lượng thông báo phát hành. Các mức 20%, 50% hay 70% không đúng quy định nêu.",
+        "approved": true,
+        "approved_by": null,
+        "approved_at": null,
+        "source": "ai-generated",
+        "is_visible_for_practice": true,
+        "status": "published",
+        "lang": "vi",
+        "deleted_at": null,
+        "created_via_api_client": null,
+        "external_id": null,
+        "tags": [],
+        "gen_tag": "neur-gen-2026-11",
+        "metadata": {
+            "neur_key": "neur-gen-2026-11:NEUR-TTV_b1003:35",
+            "task": "NEUR-TTV_b1003",
+            "pid": "26ab21.563",
+            "quote": "Đấu thầu không cạnh tranh lãi suất là việc các tổ chức tham gia đấu thầu không đưa",
+            "section": "8.3. THỊ TRƯỜNG TÍN DỤNG THUÊ MUA",
+            "generator": "qwen3.5-35b-a3b-int4"
+        },
+        "created_at": "2026-11-13T19:50:39.000Z",
+        "updated_at": "2026-11-13T19:50:39.000Z"
+    }
+]
