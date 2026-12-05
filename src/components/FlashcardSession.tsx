@@ -7,9 +7,10 @@ import {
   SrsLevel,
   SrsScheduleConfig,
 } from '../types';
-import { ArrowLeft, Check, RotateCcw } from 'lucide-react';
+import { ArrowLeft, Check, Presentation, RotateCcw } from 'lucide-react';
 import { ContentRenderer } from './ContentRenderer';
 import AudioControlsBar from './AudioControlsBar';
+import PdfViewerModal from './PdfViewerModal';
 import { audioEngine, AudioStateSnapshot } from '../utils/audioEngine';
 import { useLongPressSpeak } from '../utils/useLongPressSpeak';
 import {
@@ -51,6 +52,8 @@ export default function FlashcardSession({
   );
   const [completedCount, setCompletedCount] = useState<number>(resumedCompletedCount);
   const [isFlipped, setIsFlipped] = useState<boolean>(false);
+  const [isPdfModalOpen, setIsPdfModalOpen] = useState<boolean>(false);
+  const [keyboardHeldTarget, setKeyboardHeldTarget] = useState<'space' | 'zero' | null>(null);
   const [audioState, setAudioState] = useState<AudioStateSnapshot>(() => audioEngine.getSnapshot());
 
   const currentQuestion = queue[0] || null;
@@ -96,20 +99,117 @@ export default function FlashcardSession({
   // Auto-read question when moving to a new card
   useEffect(() => {
     if (!currentQuestion) return;
+    let readTimer: ReturnType<typeof setTimeout> | null = null;
     if (audioEngine.getSnapshot().prefs.autoReadQuestion) {
       const text = currentQuestion.content.split(/(?=Cách hỏi\s*\d*:|cách hỏi\s*\d*:)/i)[0];
-      audioEngine.speakText(text).catch(() => {});
+      readTimer = setTimeout(() => {
+        audioEngine.speakText(text).catch(() => {});
+      }, 70);
     } else {
       audioEngine.stopSpeaking();
     }
     return () => {
+      if (readTimer) clearTimeout(readTimer);
       audioEngine.stopSpeaking();
     };
   }, [currentQuestion?.uid]);
 
+  // Hold Space (~0.4s) to read correct answer; Hold 0 (~0.4s) to read explanation when flipped
+  useEffect(() => {
+    if (!currentQuestion || isPdfModalOpen) return;
+
+    let spaceTimer: ReturnType<typeof setTimeout> | null = null;
+    let zeroTimer: ReturnType<typeof setTimeout> | null = null;
+
+    const clearTimers = () => {
+      if (spaceTimer) {
+        clearTimeout(spaceTimer);
+        spaceTimer = null;
+      }
+      if (zeroTimer) {
+        clearTimeout(zeroTimer);
+        zeroTimer = null;
+      }
+      setKeyboardHeldTarget(null);
+    };
+
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (
+        e.target instanceof HTMLInputElement ||
+        e.target instanceof HTMLTextAreaElement ||
+        e.target instanceof HTMLSelectElement
+      ) {
+        return;
+      }
+
+      if (e.code === 'Space' || e.key === ' ') {
+        e.preventDefault();
+        if (e.repeat) return;
+        const cKey = currentQuestion.correct_answer?.trim().toUpperCase() || 'A';
+        const cText = currentQuestion.options?.[cKey] || '';
+        if (!cText) return;
+
+        setKeyboardHeldTarget('space');
+        if (spaceTimer) clearTimeout(spaceTimer);
+        spaceTimer = setTimeout(() => {
+          setKeyboardHeldTarget(null);
+          audioEngine.unlockAndResume().catch(() => {});
+          audioEngine.speakText(`Đáp án đúng: ${cKey}. ${cText}`).catch(() => {});
+        }, 400);
+        return;
+      }
+
+      if (e.key === '0') {
+        if (e.repeat) return;
+        if (!isFlipped || !currentQuestion.explanation) return;
+
+        setKeyboardHeldTarget('zero');
+        if (zeroTimer) clearTimeout(zeroTimer);
+        zeroTimer = setTimeout(() => {
+          setKeyboardHeldTarget(null);
+          audioEngine.unlockAndResume().catch(() => {});
+          audioEngine.speakText(`Giải thích: ${currentQuestion.explanation}`).catch(() => {});
+        }, 400);
+      }
+    };
+
+    const handleKeyUp = (e: KeyboardEvent) => {
+      if (e.code === 'Space' || e.key === ' ') {
+        if (spaceTimer) {
+          clearTimeout(spaceTimer);
+          spaceTimer = null;
+        }
+        setKeyboardHeldTarget((prev) => (prev === 'space' ? null : prev));
+      } else if (e.key === '0') {
+        if (zeroTimer) {
+          clearTimeout(zeroTimer);
+          zeroTimer = null;
+        }
+        setKeyboardHeldTarget((prev) => (prev === 'zero' ? null : prev));
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    window.addEventListener('keyup', handleKeyUp);
+    window.addEventListener('blur', clearTimers);
+    return () => {
+      clearTimers();
+      window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('keyup', handleKeyUp);
+      window.removeEventListener('blur', clearTimers);
+    };
+  }, [currentQuestion, isFlipped, isPdfModalOpen]);
+
   const handleUpdateAudioPrefs = (partial: Partial<AudioPreferences>) => {
-    audioEngine.unlockAndResume().catch(() => {});
-    audioEngine.updatePrefs(partial);
+    audioEngine.unlockSync();
+    const updated = audioEngine.updatePrefs(partial);
+    if (partial.autoReadQuestion === true && updated.autoReadQuestion && currentQuestion) {
+      const text = currentQuestion.content.split(/(?=Cách hỏi\s*\d*:|cách hỏi\s*\d*:)/i)[0];
+      audioEngine.speakText(text).catch(() => {});
+    } else if (partial.autoReadQuestion === false) {
+      audioEngine.stopSpeaking();
+    }
   };
 
   const frontText = currentQuestion
@@ -132,14 +232,14 @@ export default function FlashcardSession({
   });
 
   const handleFlip = () => {
-    audioEngine.unlockAndResume().catch(() => {});
+    audioEngine.unlockSync();
     audioEngine.stopSpeaking();
     setIsFlipped((prev) => !prev);
   };
 
   const handleRate = (level: SrsLevel) => {
     if (!currentQuestion) return;
-    audioEngine.unlockAndResume().catch(() => {});
+    audioEngine.unlockSync();
     audioEngine.stopSpeaking();
 
     const isRecallSuccess = level >= 3;
@@ -244,6 +344,12 @@ export default function FlashcardSession({
           onBack();
         }}
         isSpeaking={audioState.isSpeaking}
+        autoplayBlocked={audioState.autoplayBlocked}
+        onSpeakQuestion={() => {
+          if (!currentQuestion) return;
+          audioEngine.unlockSync();
+          audioEngine.speakText(isFlipped ? backSpeakText : frontText).catch(() => {});
+        }}
         onStopSpeaking={() => audioEngine.stopSpeaking()}
         prefs={audioState.prefs}
         onUpdatePrefs={handleUpdateAudioPrefs}
@@ -346,9 +452,11 @@ export default function FlashcardSession({
                 return (
                   <div
                     key={key}
-                    className={`p-3 border-2 flex items-start gap-3 text-sm sm:text-base ${
+                    className={`p-3 border-2 flex items-start gap-3 text-sm sm:text-base transition-colors ${
                       isAns
-                        ? 'border-semantic-success bg-semantic-success/10 font-bold text-ink'
+                        ? `border-semantic-success bg-semantic-success/10 font-bold text-ink ${
+                            keyboardHeldTarget === 'space' ? 'ring-2 ring-primary-yellow' : ''
+                          }`
                         : 'border-ink/15 bg-canvas text-slate'
                     }`}
                   >
@@ -361,7 +469,11 @@ export default function FlashcardSession({
             </div>
 
             {currentQuestion.explanation && (
-              <div className="bg-surface-soft border-2 border-ink p-4 text-sm sm:text-[15px] leading-relaxed">
+              <div
+                className={`bg-surface-soft border-2 border-ink p-4 text-sm sm:text-[15px] leading-relaxed transition-colors ${
+                  keyboardHeldTarget === 'zero' ? 'ring-2 ring-primary-yellow bg-primary-yellow/20' : ''
+                }`}
+              >
                 <p className="font-black uppercase tracking-wider text-xs mb-2 text-ink">Giải thích</p>
                 <ContentRenderer content={currentQuestion.explanation} />
                 {currentQuestion.quote && (
@@ -420,6 +532,33 @@ export default function FlashcardSession({
           </div>
         </div>
       )}
+
+      {currentQuestion.chapterId &&
+        currentQuestion.chapterId > 0 &&
+        currentQuestion.chapterId < 100 && (
+          <div className="mt-5 bg-white border-2 border-ink p-3.5 sm:px-5 flex flex-wrap items-center justify-between gap-3">
+            <span className="text-xs sm:text-sm font-medium text-slate">
+              Xem tài liệu giáo trình Chương {currentQuestion.chapterId}
+            </span>
+            <button
+              type="button"
+              onClick={() => setIsPdfModalOpen(true)}
+              className="btn-secondary px-4 py-2 flex items-center justify-center gap-2 text-xs cursor-pointer whitespace-nowrap"
+            >
+              <Presentation strokeWidth={2.5} className="w-4 h-4" />
+              Xem giáo trình
+            </button>
+          </div>
+        )}
+
+      <PdfViewerModal
+        isOpen={isPdfModalOpen}
+        onClose={() => setIsPdfModalOpen(false)}
+        fileUrl={currentQuestion.chapterId ? `/slide/c${currentQuestion.chapterId}.pdf` : ''}
+        title={
+          currentQuestion.chapterId ? `Giáo trình Chương ${currentQuestion.chapterId}` : 'Giáo trình'
+        }
+      />
     </div>
   );
 }

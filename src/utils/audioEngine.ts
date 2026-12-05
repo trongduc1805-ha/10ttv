@@ -13,8 +13,13 @@ type WindowWithWebkitAudio = Window & {
 
 export interface AudioStateSnapshot {
   isSpeaking: boolean;
+  autoplayBlocked: boolean;
   prefs: AudioPreferences;
 }
+
+// Minimal 44-byte silent PCM WAV to bless persistent HTMLAudioElement on iOS Safari gestures
+const SILENT_WAV_DATA_URI =
+  'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
 
 class PwaAudioEngine {
   private ctx: AudioContext | null = null;
@@ -26,10 +31,18 @@ class PwaAudioEngine {
   private currentBgmUrl: string | null = null;
   private bgmLoading = false;
 
+  // Persistent HTMLAudioElement for reliable iOS Safari / iOS PWA TTS playback
+  private ttsAudio: HTMLAudioElement | null = null;
+  private ttsAudioUnlocked = false;
   private activeTtsSource: AudioBufferSourceNode | null = null;
+  private activePlaybackCleanup: (() => void) | null = null;
+
   private speakSessionId = 0;
   private isSpeakingNow = false;
+  private autoplayBlockedNow = false;
+  private pendingBlockedText: string | null = null;
 
+  private ttsBlobUrlCache = new Map<string, string>();
   private audioBufferCache = new Map<string, AudioBuffer>();
   private sfxBufferCache = new Map<string, AudioBuffer>();
   private prefs: AudioPreferences = loadAudioPrefs();
@@ -39,8 +52,19 @@ class PwaAudioEngine {
   constructor() {
     this.prefs = loadAudioPrefs();
     if (typeof window !== 'undefined') {
+      this.initTtsAudioElement();
       this.bindLifecycleHandlers();
     }
+  }
+
+  private initTtsAudioElement() {
+    if (this.ttsAudio || typeof Audio === 'undefined') return;
+    const audio = new Audio();
+    audio.preload = 'auto';
+    audio.setAttribute('playsinline', '');
+    audio.setAttribute('webkit-playsinline', '');
+    (audio as HTMLAudioElement & { playsInline?: boolean }).playsInline = true;
+    this.ttsAudio = audio;
   }
 
   private setPlaybackAudioSession() {
@@ -86,27 +110,78 @@ class PwaAudioEngine {
     return this.ctx;
   }
 
-  public async unlockAndResume(): Promise<void> {
-    const ctx = this.ensureContext();
-    if (!ctx) return;
-
+  /**
+   * Synchronously unlocks iOS Safari WebAudio + HTMLAudioElement inside a user gesture
+   * (touchend / pointerup / click / keydown). Do NOT await anything before calling play/start!
+   */
+  public unlockSync(): void {
     this.setPlaybackAudioSession();
-    await this.resumeContext();
+    this.initTtsAudioElement();
 
-    // Play 1-sample silent buffer to unlock iOS WebKit audio hardware
-    try {
-      const silent = ctx.createBuffer(1, 1, 22050);
-      const src = ctx.createBufferSource();
-      src.buffer = silent;
-      src.connect(ctx.destination);
-      src.start(0);
-    } catch {
-      // Safe no-op
+    const ctx = this.ensureContext();
+    if (ctx) {
+      if ((ctx.state as string) !== 'running') {
+        ctx.resume().catch(() => {});
+      }
+      try {
+        const silent = ctx.createBuffer(1, 1, 22050);
+        const src = ctx.createBufferSource();
+        src.buffer = silent;
+        src.connect(ctx.destination);
+        src.start(0);
+      } catch {
+        // Ignore
+      }
+    }
+
+    if (this.ttsAudio && !this.ttsAudioUnlocked && !this.isSpeakingNow) {
+      try {
+        this.ttsAudio.volume = 0.001;
+        this.ttsAudio.src = SILENT_WAV_DATA_URI;
+        const p = this.ttsAudio.play();
+        if (p && typeof p.then === 'function') {
+          p.then(() => {
+            this.ttsAudioUnlocked = true;
+            if (this.ttsAudio && !this.isSpeakingNow) {
+              this.ttsAudio.pause();
+              this.ttsAudio.volume = 1;
+            }
+          }).catch(() => {
+            if (this.ttsAudio) this.ttsAudio.volume = 1;
+          });
+        }
+      } catch {
+        // Ignore
+      }
+    }
+
+    // Warm up speechSynthesis voice list on iOS Safari
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      try {
+        window.speechSynthesis.getVoices();
+      } catch {
+        // Ignore
+      }
+    }
+
+    if (this.autoplayBlockedNow) {
+      this.autoplayBlockedNow = false;
+      this.notify();
+      const pending = this.pendingBlockedText;
+      if (pending && this.prefs.autoReadQuestion && !this.isSpeakingNow) {
+        this.pendingBlockedText = null;
+        this.speakText(pending).catch(() => {});
+      }
     }
 
     if (this.prefs.bgmEnabled && this.currentBgmUrl && !this.bgmSource) {
       this.startBgm(this.currentBgmUrl).catch(() => {});
     }
+  }
+
+  public async unlockAndResume(): Promise<void> {
+    this.unlockSync();
+    await this.resumeContext();
   }
 
   private async resumeContext(): Promise<void> {
@@ -125,8 +200,8 @@ class PwaAudioEngine {
     if (this.lifecycleBound || typeof window === 'undefined') return;
     this.lifecycleBound = true;
 
-    const handleFirstGesture = () => {
-      this.unlockAndResume().catch(() => {});
+    const handleActivation = () => {
+      this.unlockSync();
     };
 
     const handleResume = () => {
@@ -139,12 +214,24 @@ class PwaAudioEngine {
       });
     };
 
-    window.addEventListener('pointerdown', handleFirstGesture, { passive: true });
-    window.addEventListener('touchstart', handleFirstGesture, { passive: true });
-    window.addEventListener('keydown', handleFirstGesture, { passive: true });
+    // Capture phase ensures iOS WebKit audio unlock runs synchronously BEFORE React updates/unmounts
+    window.addEventListener('touchend', handleActivation, { capture: true, passive: true });
+    window.addEventListener('pointerup', handleActivation, { capture: true, passive: true });
+    window.addEventListener('click', handleActivation, { capture: true, passive: true });
+    window.addEventListener('keydown', handleActivation, { capture: true, passive: true });
     document.addEventListener('visibilitychange', handleResume);
     window.addEventListener('pageshow', handleResume);
     window.addEventListener('focus', handleResume);
+
+    if ('speechSynthesis' in window && typeof window.speechSynthesis.addEventListener === 'function') {
+      window.speechSynthesis.addEventListener('voiceschanged', () => {
+        try {
+          window.speechSynthesis.getVoices();
+        } catch {
+          // Ignore
+        }
+      });
+    }
   }
 
   private applyGainLevels() {
@@ -168,6 +255,7 @@ class PwaAudioEngine {
   public getSnapshot(): AudioStateSnapshot {
     return {
       isSpeaking: this.isSpeakingNow,
+      autoplayBlocked: this.autoplayBlockedNow,
       prefs: { ...this.prefs },
     };
   }
@@ -181,6 +269,7 @@ class PwaAudioEngine {
   }
 
   public updatePrefs(partial: Partial<AudioPreferences>): AudioPreferences {
+    this.unlockSync();
     this.prefs = { ...this.prefs, ...partial };
     saveAudioPrefs(this.prefs);
     this.applyGainLevels();
@@ -189,10 +278,6 @@ class PwaAudioEngine {
       this.stopBgmNode();
     } else if (this.currentBgmUrl && !this.bgmSource) {
       this.startBgm(this.currentBgmUrl).catch(() => {});
-    }
-
-    if (!this.prefs.autoReadQuestion && partial.autoReadQuestion === false && this.isSpeakingNow) {
-      // Keep manual reading if triggered explicitly, only prefs update
     }
 
     this.notify();
@@ -218,6 +303,8 @@ class PwaAudioEngine {
 
     try {
       await this.resumeContext();
+      if ((ctx.state as string) !== 'running') return;
+
       let buffer = this.sfxBufferCache.get(url);
       if (!buffer) {
         const res = await fetch(url);
@@ -237,7 +324,7 @@ class PwaAudioEngine {
       this.bgmSource = src;
       this.applyGainLevels();
     } catch {
-      // Ignore autoplay errors prior to user gesture; unlockAndResume will start it
+      // Ignore autoplay errors prior to user gesture; unlockSync will start it
     } finally {
       this.bgmLoading = false;
     }
@@ -282,19 +369,37 @@ class PwaAudioEngine {
       src.connect(this.sfxGain);
       src.start(0);
     } catch {
-      // Fallback to basic Audio element if WebAudio decode unavailable
       try {
         const audio = new Audio(url);
+        audio.setAttribute('playsinline', '');
         audio.volume = Math.min(1, this.prefs.volume);
         await audio.play();
       } catch {
-        // Ignore missing/empty audio assets
+        // Ignore
       }
     }
   }
 
   public stopSpeaking() {
     this.speakSessionId += 1;
+
+    if (this.activePlaybackCleanup) {
+      try {
+        this.activePlaybackCleanup();
+      } catch {
+        // Ignore
+      }
+      this.activePlaybackCleanup = null;
+    }
+
+    if (this.ttsAudio) {
+      try {
+        this.ttsAudio.pause();
+      } catch {
+        // Ignore
+      }
+    }
+
     if (this.activeTtsSource) {
       try {
         this.activeTtsSource.onended = null;
@@ -329,45 +434,127 @@ class PwaAudioEngine {
     }
   }
 
-  private async fetchAndDecodeTtsChunk(chunk: string): Promise<AudioBuffer> {
-    const cached = this.audioBufferCache.get(chunk);
-    if (cached) return cached;
-
-    const ctx = this.ensureContext();
-    if (!ctx) throw new Error('AudioContext unavailable');
+  private async fetchTtsBlobUrl(chunk: string): Promise<string> {
+    const cachedUrl = this.ttsBlobUrlCache.get(chunk);
+    if (cachedUrl) return cachedUrl;
 
     const res = await fetch(`/api/tts?q=${encodeURIComponent(chunk)}`);
     if (!res.ok) {
       throw new Error(`TTS endpoint failed: ${res.status}`);
     }
-    const arr = await res.arrayBuffer();
-    const decoded = await ctx.decodeAudioData(arr);
 
-    if (this.audioBufferCache.size >= 250) {
-      const oldest = this.audioBufferCache.keys().next().value;
-      if (oldest) this.audioBufferCache.delete(oldest);
+    const blob = await res.blob();
+    if (blob.size < 64) {
+      throw new Error('TTS returned empty audio payload');
     }
-    this.audioBufferCache.set(chunk, decoded);
-    return decoded;
+
+    const objectUrl = URL.createObjectURL(blob);
+    if (this.ttsBlobUrlCache.size >= 250) {
+      const oldestKey = this.ttsBlobUrlCache.keys().next().value;
+      if (oldestKey) {
+        const oldUrl = this.ttsBlobUrlCache.get(oldestKey);
+        if (oldUrl) URL.revokeObjectURL(oldUrl);
+        this.ttsBlobUrlCache.delete(oldestKey);
+      }
+    }
+    this.ttsBlobUrlCache.set(chunk, objectUrl);
+    return objectUrl;
   }
 
-  private playBufferChunk(buffer: AudioBuffer, sessionId: number): Promise<void> {
-    return new Promise((resolve) => {
-      if (sessionId !== this.speakSessionId || !this.ctx || !this.ttsGain) {
-        resolve();
-        return;
-      }
+  private async playViaAudioElement(
+    blobUrl: string,
+    sessionId: number
+  ): Promise<'ok' | 'blocked' | 'error'> {
+    this.initTtsAudioElement();
+    const audio = this.ttsAudio;
+    if (!audio || sessionId !== this.speakSessionId) return 'ok';
 
-      const src = this.ctx.createBufferSource();
-      src.buffer = buffer;
-      src.connect(this.ttsGain);
+    return new Promise((resolve) => {
+      let settled = false;
+      const watchdog = setTimeout(() => {
+        finish('ok');
+      }, 30000);
+
+      const finish = (outcome: 'ok' | 'blocked' | 'error') => {
+        if (settled) return;
+        settled = true;
+        clearTimeout(watchdog);
+        audio.onended = null;
+        audio.onerror = null;
+        if (this.activePlaybackCleanup === cleanup) {
+          this.activePlaybackCleanup = null;
+        }
+        resolve(outcome);
+      };
+
+      const cleanup = () => {
+        finish('ok');
+      };
+      this.activePlaybackCleanup = cleanup;
+
+      audio.onended = () => finish('ok');
+      audio.onerror = () => finish('error');
+
+      try {
+        audio.pause();
+        audio.volume = 1;
+        audio.src = blobUrl;
+        audio.load();
+        const playPromise = audio.play();
+        if (playPromise && typeof playPromise.then === 'function') {
+          playPromise
+            .then(() => {
+              this.ttsAudioUnlocked = true;
+            })
+            .catch((err) => {
+              const name = err instanceof Error ? err.name : '';
+              if (name === 'NotAllowedError') {
+                finish('blocked');
+              } else if (name === 'AbortError') {
+                finish('ok');
+              } else {
+                finish('error');
+              }
+            });
+        }
+      } catch (err) {
+        const name = err instanceof Error ? err.name : '';
+        finish(name === 'NotAllowedError' ? 'blocked' : 'error');
+      }
+    });
+  }
+
+  private async playViaWebAudio(chunk: string, blobUrl: string, sessionId: number): Promise<boolean> {
+    const ctx = this.ensureContext();
+    if (!ctx || !this.ttsGain) return false;
+    await this.resumeContext();
+    if ((ctx.state as string) !== 'running') return false;
+
+    let decoded = this.audioBufferCache.get(chunk);
+    if (!decoded) {
+      const res = await fetch(blobUrl);
+      const arr = await res.arrayBuffer();
+      decoded = await ctx.decodeAudioData(arr);
+      if (this.audioBufferCache.size >= 150) {
+        const oldest = this.audioBufferCache.keys().next().value;
+        if (oldest) this.audioBufferCache.delete(oldest);
+      }
+      this.audioBufferCache.set(chunk, decoded);
+    }
+
+    if (sessionId !== this.speakSessionId) return true;
+
+    return new Promise((resolve) => {
+      const src = ctx.createBufferSource();
+      src.buffer = decoded!;
+      src.connect(this.ttsGain!);
       this.activeTtsSource = src;
 
       src.onended = () => {
         if (this.activeTtsSource === src) {
           this.activeTtsSource = null;
         }
-        resolve();
+        resolve(true);
       };
 
       try {
@@ -376,7 +563,7 @@ class PwaAudioEngine {
         if (this.activeTtsSource === src) {
           this.activeTtsSource = null;
         }
-        resolve();
+        resolve(false);
       }
     });
   }
@@ -394,12 +581,17 @@ class PwaAudioEngine {
         // Ignore
       }
 
-      const voices = window.speechSynthesis.getVoices();
-      const viVoice =
-        voices.find((v) => v.lang.toLowerCase().startsWith('vi')) ||
-        voices.find((v) => v.lang.toLowerCase().includes('vi'));
-
       let index = 0;
+
+      const pickVietnameseVoice = () => {
+        const voices = window.speechSynthesis.getVoices();
+        return (
+          voices.find((v) => v.lang.toLowerCase() === 'vi-vn' || v.lang.toLowerCase() === 'vi_vn') ||
+          voices.find((v) => v.lang.toLowerCase().startsWith('vi')) ||
+          voices.find((v) => v.name.toLowerCase().includes('linh')) ||
+          voices.find((v) => v.name.toLowerCase().includes('vietnam'))
+        );
+      };
 
       const speakNext = () => {
         if (sessionId !== this.speakSessionId || index >= chunks.length) {
@@ -407,22 +599,42 @@ class PwaAudioEngine {
           return;
         }
 
-        const utterance = new SpeechSynthesisUtterance(chunks[index]);
+        const chunkText = chunks[index];
+        const utterance = new SpeechSynthesisUtterance(chunkText);
         utterance.lang = 'vi-VN';
+        const viVoice = pickVietnameseVoice();
         if (viVoice) utterance.voice = viVoice;
         utterance.rate = 1.0;
 
+        let done = false;
+        const safetyTimer = setTimeout(() => {
+          if (done) return;
+          done = true;
+          index += 1;
+          speakNext();
+        }, Math.max(4500, chunkText.length * 140));
+
         utterance.onend = () => {
+          if (done) return;
+          done = true;
+          clearTimeout(safetyTimer);
           index += 1;
           speakNext();
         };
         utterance.onerror = () => {
+          if (done) return;
+          done = true;
+          clearTimeout(safetyTimer);
           resolve();
         };
 
         try {
+          if (window.speechSynthesis.paused) {
+            window.speechSynthesis.resume();
+          }
           window.speechSynthesis.speak(utterance);
         } catch {
+          clearTimeout(safetyTimer);
           resolve();
         }
       };
@@ -440,31 +652,25 @@ class PwaAudioEngine {
     const chunks = splitTextForTts(cleaned, 170);
     if (chunks.length === 0) return;
 
+    this.setPlaybackAudioSession();
     this.setSpeakingState(true);
 
     try {
-      const ctx = this.ensureContext();
-      if (ctx) {
-        await this.resumeContext();
-      }
-
       const isOffline = typeof navigator !== 'undefined' && navigator.onLine === false;
-      if (isOffline || !ctx || !this.ttsGain) {
+      if (isOffline) {
         await this.speakWithBrowserFallback(chunks, sessionId);
         return;
       }
 
-      // Pre-fetch next chunk while current chunk plays for smooth sequential reading
-      let nextPromise: Promise<AudioBuffer> | null = this.fetchAndDecodeTtsChunk(chunks[0]);
+      let nextPromise: Promise<string> | null = this.fetchTtsBlobUrl(chunks[0]);
 
       for (let i = 0; i < chunks.length; i++) {
         if (sessionId !== this.speakSessionId) break;
 
-        let buffer: AudioBuffer;
+        let blobUrl: string;
         try {
-          buffer = await (nextPromise || this.fetchAndDecodeTtsChunk(chunks[i]));
+          blobUrl = await (nextPromise || this.fetchTtsBlobUrl(chunks[i]));
         } catch {
-          // Network or upstream failure: seamlessly continue remaining chunks via browser TTS
           if (sessionId === this.speakSessionId) {
             await this.speakWithBrowserFallback(chunks.slice(i), sessionId);
           }
@@ -474,14 +680,50 @@ class PwaAudioEngine {
         if (sessionId !== this.speakSessionId) break;
 
         if (i + 1 < chunks.length) {
-          nextPromise = this.fetchAndDecodeTtsChunk(chunks[i + 1]).catch(() => {
+          nextPromise = this.fetchTtsBlobUrl(chunks[i + 1]).catch(() => {
             throw new Error('Prefetch failed');
           });
         } else {
           nextPromise = null;
         }
 
-        await this.playBufferChunk(buffer, sessionId);
+        const audioResult = await this.playViaAudioElement(blobUrl, sessionId);
+        if (sessionId !== this.speakSessionId) break;
+
+        if (audioResult === 'ok') {
+          if (this.autoplayBlockedNow) {
+            this.autoplayBlockedNow = false;
+            this.pendingBlockedText = null;
+            this.notify();
+          }
+          continue;
+        }
+
+        // Try WebAudio playback if HTMLAudioElement was blocked or errored
+        const webAudioPlayed = await this.playViaWebAudio(chunks[i], blobUrl, sessionId).catch(
+          () => false
+        );
+        if (webAudioPlayed) {
+          if (this.autoplayBlockedNow) {
+            this.autoplayBlockedNow = false;
+            this.pendingBlockedText = null;
+            this.notify();
+          }
+          continue;
+        }
+
+        if (audioResult === 'blocked') {
+          this.autoplayBlockedNow = true;
+          this.pendingBlockedText = rawText;
+          this.notify();
+          break;
+        }
+
+        // Non-blocking error: fallback to browser speech synthesis for remaining chunks
+        if (sessionId === this.speakSessionId) {
+          await this.speakWithBrowserFallback(chunks.slice(i), sessionId);
+        }
+        break;
       }
     } finally {
       if (sessionId === this.speakSessionId) {
@@ -496,6 +738,9 @@ export function cleanTextForTts(raw: string): string {
   return raw
     .replace(/```[\s\S]*?```/g, ' đoạn mã ')
     .replace(/`([^`]+)`/g, '$1')
+    .replace(/\$([^$]+)\$/g, '$1')
+    .replace(/%/g, ' phần trăm')
+    .replace(/&/g, ' và ')
     .replace(/[*_#>-]+/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -506,7 +751,6 @@ export function splitTextForTts(text: string, maxLen = 170): string[] {
   if (!normalized) return [];
   if (normalized.length <= maxLen) return [normalized];
 
-  // Split along sentence and punctuation boundaries
   const segments = normalized
     .split(/(?<=[.!?;\n,:])\s+/)
     .map((s) => s.trim())

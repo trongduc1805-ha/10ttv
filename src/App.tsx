@@ -10,6 +10,7 @@ import FlashcardSession from './components/FlashcardSession';
 import ExamBuilderModal from './components/ExamBuilderModal';
 import ScheduleSettingsModal from './components/ScheduleSettingsModal';
 import StudyHub from './components/StudyHub';
+import PdfViewerModal from './components/PdfViewerModal';
 import { PWAInstallButton, OfflineIndicator } from './components/PWAInstallButton';
 import {
   Chapter,
@@ -47,6 +48,7 @@ export default function App() {
 
   const [isExamModalOpen, setIsExamModalOpen] = useState(false);
   const [isScheduleModalOpen, setIsScheduleModalOpen] = useState(false);
+  const [pdfModalChapter, setPdfModalChapter] = useState<number | null>(null);
 
   const mainScrollRef = useRef<HTMLDivElement>(null);
 
@@ -325,6 +327,11 @@ export default function App() {
                 onDiscardSession={handleDiscardSession}
                 onStartStudy={handleStartStudy}
                 onOpenScheduleModal={() => setIsScheduleModalOpen(true)}
+                onOpenTextbook={
+                  selectedScopeChapter
+                    ? () => setPdfModalChapter(selectedScopeChapter.chapter)
+                    : undefined
+                }
               />
 
               {/* Mobile Full Chapter List */}
@@ -354,6 +361,13 @@ export default function App() {
         config={scheduleConfig}
         onSave={handleSaveSchedule}
         onClose={() => setIsScheduleModalOpen(false)}
+      />
+
+      <PdfViewerModal
+        isOpen={pdfModalChapter !== null}
+        onClose={() => setPdfModalChapter(null)}
+        fileUrl={pdfModalChapter ? `/slide/c${pdfModalChapter}.pdf` : ''}
+        title={pdfModalChapter ? `Giáo trình Chương ${pdfModalChapter}` : 'Giáo trình'}
       />
 
       <OfflineIndicator />

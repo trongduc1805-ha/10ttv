@@ -202,6 +202,7 @@ export default function Quiz({
   const [currentPdfUrl, setCurrentPdfUrl] = useState('');
   const [showOtherWays, setShowOtherWays] = useState(false);
   const [keyboardHeldOption, setKeyboardHeldOption] = useState<string | null>(null);
+  const [keyboardHoldingExplanation, setKeyboardHoldingExplanation] = useState(false);
 
   const [audioState, setAudioState] = useState<AudioStateSnapshot>(() => audioEngine.getSnapshot());
 
@@ -350,14 +351,18 @@ export default function Quiz({
 
     if (!currentQuestion) return;
 
+    let readTimer: ReturnType<typeof setTimeout> | null = null;
     if (audioEngine.getSnapshot().prefs.autoReadQuestion) {
       const qText = currentQuestion.content.split(/(?=Cách hỏi\s*\d*:|cách hỏi\s*\d*:)/i)[0];
-      audioEngine.speakText(qText).catch(() => {});
+      readTimer = setTimeout(() => {
+        audioEngine.speakText(qText).catch(() => {});
+      }, 70);
     } else {
       audioEngine.stopSpeaking();
     }
 
     return () => {
+      if (readTimer) clearTimeout(readTimer);
       audioEngine.stopSpeaking();
     };
   }, [currentQuestion?.uid]);
@@ -462,7 +467,7 @@ export default function Quiz({
     if (!currentQuestion) return;
     if (!isExamMode && practiceSelectedOption) return;
 
-    audioEngine.unlockAndResume().catch(() => {});
+    audioEngine.unlockSync();
     setConfirmSubmitPending(false);
 
     const timeSpentOnThis = Math.floor((Date.now() - currentQuestionStartTime) / 1000);
@@ -531,7 +536,7 @@ export default function Quiz({
     if (!currentQuestion || isCorrect === null) return;
     if (!isCorrect && level > 2) return;
 
-    audioEngine.unlockAndResume().catch(() => {});
+    audioEngine.unlockSync();
 
     const nextRecords = recordSrsAnswer(
       srsRecords,
@@ -548,8 +553,20 @@ export default function Quiz({
   };
 
   const handleUpdateAudioPrefs = (partial: Partial<AudioPreferences>) => {
-    audioEngine.unlockAndResume().catch(() => {});
-    audioEngine.updatePrefs(partial);
+    audioEngine.unlockSync();
+    const updated = audioEngine.updatePrefs(partial);
+    if (partial.autoReadQuestion === true && updated.autoReadQuestion && currentQuestion) {
+      const qText = currentQuestion.content.split(/(?=Cách hỏi\s*\d*:|cách hỏi\s*\d*:)/i)[0];
+      audioEngine.speakText(qText).catch(() => {});
+    } else if (partial.autoReadQuestion === false) {
+      audioEngine.stopSpeaking();
+    }
+  };
+
+  const handleManualSpeakQuestion = () => {
+    if (!currentQuestion) return;
+    audioEngine.unlockSync();
+    audioEngine.speakText(mainQuestion).catch(() => {});
   };
 
   // Keyboard Navigation + Long-press 1,2,3,4 (~0.4s) to read answer option aloud
@@ -571,17 +588,24 @@ export default function Quiz({
       D: 'D',
     };
 
-    const clearNumTimer = (numKey: string) => {
-      const t = heldKeyTimersRef.current[numKey];
+    const clearKeyTimer = (keyName: string) => {
+      const t = heldKeyTimersRef.current[keyName];
       if (t) {
         clearTimeout(t);
-        heldKeyTimersRef.current[numKey] = null;
+        heldKeyTimersRef.current[keyName] = null;
       }
     };
 
     const handleKeyDown = (e: KeyboardEvent) => {
+      if (isPdfModalOpen) return;
       if (e.ctrlKey || e.metaKey || e.altKey) return;
-      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
+      if (
+        e.target instanceof HTMLInputElement ||
+        e.target instanceof HTMLTextAreaElement ||
+        e.target instanceof HTMLSelectElement
+      ) {
+        return;
+      }
       if (!currentQuestion) return;
 
       // Exam mode left/right arrow navigation
@@ -598,6 +622,57 @@ export default function Quiz({
         }
       }
 
+      // Hold Space (~0.4s) to read answer (correct answer if revealed, or all options otherwise)
+      if (e.code === 'Space' || e.key === ' ') {
+        e.preventDefault();
+        if (e.repeat) return;
+
+        heldKeyTriggeredRef.current.space = false;
+        clearKeyTimer('space');
+
+        const correctKey = currentQuestion.correct_answer?.trim().toUpperCase() || '';
+        const correctOptText = currentQuestion.options?.[correctKey];
+        const isAnswerRevealed = !isExamMode && Boolean(practiceSelectedOption);
+
+        const speakPayload =
+          isAnswerRevealed && correctOptText
+            ? `Đáp án đúng: ${correctKey}. ${correctOptText}`
+            : Object.entries(currentQuestion.options || {})
+                .map(([k, v]) => `${k}. ${v}`)
+                .join('. ');
+
+        if (speakPayload.trim()) {
+          if (isAnswerRevealed && correctKey) {
+            setKeyboardHeldOption(correctKey);
+          }
+          heldKeyTimersRef.current.space = setTimeout(() => {
+            heldKeyTriggeredRef.current.space = true;
+            setKeyboardHeldOption(null);
+            audioEngine.unlockAndResume().catch(() => {});
+            audioEngine.speakText(speakPayload).catch(() => {});
+          }, 400);
+        }
+        return;
+      }
+
+      // Hold 0 (~0.4s) to read explanation when visible
+      if (e.key === '0') {
+        if (e.repeat) return;
+        if (isExamMode || !practiceSelectedOption || !currentQuestion.explanation) return;
+
+        heldKeyTriggeredRef.current['0'] = false;
+        clearKeyTimer('0');
+        setKeyboardHoldingExplanation(true);
+
+        heldKeyTimersRef.current['0'] = setTimeout(() => {
+          heldKeyTriggeredRef.current['0'] = true;
+          setKeyboardHoldingExplanation(false);
+          audioEngine.unlockAndResume().catch(() => {});
+          audioEngine.speakText(`Giải thích: ${currentQuestion.explanation}`).catch(() => {});
+        }, 400);
+        return;
+      }
+
       if (e.key in NUM_TO_OPT) {
         if (e.repeat) return;
         const numKey = e.key;
@@ -605,7 +680,7 @@ export default function Quiz({
         const optText = currentQuestion.options?.[optKey];
 
         heldKeyTriggeredRef.current[numKey] = false;
-        clearNumTimer(numKey);
+        clearKeyTimer(numKey);
 
         if (optText) {
           setKeyboardHeldOption(optKey);
@@ -628,10 +703,24 @@ export default function Quiz({
     };
 
     const handleKeyUp = (e: KeyboardEvent) => {
+      if (e.code === 'Space' || e.key === ' ') {
+        clearKeyTimer('space');
+        heldKeyTriggeredRef.current.space = false;
+        setKeyboardHeldOption(null);
+        return;
+      }
+
+      if (e.key === '0') {
+        clearKeyTimer('0');
+        heldKeyTriggeredRef.current['0'] = false;
+        setKeyboardHoldingExplanation(false);
+        return;
+      }
+
       if (!(e.key in NUM_TO_OPT)) return;
       const numKey = e.key;
       const optKey = NUM_TO_OPT[numKey];
-      clearNumTimer(numKey);
+      clearKeyTimer(numKey);
       setKeyboardHeldOption((prev) => (prev === optKey ? null : prev));
 
       if (heldKeyTriggeredRef.current[numKey]) {
@@ -639,7 +728,7 @@ export default function Quiz({
         return;
       }
 
-      if (!currentQuestion) return;
+      if (isPdfModalOpen || !currentQuestion) return;
 
       if (isExamMode) {
         if (currentQuestion.options?.[optKey]) {
@@ -658,8 +747,9 @@ export default function Quiz({
     };
 
     const handleWindowBlur = () => {
-      Object.keys(heldKeyTimersRef.current).forEach(clearNumTimer);
+      Object.keys(heldKeyTimersRef.current).forEach(clearKeyTimer);
       setKeyboardHeldOption(null);
+      setKeyboardHoldingExplanation(false);
     };
 
     window.addEventListener('keydown', handleKeyDown);
@@ -676,6 +766,7 @@ export default function Quiz({
     isCorrect,
     isExamMode,
     examSubmitted,
+    isPdfModalOpen,
     currentExamIndex,
     examQuestions.length,
     srsRecords,
@@ -976,6 +1067,8 @@ export default function Quiz({
               onBack();
             }}
             isSpeaking={audioState.isSpeaking}
+            autoplayBlocked={audioState.autoplayBlocked}
+            onSpeakQuestion={handleManualSpeakQuestion}
             onStopSpeaking={() => audioEngine.stopSpeaking()}
             prefs={audioState.prefs}
             onUpdatePrefs={handleUpdateAudioPrefs}
@@ -999,7 +1092,7 @@ export default function Quiz({
                   <span>· Mức {prevRecord.level}</span>
                 )}
               </div>
-              <span>Giữ phím 1–4 hoặc chạm giữ ~0.4s để nghe đọc</span>
+              <span>Giữ 1–4, Space (đáp án), 0 (giải thích) hoặc chạm giữ ~0.4s để nghe đọc</span>
             </div>
 
             {/* Question Text (Long-press readable) */}
@@ -1097,7 +1190,7 @@ export default function Quiz({
               <div
                 {...explanationHold.bind}
                 className={`mt-6 sm:mt-8 pt-5 sm:pt-6 border-t-2 border-ink/15 select-none touch-manipulation transition-colors ${
-                  explanationHold.isHolding ? 'bg-primary-yellow/20' : ''
+                  explanationHold.isHolding || keyboardHoldingExplanation ? 'bg-primary-yellow/20' : ''
                 }`}
               >
                 <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
@@ -1323,7 +1416,11 @@ export default function Quiz({
           isOpen={isPdfModalOpen}
           onClose={() => setIsPdfModalOpen(false)}
           fileUrl={currentPdfUrl}
-          title="Giáo Trình"
+          title={
+            currentQuestion?.chapterId
+              ? `Giáo trình Chương ${currentQuestion.chapterId}`
+              : 'Giáo trình'
+          }
         />
       </div>
     </div>

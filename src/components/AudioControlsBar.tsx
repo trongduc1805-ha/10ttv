@@ -5,6 +5,8 @@ import { AudioPreferences } from '../types';
 interface AudioControlsBarProps {
   onBack: () => void;
   isSpeaking: boolean;
+  autoplayBlocked?: boolean;
+  onSpeakQuestion?: () => void;
   onStopSpeaking: () => void;
   prefs: AudioPreferences;
   onUpdatePrefs: (partial: Partial<AudioPreferences>) => void;
@@ -23,6 +25,8 @@ function formatTimer(seconds: number): string {
 export default function AudioControlsBar({
   onBack,
   isSpeaking,
+  autoplayBlocked = false,
+  onSpeakQuestion,
   onStopSpeaking,
   prefs,
   onUpdatePrefs,
@@ -64,7 +68,7 @@ export default function AudioControlsBar({
       </div>
 
       <div className="flex flex-wrap items-center justify-start sm:justify-end gap-2">
-        {isSpeaking && (
+        {isSpeaking ? (
           <button
             type="button"
             onClick={onStopSpeaking}
@@ -73,6 +77,21 @@ export default function AudioControlsBar({
             <Square className="w-3.5 h-3.5 fill-current" />
             Dừng
           </button>
+        ) : (
+          onSpeakQuestion && (
+            <button
+              type="button"
+              onClick={onSpeakQuestion}
+              className={`border-2 border-ink shadow-[2px_2px_0px_#141D26] px-3 min-h-[40px] flex items-center gap-1.5 text-xs font-black uppercase tracking-wider cursor-pointer transition-colors whitespace-nowrap shrink-0 ${
+                autoplayBlocked
+                  ? 'bg-primary text-white hover:bg-[#0671BC]'
+                  : 'bg-white text-ink hover:bg-surface-soft'
+              }`}
+            >
+              <Volume2 className="w-3.5 h-3.5 shrink-0" />
+              {autoplayBlocked ? 'Chạm để đọc' : 'Đọc câu'}
+            </button>
+          )
         )}
 
         <button

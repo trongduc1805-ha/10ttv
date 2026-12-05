@@ -12,6 +12,7 @@ import {
   FILTER_GROUP_LABELS,
   filterQuestionsByGroup,
 } from '../utils/srsStorage';
+import { audioEngine } from '../utils/audioEngine';
 
 interface StudyHubProps {
   scopeTitle: string;
@@ -30,6 +31,7 @@ interface StudyHubProps {
     questions: Question[];
   }) => void;
   onOpenScheduleModal: () => void;
+  onOpenTextbook?: () => void;
 }
 
 const UNLEARNED_OPTIONS: Array<{ value: UnlearnedLimitOption; label: string }> = [
@@ -52,6 +54,7 @@ export default function StudyHub({
   onDiscardSession,
   onStartStudy,
   onOpenScheduleModal,
+  onOpenTextbook,
 }: StudyHubProps) {
   const [studyMode, setStudyMode] = useState<'quiz' | 'flashcard'>('quiz');
   const [unlearnedLimit, setUnlearnedLimit] = useState<UnlearnedLimitOption>(10);
@@ -157,6 +160,7 @@ export default function StudyHub({
   ];
 
   const handleLaunchFilter = (filterKey: QuestionFilterGroup) => {
+    audioEngine.unlockSync();
     const filtered = filterQuestionsByGroup(questions, srsRecords, filterKey);
     if (filtered.length === 0) return;
 
@@ -170,6 +174,7 @@ export default function StudyHub({
   };
 
   const handleLaunchPriority = () => {
+    audioEngine.unlockSync();
     if (priorityQueue.length === 0) return;
     onStartStudy({
       mode: studyMode,
@@ -250,10 +255,20 @@ export default function StudyHub({
             </button>
           </div>
 
+          {chapterNumber && onOpenTextbook && (
+            <button
+              type="button"
+              onClick={onOpenTextbook}
+              className="border-2 border-ink bg-primary-yellow/30 px-4 min-h-[48px] text-xs font-black uppercase tracking-wider text-ink hover:bg-primary-yellow/55 transition-colors cursor-pointer whitespace-nowrap shrink-0"
+            >
+              Xem giáo trình
+            </button>
+          )}
+
           <button
             type="button"
             onClick={onOpenScheduleModal}
-            className="border-2 border-ink bg-white px-4 min-h-[48px] sm:min-h-[48px] text-xs font-black uppercase tracking-wider hover:bg-surface-soft transition-colors cursor-pointer whitespace-nowrap"
+            className="border-2 border-ink bg-white px-4 min-h-[48px] sm:min-h-[48px] text-xs font-black uppercase tracking-wider hover:bg-surface-soft transition-colors cursor-pointer whitespace-nowrap shrink-0"
           >
             Cài đặt lịch ôn
           </button>
