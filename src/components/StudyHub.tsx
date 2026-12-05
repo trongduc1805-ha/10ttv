@@ -1,5 +1,6 @@
 import React, { useMemo, useState } from 'react';
 import {
+  ChapterSectionGroup,
   Question,
   QuestionFilterGroup,
   QuestionSrsRecord,
@@ -19,6 +20,7 @@ interface StudyHubProps {
   scopeSubtitle: string;
   chapterNumber?: number;
   sections?: string[];
+  sectionGroups?: ChapterSectionGroup[];
   questions: Question[];
   srsRecords: Record<string, QuestionSrsRecord>;
   savedSession: SavedStudySession | null;
@@ -49,6 +51,7 @@ export default function StudyHub({
   scopeSubtitle,
   chapterNumber,
   sections,
+  sectionGroups,
   questions,
   srsRecords,
   savedSession,
@@ -71,20 +74,53 @@ export default function StudyHub({
     [questions, srsRecords, unlearnedLimit]
   );
 
-  const sectionStats = useMemo(() => {
-    if (!chapterNumber || !sections || sections.length === 0) return [];
-    return sections.map((secTitle) => {
-      const secQuestions = questions.filter((q) => q.knowledge_area === secTitle);
-      const secSrs = computeSrsStats(secQuestions, srsRecords);
+  const groupedSections = useMemo(() => {
+    if (!chapterNumber) return [];
+    const groupsToBuild: ChapterSectionGroup[] =
+      sectionGroups && sectionGroups.length > 0
+        ? sectionGroups
+        : (sections || []).map((s) => ({ title: s, subsections: [] }));
+
+    return groupsToBuild.map((group) => {
+      const parentQuestions = questions.filter((q) => q.knowledge_area === group.title);
+      const parentSrs = computeSrsStats(parentQuestions, srsRecords);
+
+      const subItems = group.subsections.map((subTitle) => {
+        const subQuestions = questions.filter((q) => q.subsection === subTitle);
+        const subSrs = computeSrsStats(subQuestions, srsRecords);
+        return {
+          title: subTitle,
+          questions: subQuestions,
+          total: subSrs.total,
+          mastered: subSrs.mastered,
+          due: subSrs.due,
+        };
+      });
+
       return {
-        title: secTitle,
-        questions: secQuestions,
-        total: secSrs.total,
-        mastered: secSrs.mastered,
-        due: secSrs.due,
+        title: group.title,
+        questions: parentQuestions,
+        total: parentSrs.total,
+        mastered: parentSrs.mastered,
+        due: parentSrs.due,
+        subItems,
       };
     });
-  }, [chapterNumber, sections, questions, srsRecords]);
+  }, [chapterNumber, sections, sectionGroups, questions, srsRecords]);
+
+  const totalSubsectionCount = useMemo(
+    () => groupedSections.reduce((sum, g) => sum + g.subItems.length, 0),
+    [groupedSections]
+  );
+
+  const populatedSubsectionCount = useMemo(
+    () =>
+      groupedSections.reduce(
+        (sum, g) => sum + g.subItems.filter((sub) => sub.total > 0).length,
+        0
+      ),
+    [groupedSections]
+  );
 
   const filterCards: Array<{
     key: QuestionFilterGroup;
@@ -258,8 +294,10 @@ export default function StudyHub({
           </h2>
           <p className="text-xs sm:text-sm font-medium text-slate mt-1.5 tabular-nums">
             {scopeSubtitle}
-            {sectionStats.length > 0 ? ` · ${sectionStats.length} mục` : ''} · Tổng {stats.total} · Đã thuộc {stats.mastered} · Chưa học{' '}
-            {stats.unlearned}
+            {groupedSections.length > 0
+              ? ` · ${groupedSections.length} mục lớn · ${totalSubsectionCount} tiểu mục`
+              : ''}{' '}
+            · Tổng {stats.total} · Đã thuộc {stats.mastered} · Chưa học {stats.unlearned}
           </p>
         </div>
 
@@ -397,51 +435,95 @@ export default function StudyHub({
         </div>
       </div>
 
-      {/* Section-Level Filter Grid (visible when a specific chapter is selected) */}
-      {sectionStats.length > 0 && (
-        <div className="space-y-3 pt-1">
+      {/* Grouped 2-Level Section & Subsection Filter Grid (visible when a specific chapter is selected) */}
+      {groupedSections.length > 0 && (
+        <div className="space-y-4 pt-1">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="heading-bauhaus text-base sm:text-lg text-ink">
-              LỌC THEO MỤC GIÁO TRÌNH CHƯƠNG {chapterNumber}
+              LỌC CHI TIẾT THEO TỪNG TIỂU MỤC CHƯƠNG {chapterNumber}
             </h3>
             <span className="text-xs font-bold text-slate tabular-nums">
-              {sectionStats.filter((s) => s.total > 0).length}/{sectionStats.length} mục có câu hỏi
+              {populatedSubsectionCount}/{totalSubsectionCount} tiểu mục có câu hỏi
             </span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3">
-            {sectionStats.map((sec) => {
-              const disabled = sec.total === 0;
+          <div className="space-y-3.5">
+            {groupedSections.map((group) => {
+              const parentDisabled = group.total === 0;
               return (
-                <button
-                  key={sec.title}
-                  type="button"
-                  disabled={disabled}
-                  onClick={() => handleLaunchSection(sec.title, sec.questions)}
-                  className={`p-3.5 sm:p-4 border-2 border-ink text-left flex items-center justify-between gap-3 min-h-[76px] transition-all ${
-                    disabled
-                      ? 'bg-surface-soft opacity-55 cursor-not-allowed'
-                      : 'bg-white shadow-[3px_3px_0px_#141D26] hover:-translate-y-0.5 hover:shadow-[4px_4px_0px_#141D26] cursor-pointer'
-                  }`}
+                <div
+                  key={group.title}
+                  className="bg-white border-2 border-ink p-3.5 sm:p-4 shadow-[3px_3px_0px_#141D26]"
                 >
-                  <div className="min-w-0 flex-1">
-                    <p className="text-xs sm:text-sm font-bold text-ink leading-snug line-clamp-2">
-                      {sec.title}
-                    </p>
-                    <p className="text-xs font-medium text-slate mt-1 tabular-nums">
-                      {disabled
-                        ? 'Chưa có câu hỏi trong mục này'
-                        : `Đã thuộc ${sec.mastered}/${sec.total}${sec.due > 0 ? ` · Đến hạn ${sec.due}` : ''}`}
-                    </p>
+                  <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+                    <div className="min-w-0 flex-1">
+                      <p className="text-sm sm:text-base font-black text-ink leading-snug">
+                        {group.title}
+                      </p>
+                      <p className="text-xs font-semibold text-slate mt-0.5 tabular-nums">
+                        {parentDisabled
+                          ? 'Chưa có câu hỏi trong mục này'
+                          : `Đã thuộc ${group.mastered}/${group.total}${
+                              group.due > 0 ? ` · Đến hạn ${group.due}` : ''
+                            }`}
+                      </p>
+                    </div>
+
+                    <button
+                      type="button"
+                      disabled={parentDisabled}
+                      onClick={() => handleLaunchSection(group.title, group.questions)}
+                      className={`shrink-0 px-3.5 min-h-[40px] border-2 border-ink text-xs font-black uppercase tracking-wider tabular-nums transition-colors ${
+                        parentDisabled
+                          ? 'bg-surface-soft text-slate opacity-55 cursor-not-allowed'
+                          : 'bg-primary-yellow/35 text-ink hover:bg-primary hover:text-white cursor-pointer'
+                      }`}
+                    >
+                      Ôn cả mục ({group.total})
+                    </button>
                   </div>
-                  <span
-                    className={`shrink-0 min-w-[48px] px-2.5 py-1.5 border-2 border-ink text-sm font-black text-center tabular-nums ${
-                      disabled ? 'bg-canvas text-slate' : 'bg-surface-soft text-ink'
-                    }`}
-                  >
-                    {sec.total}
-                  </span>
-                </button>
+
+                  {group.subItems.length > 0 && (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-3 pt-3 border-t-2 border-ink/15">
+                      {group.subItems.map((sub) => {
+                        const subDisabled = sub.total === 0;
+                        return (
+                          <button
+                            key={sub.title}
+                            type="button"
+                            disabled={subDisabled}
+                            onClick={() => handleLaunchSection(sub.title, sub.questions)}
+                            className={`p-2.5 sm:p-3 border-2 border-ink text-left flex items-center justify-between gap-2.5 min-h-[64px] transition-all ${
+                              subDisabled
+                                ? 'bg-surface-soft opacity-50 cursor-not-allowed'
+                                : 'bg-canvas hover:bg-white shadow-[2px_2px_0px_#141D26] hover:-translate-y-0.5 hover:shadow-[3px_3px_0px_#141D26] cursor-pointer'
+                            }`}
+                          >
+                            <div className="min-w-0 flex-1">
+                              <p className="text-xs sm:text-[13px] font-bold text-ink leading-snug line-clamp-2">
+                                {sub.title}
+                              </p>
+                              <p className="text-[11px] font-medium text-slate mt-1 tabular-nums">
+                                {subDisabled
+                                  ? 'Chưa có câu hỏi'
+                                  : `Đã thuộc ${sub.mastered}/${sub.total}${
+                                      sub.due > 0 ? ` · Đến hạn ${sub.due}` : ''
+                                    }`}
+                              </p>
+                            </div>
+                            <span
+                              className={`shrink-0 min-w-[40px] px-2 py-1 border-2 border-ink text-xs sm:text-sm font-black text-center tabular-nums ${
+                                subDisabled ? 'bg-white text-slate' : 'bg-white text-ink'
+                              }`}
+                            >
+                              {sub.total}
+                            </span>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  )}
+                </div>
               );
             })}
           </div>

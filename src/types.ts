@@ -10,6 +10,7 @@ export interface RawNeuQuestionMetadata {
   pid?: string;
   quote?: string;
   section?: string;
+  subsection?: string;
   generator?: string;
   [key: string]: unknown;
 }
@@ -60,6 +61,7 @@ export interface Question {
   bloom_level?: string;
   question_type?: string;
   knowledge_area?: string;
+  subsection?: string;
   quote?: string;
   image?: string | null;
   content: string;
@@ -69,12 +71,18 @@ export interface Question {
   source_reference?: SourceReference;
 }
 
+export interface ChapterSectionGroup {
+  title: string;
+  subsections: string[];
+}
+
 export interface Chapter {
   chapter: number;
   chapter_title?: string;
   timeLimit?: number; // Time limit in seconds
   knowledge_map?: {
     topics: string[];
+    groups?: ChapterSectionGroup[];
   };
   questions: Question[];
 }

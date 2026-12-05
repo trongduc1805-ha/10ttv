@@ -1,5 +1,255 @@
 [
   {
+    "_id": "6af65648a507324e3cc7cf77",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Chính sách hạ lãi suất của Chính phủ có tác động gì đến nền kinh tế trong ngắn hạn?",
+      "options": [
+        "Không có tác động gì đến tăng trưởng kinh tế",
+        "Làm giảm lạm phát ngay lập tức",
+        "Gây ra suy thoái kinh tế trong ngắn hạn",
+        "Thúc đẩy tăng trưởng trong ngắn hạn"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Chính sách hạ lãi suất giúp thúc đẩy tăng trưởng trong ngắn hạn bằng cách kích thích đầu tư và tiêu dùng. Các phương án khác không phản ánh đúng tác động chính của chính sách này trong ngắn hạn.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b4:35",
+      "task": "NEUR-TTV_b4",
+      "pid": "26ab21.439",
+      "quote": "Ảnh hưởng của các chính sách kinh tế trong ngắn hạn: Bằng chính sách hạ lãi suất, Chính phủ có thể thúc đẩy tăng trưởng trong ngắn hạn",
+      "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.1. Lý thuyết lãi suất"
+    },
+    "created_at": "2026-11-12T21:45:01.000Z",
+    "updated_at": "2026-11-12T21:45:01.000Z"
+  },
+  {
+    "_id": "6af741983999f93aa550f8e4",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo J. M. Keynes, lãi suất được hiểu là gì?",
+      "options": [
+        "Khoản trả công cho việc cho vay tiền, là phần thưởng cho sở thích chi tiêu tư bản",
+        "Khoản phí cố định ngân hàng thu để duy trì hoạt động cho vay trong nền kinh tế",
+        "Khoản tiền bù đắp cho rủi ro lạm phát mà người tiết kiệm phải gánh chịu hàng năm",
+        "Khoản tiền công trả cho người gửi tiết kiệm vì họ đã nhịn tiêu dùng trong thời gian dài"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Keynes coi lãi suất là khoản trả công cho việc cho vay, là phần thưởng cho sở thích chi tiêu tư bản. Phí duy trì ngân hàng, bù đắp lạm phát hay tiền công cho việc nhịn tiêu dùng đều không đúng cách Keynes định nghĩa, và Keynes còn bác bỏ quan điểm lãi suất là trả công cho tiết kiệm.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1008:8",
+      "task": "NEUR-TTV_b1008",
+      "pid": "26ab21.437",
+      "quote": "Lãi suất chính là sự trả công cho số tiền vay, là phần thưởng cho “sở thích chi tiêu tư bản”",
+      "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.1. Lý thuyết lãi suất"
+    },
+    "created_at": "2026-11-14T01:15:37.000Z",
+    "updated_at": "2026-11-14T01:15:37.000Z"
+  },
+  {
+    "_id": "6af741d4826d3fe1fc422bf0",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Hai trái phiếu có cùng thời hạn nhưng một loại có rủi ro vỡ nợ cao hơn. Theo nguyên tắc lãi suất đền bù rủi ro, loại nào sẽ có lãi suất cao hơn và vì sao?",
+      "options": [
+        "Loại rủi ro cao hơn có lãi suất cao hơn, vì lãi suất được dùng để đền bù cho mức rủi ro lớn hơn mà nhà đầu tư phải chấp nhận",
+        "Loại rủi ro cao hơn có lãi suất thấp hơn, vì nhà đầu tư sẽ tránh đầu tư vào tài sản có lãi suất cao",
+        "Hai loại có lãi suất bằng nhau, vì cùng thời hạn nên mức đền bù rủi ro không khác biệt",
+        "Loại rủi ro cao hơn có lãi suất cao hơn, vì lãi suất tăng khi cầu tiền giảm và không liên quan đến rủi ro"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Lãi suất ra đời để đền bù cho rủi ro, nên rủi ro cao hơn tương ứng với lãi suất cao hơn, giúp bù đắp khả năng sai lệch giữa kỳ vọng và thực tế. Phương án cho rằng lãi suất thấp hơn là đảo ngược quan hệ đã nêu. Phương án cho rằng lãi suất bằng nhau bỏ qua vai trò đền bù rủi ro.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1009:32",
+      "task": "NEUR-TTV_b1009",
+      "pid": "26ab21.440",
+      "quote": "Lãi suất ra đời để đền bù cho các mức rủi ro khác nhau. Rủi ro cao ứng với lãi suất cao và ngược lại.",
+      "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.1. Lý thuyết lãi suất"
+    },
+    "created_at": "2026-11-14T03:05:41.000Z",
+    "updated_at": "2026-11-14T03:05:41.000Z"
+  },
+  {
+    "_id": "6af656843071660e220c944e",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Lãi suất ảnh hưởng đến nền kinh tế thông qua cơ chế nào?",
+      "options": [
+        "Chi tiêu hay tiết kiệm để đầu tư",
+        "Quyết định về số lượng nhân viên của doanh nghiệp",
+        "Việc lựa chọn địa điểm đặt nhà máy sản xuất",
+        "Quyết định về giá bán sản phẩm trên thị trường"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Lãi suất tác động đến quyết định chi tiêu, tiết kiệm và đầu tư của cá nhân và doanh nghiệp, từ đó ảnh hưởng đến nền kinh tế. Các yếu tố khác không phải là cơ chế trực tiếp mà lãi suất tác động.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:24",
+      "task": "NEUR-TTV_b5",
+      "pid": "26ab21.436",
+      "quote": "Lãi suất tác động đến quyết định của mỗi cá nhân, mỗi doanh nghiệp và nền kinh tế thông qua việc chi tiêu hay tiết kiệm để đầu tư",
+      "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.1. Lý thuyết lãi suất"
+    },
+    "created_at": "2026-11-13T01:35:01.000Z",
+    "updated_at": "2026-11-13T01:35:01.000Z"
+  },
+  {
+    "_id": "6af741d411cfd32429a72527",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo lý thuyết ưa thích thanh khoản, vì sao lãi suất các khoản đầu tư dài hạn thường cao hơn?",
+      "options": [
+        "Vì lãi suất ngắn hạn thường bằng không do chi phí giao dịch trên thị trường quá lớn",
+        "Vì các khoản đầu tư dài hạn được Nhà nước bảo lãnh nên được hưởng mức lãi suất cao hơn",
+        "Vì rủi ro lãi suất tăng cùng thời gian đáo hạn nên cần có phần bù lợi suất lớn hơn",
+        "Vì người đầu tư dài hạn không quan tâm đến rủi ro và sẵn sàng chấp nhận mức lợi suất thấp"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Lý thuyết này cho rằng rủi ro lãi suất tăng theo thời gian đáo hạn, do đó phần bù lợi suất cũng tăng lên để đền bù cho nhà đầu tư. Các lý do còn lại mô tả sai cơ chế hoặc không có trong nội dung lý thuyết.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1009:34",
+      "task": "NEUR-TTV_b1009",
+      "pid": "26ab21.445",
+      "quote": "Lý thuyết ưa thích thanh khoản: Lý thuyết này nói rằng, các nhà đầu tư muốn được bù đắp rủi ro lãi suất liên quan đến vấn đề về dài hạn",
+      "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.2. Lý thuyết cơ cấu kỳ hạn lãi suất"
+    },
+    "created_at": "2026-11-14T03:05:41.000Z",
+    "updated_at": "2026-11-14T03:05:41.000Z"
+  },
+  {
     "_id": "6af7406c4638b09aa88d4217",
     "set_id": null,
     "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
@@ -43,7 +293,8 @@
       "pid": "26ab21.446",
       "quote": "Lý thuyết quỹ đầu tư khả dụng được nhà kinh tế học người Thụy",
       "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.3. Xác định lãi suất trên thị trường vốn"
     },
     "created_at": "2026-11-13T19:50:39.000Z",
     "updated_at": "2026-11-13T19:50:39.000Z"
@@ -102,7 +353,8 @@
         "score": 4,
         "old_score": null,
         "of": "neur-gen-2026-11:NEUR-TTV_b2020:5"
-      }
+      },
+      "subsection": "7.1.3. Xác định lãi suất trên thị trường vốn"
     },
     "created_at": "2026-11-25T14:38:52.000Z",
     "updated_at": "2026-11-25T14:38:52.000Z"
@@ -151,7 +403,8 @@
       "pid": "26ab21.446",
       "quote": "Lý thuyết quỹ khả dụng (Loanable funds theory)",
       "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.3. Xác định lãi suất trên thị trường vốn"
     },
     "created_at": "2026-11-13T19:50:39.000Z",
     "updated_at": "2026-11-13T19:50:39.000Z"
@@ -200,157 +453,11 @@
       "pid": "26ab21.446",
       "quote": "Cụ thể, lãi suất càng cao thì càng có",
       "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.3. Xác định lãi suất trên thị trường vốn"
     },
     "created_at": "2026-11-13T19:50:39.000Z",
     "updated_at": "2026-11-13T19:50:39.000Z"
-  },
-  {
-    "_id": "6af65648a507324e3cc7cf77",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Chính sách hạ lãi suất của Chính phủ có tác động gì đến nền kinh tế trong ngắn hạn?",
-      "options": [
-        "Không có tác động gì đến tăng trưởng kinh tế",
-        "Làm giảm lạm phát ngay lập tức",
-        "Gây ra suy thoái kinh tế trong ngắn hạn",
-        "Thúc đẩy tăng trưởng trong ngắn hạn"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Chính sách hạ lãi suất giúp thúc đẩy tăng trưởng trong ngắn hạn bằng cách kích thích đầu tư và tiêu dùng. Các phương án khác không phản ánh đúng tác động chính của chính sách này trong ngắn hạn.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b4:35",
-      "task": "NEUR-TTV_b4",
-      "pid": "26ab21.439",
-      "quote": "Ảnh hưởng của các chính sách kinh tế trong ngắn hạn: Bằng chính sách hạ lãi suất, Chính phủ có thể thúc đẩy tăng trưởng trong ngắn hạn",
-      "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-12T21:45:01.000Z",
-    "updated_at": "2026-11-12T21:45:01.000Z"
-  },
-  {
-    "_id": "6af741983999f93aa550f8e4",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo J. M. Keynes, lãi suất được hiểu là gì?",
-      "options": [
-        "Khoản trả công cho việc cho vay tiền, là phần thưởng cho sở thích chi tiêu tư bản",
-        "Khoản phí cố định ngân hàng thu để duy trì hoạt động cho vay trong nền kinh tế",
-        "Khoản tiền bù đắp cho rủi ro lạm phát mà người tiết kiệm phải gánh chịu hàng năm",
-        "Khoản tiền công trả cho người gửi tiết kiệm vì họ đã nhịn tiêu dùng trong thời gian dài"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Keynes coi lãi suất là khoản trả công cho việc cho vay, là phần thưởng cho sở thích chi tiêu tư bản. Phí duy trì ngân hàng, bù đắp lạm phát hay tiền công cho việc nhịn tiêu dùng đều không đúng cách Keynes định nghĩa, và Keynes còn bác bỏ quan điểm lãi suất là trả công cho tiết kiệm.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1008:8",
-      "task": "NEUR-TTV_b1008",
-      "pid": "26ab21.437",
-      "quote": "Lãi suất chính là sự trả công cho số tiền vay, là phần thưởng cho “sở thích chi tiêu tư bản”",
-      "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T01:15:37.000Z",
-    "updated_at": "2026-11-14T01:15:37.000Z"
-  },
-  {
-    "_id": "6af741d4826d3fe1fc422bf0",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Hai trái phiếu có cùng thời hạn nhưng một loại có rủi ro vỡ nợ cao hơn. Theo nguyên tắc lãi suất đền bù rủi ro, loại nào sẽ có lãi suất cao hơn và vì sao?",
-      "options": [
-        "Loại rủi ro cao hơn có lãi suất cao hơn, vì lãi suất được dùng để đền bù cho mức rủi ro lớn hơn mà nhà đầu tư phải chấp nhận",
-        "Loại rủi ro cao hơn có lãi suất thấp hơn, vì nhà đầu tư sẽ tránh đầu tư vào tài sản có lãi suất cao",
-        "Hai loại có lãi suất bằng nhau, vì cùng thời hạn nên mức đền bù rủi ro không khác biệt",
-        "Loại rủi ro cao hơn có lãi suất cao hơn, vì lãi suất tăng khi cầu tiền giảm và không liên quan đến rủi ro"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Lãi suất ra đời để đền bù cho rủi ro, nên rủi ro cao hơn tương ứng với lãi suất cao hơn, giúp bù đắp khả năng sai lệch giữa kỳ vọng và thực tế. Phương án cho rằng lãi suất thấp hơn là đảo ngược quan hệ đã nêu. Phương án cho rằng lãi suất bằng nhau bỏ qua vai trò đền bù rủi ro.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1009:32",
-      "task": "NEUR-TTV_b1009",
-      "pid": "26ab21.440",
-      "quote": "Lãi suất ra đời để đền bù cho các mức rủi ro khác nhau. Rủi ro cao ứng với lãi suất cao và ngược lại.",
-      "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T03:05:41.000Z",
-    "updated_at": "2026-11-14T03:05:41.000Z"
   },
   {
     "_id": "6af740a85d12522a6ea4ad2f",
@@ -396,108 +503,11 @@
       "pid": "26ab21.447",
       "quote": "Cuối cùng thì lãi suất được xác định tại điểm cân bằng hay giao điểm của đường tổng cung và tổng cầu tiền",
       "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.3. Xác định lãi suất trên thị trường vốn"
     },
     "created_at": "2026-11-13T20:50:36.000Z",
     "updated_at": "2026-11-13T20:50:36.000Z"
-  },
-  {
-    "_id": "6af656843071660e220c944e",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Lãi suất ảnh hưởng đến nền kinh tế thông qua cơ chế nào?",
-      "options": [
-        "Chi tiêu hay tiết kiệm để đầu tư",
-        "Quyết định về số lượng nhân viên của doanh nghiệp",
-        "Việc lựa chọn địa điểm đặt nhà máy sản xuất",
-        "Quyết định về giá bán sản phẩm trên thị trường"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Lãi suất tác động đến quyết định chi tiêu, tiết kiệm và đầu tư của cá nhân và doanh nghiệp, từ đó ảnh hưởng đến nền kinh tế. Các yếu tố khác không phải là cơ chế trực tiếp mà lãi suất tác động.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:24",
-      "task": "NEUR-TTV_b5",
-      "pid": "26ab21.436",
-      "quote": "Lãi suất tác động đến quyết định của mỗi cá nhân, mỗi doanh nghiệp và nền kinh tế thông qua việc chi tiêu hay tiết kiệm để đầu tư",
-      "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T01:35:01.000Z",
-    "updated_at": "2026-11-13T01:35:01.000Z"
-  },
-  {
-    "_id": "6af741d411cfd32429a72527",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo lý thuyết ưa thích thanh khoản, vì sao lãi suất các khoản đầu tư dài hạn thường cao hơn?",
-      "options": [
-        "Vì lãi suất ngắn hạn thường bằng không do chi phí giao dịch trên thị trường quá lớn",
-        "Vì các khoản đầu tư dài hạn được Nhà nước bảo lãnh nên được hưởng mức lãi suất cao hơn",
-        "Vì rủi ro lãi suất tăng cùng thời gian đáo hạn nên cần có phần bù lợi suất lớn hơn",
-        "Vì người đầu tư dài hạn không quan tâm đến rủi ro và sẵn sàng chấp nhận mức lợi suất thấp"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Lý thuyết này cho rằng rủi ro lãi suất tăng theo thời gian đáo hạn, do đó phần bù lợi suất cũng tăng lên để đền bù cho nhà đầu tư. Các lý do còn lại mô tả sai cơ chế hoặc không có trong nội dung lý thuyết.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1009:34",
-      "task": "NEUR-TTV_b1009",
-      "pid": "26ab21.445",
-      "quote": "Lý thuyết ưa thích thanh khoản: Lý thuyết này nói rằng, các nhà đầu tư muốn được bù đắp rủi ro lãi suất liên quan đến vấn đề về dài hạn",
-      "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T03:05:41.000Z",
-    "updated_at": "2026-11-14T03:05:41.000Z"
   },
   {
     "_id": "6af740e4d0fc129ce63b6ae2",
@@ -543,7 +553,8 @@
       "pid": "26ab21.448",
       "quote": "Đối với hộ gia đình, khu vực này chủ yếu cung cấp quỹ khả dụng dưới dạng các khoản tiền gửi tiết kiệm",
       "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.3. Xác định lãi suất trên thị trường vốn"
     },
     "created_at": "2026-11-13T21:50:49.000Z",
     "updated_at": "2026-11-13T21:50:49.000Z"
@@ -592,7 +603,8 @@
       "pid": "26ab21.450",
       "quote": "Nội dung của Lý thuyết ưa thích thanh khoản nói rằng, nhu cầu về tiền mặt của con người được chia thành hai mục đích",
       "section": "7.1. Lý thuyết lãi suất và lý thuyết cơ cấu kỳ hạn lãi suất",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.1.3. Xác định lãi suất trên thị trường vốn"
     },
     "created_at": "2026-11-14T03:05:41.000Z",
     "updated_at": "2026-11-14T03:05:41.000Z"
@@ -641,7 +653,8 @@
       "pid": "26ab21.459",
       "quote": "Chỉ số ngành vận tải (DJTA): được công bố đầu tiên vào ngày 26/10/1896 và cho đến ngày 2/1/1970 vẫn mang tên chỉ số công nghiệp đường sắt, vì thời gian này vận tải đường sắt là chủ yếu.",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -690,7 +703,8 @@
       "pid": "26ab21.459",
       "quote": "Chỉ số ngành công nghiệp (DJIA): là chỉ số lâu đời nhất ở Mỹ do Charles H. Dow cùng với công ty mang tên ông thu thập giá đóng cửa của chứng khoán để tính ra và công bố trên Tạp chí Wall Street Journal từ năm 1896.",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -739,59 +753,11 @@
       "pid": "26ab21.455",
       "quote": "Chỉ số giá cổ phiếu được coi là phong vũ biểu thể hiện tình hình hoạt động của thị trường chứng khoán. Đây là thông tin rất quan trọng đối với hoạt động của thị trường",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-13T19:05:40.000Z",
     "updated_at": "2026-11-13T19:05:40.000Z"
-  },
-  {
-    "_id": "6af7406c22a6416717456e88",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Tỷ lệ cổ phiếu được giao dịch được tính bằng cách nào?",
-      "options": [
-        "Lấy khối lượng cổ phiếu được giao dịch chia cho khối lượng cổ phiếu niêm yết bình quân",
-        "Lấy khối lượng cổ phiếu niêm yết bình quân chia cho khối lượng cổ phiếu được giao dịch",
-        "Lấy khối lượng cổ phiếu giao dịch cộng với khối lượng cổ phiếu niêm yết cuối kỳ",
-        "Lấy khối lượng cổ phiếu niêm yết đầu kỳ trừ đi khối lượng cổ phiếu được giao dịch"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Tỷ lệ cổ phiếu được giao dịch là khối lượng cổ phiếu giao dịch chia cho khối lượng cổ phiếu niêm yết bình quân. Nghịch đảo tỷ số, phép cộng hay phép trừ không đúng công thức đã nêu.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1003:36",
-      "task": "NEUR-TTV_b1003",
-      "pid": "26ab21.471",
-      "quote": "Tỷ lệ cổ phiếu được giao dịch (Turnover ratio of listed shares): là tỷ",
-      "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T19:50:39.000Z",
-    "updated_at": "2026-11-13T19:50:39.000Z"
   },
   {
     "_id": "6af82a1850dd3e74cbf8be1f",
@@ -837,7 +803,8 @@
       "pid": "26ab21.459",
       "quote": "Năm 1916, mở rộng ra 20 cổ phiếu và năm 1928 tăng lên 30 cổ phiếu và giữ số lượng này cho đến ngày nay",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -886,7 +853,8 @@
       "pid": "26ab21.459",
       "quote": "Năm 1916, mở rộng ra 20 cổ phiếu và năm 1928 tăng lên 30 cổ phiếu và giữ số lượng này cho đến ngày nay.",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -935,105 +903,8 @@
       "pid": "26ab21.459",
       "quote": "Chỉ số ngành công nghiệp (DJIA): là chỉ số lâu đời nhất ở Mỹ do Charles H. Dow cùng với công ty mang tên ông thu thập giá đóng cửa",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T09:45:44.000Z",
-    "updated_at": "2026-11-14T09:45:44.000Z"
-  },
-  {
-    "_id": "6af740a8f61ebdd690f71f3d",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Cổ phiếu có giá đóng cửa phiên trước là 40.000 đồng và cổ tức bằng tiền là 3.000 đồng/cổ phiếu. Giá tham chiếu trong ngày giao dịch không hưởng cổ tức là bao nhiêu?",
-      "options": [
-        "37.000 đồng",
-        "43.000 đồng",
-        "40.000 đồng",
-        "3.000 đồng"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Giá tham chiếu bằng giá đóng cửa phiên trước trừ giá trị cổ tức: 40.000 − 3.000 = 37.000 đồng. Cộng cổ tức vào giá là sai chiều; giữ nguyên giá không đúng quy định; lấy riêng cổ tức không phản ánh giá tham chiếu.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1004:28",
-      "task": "NEUR-TTV_b1004",
-      "pid": "26ab21.488",
-      "quote": "Ptc = Giá đóng cửa phiên giao dịch trước đó – Giá trị cổ tức",
-      "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T20:50:36.000Z",
-    "updated_at": "2026-11-13T20:50:36.000Z"
-  },
-  {
-    "_id": "6af7433c4b9bd6ef5c4de094",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Một cổ phiếu có khối lượng niêm yết đầu kỳ 1.000.000 cổ phiếu, cuối kỳ 1.200.000 cổ phiếu, khối lượng giao dịch trong kỳ 550.000 cổ phiếu. Tỷ lệ cổ phiếu được giao dịch là bao nhiêu? (Kiểm tra: bình quân = (1.000.000+1.200.000)/2 = 1.100.000; 550.000/1.100.000 = 0,5 = 50%)",
-      "options": [
-        "55%",
-        "45%",
-        "50%",
-        "60%"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Khối lượng niêm yết bình quân là (1.000.000 + 1.200.000)/2 = 1.100.000. Tỷ lệ giao dịch là 550.000/1.100.000 = 0,5, tức 50%. Phương án 45% và 55% là do chia cho khối lượng sai. Phương án 60% là kết quả lấy khối lượng cuối kỳ làm mẫu số thay vì bình quân.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1015:14",
-      "task": "NEUR-TTV_b1015",
-      "pid": "26ab21.471",
-      "quote": "Tỷ lệ cổ phiếu được giao dịch (Turnover ratio of listed shares): là tỷ số giữa khối lượng cổ phiếu được giao dịch và khối lượng cổ phiếu niêm yết bình quân trong một đơn vị thời gian.",
-      "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-14T09:45:44.000Z",
     "updated_at": "2026-11-14T09:45:44.000Z"
@@ -1082,7 +953,8 @@
       "pid": "26ab21.455",
       "quote": "Nếu đem số này so với giá đóng cửa hôm trước và nhân với 100 thì ta có sự biến đổi theo phần trăm",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-13T19:05:40.000Z",
     "updated_at": "2026-11-13T19:05:40.000Z"
@@ -1131,108 +1003,11 @@
       "pid": "26ab21.459",
       "quote": "Năm 1916, mở rộng ra 20 cổ phiếu và năm 1928 tăng lên 30 cổ phiếu và giữ số lượng này cho đến ngày nay.",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-14T09:45:44.000Z",
     "updated_at": "2026-11-14T09:45:44.000Z"
-  },
-  {
-    "_id": "6af743001663a25cf56e4ddf",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Quy mô vốn hóa bình quân dùng trong tỷ lệ giá trị giao dịch so với vốn hóa được tính như thế nào?",
-      "options": [
-        "Lấy vốn hóa cuối kỳ trừ vốn hóa đầu kỳ rồi chia đôi",
-        "Lấy vốn hóa đầu kỳ cộng vốn hóa cuối kỳ rồi chia đôi",
-        "Lấy vốn hóa đầu kỳ nhân vốn hóa cuối kỳ rồi chia đôi",
-        "Lấy tổng giá trị giao dịch cộng vốn hóa cuối kỳ rồi chia đôi"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Quy mô vốn hóa bình quân là trung bình cộng của vốn hóa đầu kỳ và cuối kỳ, tức cộng hai giá trị rồi chia đôi. Phép trừ, phép nhân hay cộng với giá trị giao dịch đều không cho ra trung bình đúng.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1014:33",
-      "task": "NEUR-TTV_b1014",
-      "pid": "26ab21.472",
-      "quote": "Tỷ lệ giá trị giao dịch so với giá trị vốn hóa thị trường (Market capitalization turnover ratio): là tỷ số giữa giá trị giao dịch và quy mô vốn hóa bình quân",
-      "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T08:30:34.000Z",
-    "updated_at": "2026-11-14T08:30:34.000Z"
-  },
-  {
-    "_id": "6af74120cf6d043968d28297",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Một cổ phiếu có giá thị trường 50.000 đồng và thu nhập trên mỗi cổ phần là 5.000 đồng. Chỉ số P/E của cổ phiếu này là bao nhiêu?",
-      "options": [
-        "10 lần",
-        "5 lần",
-        "50 lần",
-        "0,1 lần"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "P/E bằng thị giá chia cho thu nhập trên mỗi cổ phần: 50.000 / 5.000 = 10 lần. Các phương án còn lại là kết quả của phép tính sai như đảo tử số và mẫu số hoặc bỏ qua một bước chia.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1006:20",
-      "task": "NEUR-TTV_b1006",
-      "pid": "26ab21.484",
-      "quote": "P-E ratio (Price-Earning ratio) là tỷ số giữa thị giá và thu nhập trên mỗi cổ phần. Giá trị này phản ánh mức nhà đầu tư sẵn sàng trả cho mỗi đồng thu nhập",
-      "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T23:36:00.000Z",
-    "updated_at": "2026-11-13T23:36:00.000Z"
   },
   {
     "_id": "6af82a18d1062ebcd63767d8",
@@ -1278,7 +1053,8 @@
       "pid": "26ab21.459",
       "quote": "Ngày tính đầu tiên là ngày 26/5/1896 với mức giá bình quân ngày này là 40,94.",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -1327,59 +1103,11 @@
       "pid": "26ab21.455",
       "quote": "Giá bình quân thời kỳ gốc thường được lấy là 100 hoặc 1.000. Khi thông báo về thị trường chứng khoán",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-13T19:05:40.000Z",
     "updated_at": "2026-11-13T19:05:40.000Z"
-  },
-  {
-    "_id": "6af656c0a72c9d3e242be1d0",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Công thức tính giá tham chiếu của cổ phiếu trong ngày giao dịch không hưởng cổ tức là gì?",
-      "options": [
-        "Giá đóng cửa phiên giao dịch trước đó chia cho giá trị cổ tức",
-        "Giá đóng cửa phiên giao dịch trước đó cộng với giá trị cổ tức",
-        "Giá đóng cửa phiên giao dịch trước đó trừ đi giá trị cổ tức",
-        "Giá đóng cửa phiên giao dịch trước đó nhân với giá trị cổ tức"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Công thức tính giá tham chiếu trong ngày không hưởng cổ tức là giá đóng cửa phiên trước đó trừ đi giá trị cổ tức. Các phép tính cộng, chia, nhân không đúng với quy định.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b6:30",
-      "task": "NEUR-TTV_b6",
-      "pid": "26ab21.488",
-      "quote": "của cổ phiếu trong ngày giao dịch không hưởng cổ tức: Ptc = Giá đóng cửa phiên giao dịch trước đó – Giá trị cổ tức",
-      "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T04:45:01.000Z",
-    "updated_at": "2026-11-13T04:45:01.000Z"
   },
   {
     "_id": "6af7433ce29abf0f59dc3519",
@@ -1425,10 +1153,161 @@
       "pid": "26ab21.460",
       "quote": "Chỉ số ngành dịch vụ tiện ích (DJUA): được công bố trên Tạp chí Wall Street Journal từ tháng 1 năm 1929.",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.1. Chỉ số giá cổ phiếu (Khái niệm & phương pháp tính)"
     },
     "created_at": "2026-11-14T09:45:44.000Z",
     "updated_at": "2026-11-14T09:45:44.000Z"
+  },
+  {
+    "_id": "6af7406c22a6416717456e88",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Tỷ lệ cổ phiếu được giao dịch được tính bằng cách nào?",
+      "options": [
+        "Lấy khối lượng cổ phiếu được giao dịch chia cho khối lượng cổ phiếu niêm yết bình quân",
+        "Lấy khối lượng cổ phiếu niêm yết bình quân chia cho khối lượng cổ phiếu được giao dịch",
+        "Lấy khối lượng cổ phiếu giao dịch cộng với khối lượng cổ phiếu niêm yết cuối kỳ",
+        "Lấy khối lượng cổ phiếu niêm yết đầu kỳ trừ đi khối lượng cổ phiếu được giao dịch"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Tỷ lệ cổ phiếu được giao dịch là khối lượng cổ phiếu giao dịch chia cho khối lượng cổ phiếu niêm yết bình quân. Nghịch đảo tỷ số, phép cộng hay phép trừ không đúng công thức đã nêu.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1003:36",
+      "task": "NEUR-TTV_b1003",
+      "pid": "26ab21.471",
+      "quote": "Tỷ lệ cổ phiếu được giao dịch (Turnover ratio of listed shares): là tỷ",
+      "section": "7.3. Các chỉ báo thị trường",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.2. Một số chỉ báo khác"
+    },
+    "created_at": "2026-11-13T19:50:39.000Z",
+    "updated_at": "2026-11-13T19:50:39.000Z"
+  },
+  {
+    "_id": "6af7433c4b9bd6ef5c4de094",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Một cổ phiếu có khối lượng niêm yết đầu kỳ 1.000.000 cổ phiếu, cuối kỳ 1.200.000 cổ phiếu, khối lượng giao dịch trong kỳ 550.000 cổ phiếu. Tỷ lệ cổ phiếu được giao dịch là bao nhiêu? (Kiểm tra: bình quân = (1.000.000+1.200.000)/2 = 1.100.000; 550.000/1.100.000 = 0,5 = 50%)",
+      "options": [
+        "55%",
+        "45%",
+        "50%",
+        "60%"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Khối lượng niêm yết bình quân là (1.000.000 + 1.200.000)/2 = 1.100.000. Tỷ lệ giao dịch là 550.000/1.100.000 = 0,5, tức 50%. Phương án 45% và 55% là do chia cho khối lượng sai. Phương án 60% là kết quả lấy khối lượng cuối kỳ làm mẫu số thay vì bình quân.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1015:14",
+      "task": "NEUR-TTV_b1015",
+      "pid": "26ab21.471",
+      "quote": "Tỷ lệ cổ phiếu được giao dịch (Turnover ratio of listed shares): là tỷ số giữa khối lượng cổ phiếu được giao dịch và khối lượng cổ phiếu niêm yết bình quân trong một đơn vị thời gian.",
+      "section": "7.3. Các chỉ báo thị trường",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.2. Một số chỉ báo khác"
+    },
+    "created_at": "2026-11-14T09:45:44.000Z",
+    "updated_at": "2026-11-14T09:45:44.000Z"
+  },
+  {
+    "_id": "6af743001663a25cf56e4ddf",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Quy mô vốn hóa bình quân dùng trong tỷ lệ giá trị giao dịch so với vốn hóa được tính như thế nào?",
+      "options": [
+        "Lấy vốn hóa cuối kỳ trừ vốn hóa đầu kỳ rồi chia đôi",
+        "Lấy vốn hóa đầu kỳ cộng vốn hóa cuối kỳ rồi chia đôi",
+        "Lấy vốn hóa đầu kỳ nhân vốn hóa cuối kỳ rồi chia đôi",
+        "Lấy tổng giá trị giao dịch cộng vốn hóa cuối kỳ rồi chia đôi"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Quy mô vốn hóa bình quân là trung bình cộng của vốn hóa đầu kỳ và cuối kỳ, tức cộng hai giá trị rồi chia đôi. Phép trừ, phép nhân hay cộng với giá trị giao dịch đều không cho ra trung bình đúng.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1014:33",
+      "task": "NEUR-TTV_b1014",
+      "pid": "26ab21.472",
+      "quote": "Tỷ lệ giá trị giao dịch so với giá trị vốn hóa thị trường (Market capitalization turnover ratio): là tỷ số giữa giá trị giao dịch và quy mô vốn hóa bình quân",
+      "section": "7.3. Các chỉ báo thị trường",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.2. Một số chỉ báo khác"
+    },
+    "created_at": "2026-11-14T08:30:34.000Z",
+    "updated_at": "2026-11-14T08:30:34.000Z"
   },
   {
     "_id": "6af82a189670a315189568f1",
@@ -1474,7 +1353,8 @@
       "pid": "26ab21.472",
       "quote": "Độ sâu của thị trường (Market depth): là chỉ tiêu phản ánh khối lượng giao dịch có thể tăng thêm nếu giá thay đổi một bậc (one stick).",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.2. Một số chỉ báo khác"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -1523,7 +1403,8 @@
       "pid": "26ab21.472",
       "quote": "Quy mô vốn hóa bình quân được tính bằng quy mô vốn hóa đầu kỳ cộng quy mô vốn hóa cuối kỳ rồi tất cả chia đôi",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.2. Một số chỉ báo khác"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -1599,7 +1480,8 @@
           "level": "medium",
           "quote": "Độ sâu của thị trường (Market depth): là chỉ tiêu phản ánh khối lượng giao dịch có thể tăng thêm nếu giá thay đổi một bậc (one stick)."
         }
-      }
+      },
+      "subsection": "7.3.2. Một số chỉ báo khác"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-25T14:39:09.887Z"
@@ -1658,59 +1540,11 @@
         "score": 2,
         "old_score": null,
         "of": "neur-gen-2026-11:NEUR-TTV_b2015:45"
-      }
+      },
+      "subsection": "7.3.3. Một số chỉ số giá chứng khoán trên thế giới"
     },
     "created_at": "2026-11-25T14:38:52.000Z",
     "updated_at": "2026-11-25T14:38:52.000Z"
-  },
-  {
-    "_id": "6af73ff452972b664ad2d85e",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Một cổ phiếu có giá đóng cửa phiên trước là 50.000 đồng và tiền thưởng bằng tiền là 2.000 đồng. Giá tham chiếu trong ngày không hưởng phần thưởng này là bao nhiêu?",
-      "options": [
-        "48.000 đồng",
-        "52.000 đồng",
-        "50.000 đồng",
-        "2.000 đồng"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Theo công thức, giá tham chiếu bằng giá đóng cửa phiên trước trừ đi giá trị tiền thưởng: 50.000 − 2.000 = 48.000 đồng. Phương án 52.000 là lỗi cộng thay vì trừ. Phương án 50.000 bỏ qua việc điều chỉnh, còn 2.000 là giá trị tiền thưởng chứ không phải giá tham chiếu.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1001:32",
-      "task": "NEUR-TTV_b1001",
-      "pid": "26ab21.489",
-      "quote": "Ptc = Giá đóng cửa phiên giao dịch trước đó – Giá trị tiền thưởng",
-      "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T18:05:36.000Z",
-    "updated_at": "2026-11-13T18:05:36.000Z"
   },
   {
     "_id": "6af74288f2f53183e067d027",
@@ -1756,10 +1590,211 @@
       "pid": "26ab21.474",
       "quote": "Chỉ số CAC của Pháp: tính cho 240 cổ phiếu hàng đầu tại Sở Giao dịch Chứng khoán Paris",
       "section": "7.3. Các chỉ báo thị trường",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.3. Một số chỉ số giá chứng khoán trên thế giới"
     },
     "created_at": "2026-11-14T06:35:42.000Z",
     "updated_at": "2026-11-14T06:35:42.000Z"
+  },
+  {
+    "_id": "6af740a8f61ebdd690f71f3d",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Cổ phiếu có giá đóng cửa phiên trước là 40.000 đồng và cổ tức bằng tiền là 3.000 đồng/cổ phiếu. Giá tham chiếu trong ngày giao dịch không hưởng cổ tức là bao nhiêu?",
+      "options": [
+        "37.000 đồng",
+        "43.000 đồng",
+        "40.000 đồng",
+        "3.000 đồng"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Giá tham chiếu bằng giá đóng cửa phiên trước trừ giá trị cổ tức: 40.000 − 3.000 = 37.000 đồng. Cộng cổ tức vào giá là sai chiều; giữ nguyên giá không đúng quy định; lấy riêng cổ tức không phản ánh giá tham chiếu.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1004:28",
+      "task": "NEUR-TTV_b1004",
+      "pid": "26ab21.488",
+      "quote": "Ptc = Giá đóng cửa phiên giao dịch trước đó – Giá trị cổ tức",
+      "section": "7.3. Các chỉ báo thị trường",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.4. Thông tin trên thị trường & giá tham chiếu"
+    },
+    "created_at": "2026-11-13T20:50:36.000Z",
+    "updated_at": "2026-11-13T20:50:36.000Z"
+  },
+  {
+    "_id": "6af74120cf6d043968d28297",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Một cổ phiếu có giá thị trường 50.000 đồng và thu nhập trên mỗi cổ phần là 5.000 đồng. Chỉ số P/E của cổ phiếu này là bao nhiêu?",
+      "options": [
+        "10 lần",
+        "5 lần",
+        "50 lần",
+        "0,1 lần"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "P/E bằng thị giá chia cho thu nhập trên mỗi cổ phần: 50.000 / 5.000 = 10 lần. Các phương án còn lại là kết quả của phép tính sai như đảo tử số và mẫu số hoặc bỏ qua một bước chia.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1006:20",
+      "task": "NEUR-TTV_b1006",
+      "pid": "26ab21.484",
+      "quote": "P-E ratio (Price-Earning ratio) là tỷ số giữa thị giá và thu nhập trên mỗi cổ phần. Giá trị này phản ánh mức nhà đầu tư sẵn sàng trả cho mỗi đồng thu nhập",
+      "section": "7.3. Các chỉ báo thị trường",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.4. Thông tin trên thị trường & giá tham chiếu"
+    },
+    "created_at": "2026-11-13T23:36:00.000Z",
+    "updated_at": "2026-11-13T23:36:00.000Z"
+  },
+  {
+    "_id": "6af656c0a72c9d3e242be1d0",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Công thức tính giá tham chiếu của cổ phiếu trong ngày giao dịch không hưởng cổ tức là gì?",
+      "options": [
+        "Giá đóng cửa phiên giao dịch trước đó chia cho giá trị cổ tức",
+        "Giá đóng cửa phiên giao dịch trước đó cộng với giá trị cổ tức",
+        "Giá đóng cửa phiên giao dịch trước đó trừ đi giá trị cổ tức",
+        "Giá đóng cửa phiên giao dịch trước đó nhân với giá trị cổ tức"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Công thức tính giá tham chiếu trong ngày không hưởng cổ tức là giá đóng cửa phiên trước đó trừ đi giá trị cổ tức. Các phép tính cộng, chia, nhân không đúng với quy định.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b6:30",
+      "task": "NEUR-TTV_b6",
+      "pid": "26ab21.488",
+      "quote": "của cổ phiếu trong ngày giao dịch không hưởng cổ tức: Ptc = Giá đóng cửa phiên giao dịch trước đó – Giá trị cổ tức",
+      "section": "7.3. Các chỉ báo thị trường",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.4. Thông tin trên thị trường & giá tham chiếu"
+    },
+    "created_at": "2026-11-13T04:45:01.000Z",
+    "updated_at": "2026-11-13T04:45:01.000Z"
+  },
+  {
+    "_id": "6af73ff452972b664ad2d85e",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Một cổ phiếu có giá đóng cửa phiên trước là 50.000 đồng và tiền thưởng bằng tiền là 2.000 đồng. Giá tham chiếu trong ngày không hưởng phần thưởng này là bao nhiêu?",
+      "options": [
+        "48.000 đồng",
+        "52.000 đồng",
+        "50.000 đồng",
+        "2.000 đồng"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Theo công thức, giá tham chiếu bằng giá đóng cửa phiên trước trừ đi giá trị tiền thưởng: 50.000 − 2.000 = 48.000 đồng. Phương án 52.000 là lỗi cộng thay vì trừ. Phương án 50.000 bỏ qua việc điều chỉnh, còn 2.000 là giá trị tiền thưởng chứ không phải giá tham chiếu.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1001:32",
+      "task": "NEUR-TTV_b1001",
+      "pid": "26ab21.489",
+      "quote": "Ptc = Giá đóng cửa phiên giao dịch trước đó – Giá trị tiền thưởng",
+      "section": "7.3. Các chỉ báo thị trường",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.3.4. Thông tin trên thị trường & giá tham chiếu"
+    },
+    "created_at": "2026-11-13T18:05:36.000Z",
+    "updated_at": "2026-11-13T18:05:36.000Z"
   },
   {
     "_id": "6af7406ceeceb899d7fd6e54",
@@ -1805,262 +1840,8 @@
       "pid": "26ab21.500",
       "quote": "Khi khối lượng tiền trong nền kinh tế tăng, các nhà đầu tư sẽ thấy rằng, tỷ",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T19:50:39.000Z",
-    "updated_at": "2026-11-13T19:50:39.000Z"
-  },
-  {
-    "_id": "6af656c06562d3b39d958ec1",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo lý thuyết bán khống, mối quan hệ giữa số lượng bán khống và triển vọng giá là gì?",
-      "options": [
-        "Số lượng bán khống càng cao thì triển vọng giảm giá càng lớn",
-        "Số lượng bán khống càng cao thì triển vọng tăng giá càng lớn",
-        "Số lượng bán khống không ảnh hưởng đến triển vọng giá",
-        "Số lượng bán khống càng thấp thì triển vọng tăng giá càng lớn"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Theo lý thuyết bán khống, số lượng bán khống càng cao thì số lượng chứng khoán phải mua vào trong tương lai càng lớn, dẫn đến triển vọng tăng giá càng lớn. Các phương án còn lại không phản ánh đúng lý thuyết này.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b6:33",
-      "task": "NEUR-TTV_b6",
-      "pid": "26ab21.555",
-      "quote": "Lý thuyết về bán khống cho rằng, đối với mỗi loại chứng khoán, nếu số lượng bán khống càng cao thì triển vọng tăng giá chứng khoán đó càng lớn.",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T04:45:01.000Z",
-    "updated_at": "2026-11-13T04:45:01.000Z"
-  },
-  {
-    "_id": "6af82e8c307098ca9c6ac30e",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Một công ty có tỷ lệ nợ trên vốn cổ phần tăng mạnh trong giai đoạn 10 năm, trong khi khả năng thanh toán và sinh lời vẫn vượt trung bình ngành. Nhận định nào sau đây phản ánh đúng tình hình tài chính và định hướng của công ty?",
-      "options": [
-        "Khả năng sinh lời của công ty thấp hơn trung bình ngành, nên cần giảm nợ bằng cách phát hành thêm trái phiếu",
-        "Tỷ lệ nợ trên vốn cổ phần tăng là dấu hiệu tích cực, cho thấy công ty nên tiếp tục phát hành trái phiếu để gia tăng lợi nhuận",
-        "Khả năng trả nợ của công ty thấp hơn các công ty cùng ngành, do đó cần tăng vốn vay để cải thiện chỉ tiêu bảo chứng tiền lãi",
-        "Khả năng thanh toán và sinh lời của công ty nhìn chung cao hơn các công ty cùng ngành, nhưng đòn bẩy tài chính đang biến động và nên được kiểm soát bằng việc phát hành cổ phiếu"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Công ty có khả năng thanh toán, sinh lời và trả nợ nhìn chung vượt trội so với ngành, nhưng đòn bẩy tài chính tăng cao nên cần kiểm soát. Việc phát hành cổ phiếu thay vì trái phiếu giúp giữ tỷ lệ nợ ở mức hợp lý. Lựa chọn cho rằng khả năng trả nợ thấp hơn ngành trái với thực tế công ty có chỉ tiêu tốt hơn. Lựa chọn cho rằng khả năng sinh lời thấp hơn ngành cũng mâu thuẫn với dữ liệu. Lựa chọn coi việc tăng nợ là tích cực bỏ qua rủi ro của đòn bẩy đã ở mức cao.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2019:42",
-      "task": "NEUR-TTV_b2019",
-      "pid": "26ab21.539",
-      "quote": "một điểm kém hấp dẫn là biến động trong đòn bẩy tài chính của Công ty",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
-      "rewrite": {
-        "by": "claude-haiku-5-5",
-        "tier": "ok",
-        "src": "consensus-fix-20261123",
-        "mode": "fix",
-        "at": "2026-11-25T14:38:52.000Z",
-        "score": 2,
-        "old_score": null,
-        "of": "neur-gen-2026-11:NEUR-TTV_b2019:42"
-      }
-    },
-    "created_at": "2026-11-25T14:38:52.000Z",
-    "updated_at": "2026-11-25T14:38:52.000Z"
-  },
-  {
-    "_id": "6af742c4c517466aad9f327a",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo giả thuyết của phân tích kỹ thuật, giá chứng khoán biến động theo hướng xác định cho đến khi xảy ra điều gì?",
-      "options": [
-        "Cho đến khi toàn bộ nhà đầu tư cùng bán tháo chứng khoán",
-        "Cho đến khi chính phủ công bố lãi suất mới theo quý",
-        "Cho đến khi công ty phát hành thêm cổ phiếu cho nhân viên",
-        "Cho đến khi có một biến cố xảy ra làm thay đổi xu hướng"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Giả thuyết cho rằng giá biến động theo hướng xác định cho đến khi có một biến cố xảy ra, và xu hướng biến động có tính lặp lại theo thời gian. Các phương án còn lại đưa ra điều kiện không nằm trong giả thuyết này.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1013:11",
-      "task": "NEUR-TTV_b1013",
-      "pid": "26ab21.546",
-      "quote": "Giá cả chứng khoán trên thị trường biến động theo hướng xác",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T07:30:46.000Z",
-    "updated_at": "2026-11-14T07:30:46.000Z"
-  },
-  {
-    "_id": "6af74300b86ba2910fcbb4db",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Hệ số thanh toán hiện hành (CR) được tính như thế nào?",
-      "options": [
-        "Tổng tài sản lưu động chia cho tổng nợ ngắn hạn",
-        "Tổng tài sản lưu động trừ hàng lưu kho rồi chia cho tổng nợ dài hạn",
-        "Tổng tài sản cố định chia cho tổng nợ ngắn hạn",
-        "Lưu lượng tiền mặt chia cho tổng tài sản lưu động"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Hệ số tài sản lưu động CR bằng tổng tài sản lưu động chia cho tổng nợ ngắn hạn. Công thức trừ hàng lưu kho chia nợ dài hạn là hệ số thanh toán nhanh gần với QAR, còn tài sản cố định hay lưu lượng tiền không thuộc định nghĩa này.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1014:36",
-      "task": "NEUR-TTV_b1014",
-      "pid": "26ab21.523",
-      "quote": "Hệ số tài sản lưu động (CR - Current Ratio): là chỉ tiêu cho biết khả năng thanh toán nợ hiện hành của một công ty từ tài sản lưu động.",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T08:30:34.000Z",
-    "updated_at": "2026-11-14T08:30:34.000Z"
-  },
-  {
-    "_id": "6af7406ce55d4424d7c6bcee",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "easy",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo lý thuyết Dow, giá chứng khoán biến động theo những xu hướng nào?",
-      "options": [
-        "Xu hướng tăng, xu hướng giảm và xu hướng đi ngang",
-        "Xu hướng ngắn hạn, xu hướng trung hạn và xu hướng dài hạn",
-        "Xu hướng chủ đạo, xu hướng cấp hai và xu hướng cấp ba",
-        "Xu hướng cung, xu hướng cầu và xu hướng giá cố định"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Lý thuyết Dow cho rằng giá chứng khoán biến động theo ba xu hướng: chủ đạo, cấp hai và cấp ba. Các cách phân loại khác không phải nội dung nền tảng của lý thuyết Dow.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1003:30",
-      "task": "NEUR-TTV_b1003",
-      "pid": "26ab21.547",
-      "quote": "Lý thuyết Dow (The Dow Theory)",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
     },
     "created_at": "2026-11-13T19:50:39.000Z",
     "updated_at": "2026-11-13T19:50:39.000Z"
@@ -2109,7 +1890,8 @@
       "pid": "26ab21.495",
       "quote": "Phân tích cơ bản là một phương pháp phân tích chứng khoán dựa trên cơ sở đánh giá hoạt động và triển vọng của đơn vị phát hành",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
     },
     "created_at": "2026-11-14T01:25:48.000Z",
     "updated_at": "2026-11-14T01:25:48.000Z"
@@ -2158,13 +1940,14 @@
       "pid": "26ab21.498",
       "quote": "Lạm phát: Lạm phát có thể ảnh hưởng đến giá trị đầu tư. Rủi ro",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
     },
     "created_at": "2026-11-14T01:15:37.000Z",
     "updated_at": "2026-11-14T01:15:37.000Z"
   },
   {
-    "_id": "6af7433c3540c73c452dbd61",
+    "_id": "6af741982c7a58e7d226a92c",
     "set_id": null,
     "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
     "book_id": [
@@ -2172,23 +1955,23 @@
     ],
     "subject_id": "6af653007e76483df139f490",
     "chapter_id": "chuong_7",
-    "level": "hard",
+    "level": "medium",
     "bloom_level": null,
     "difficulty": 0,
     "question_type": "mcq_single",
     "content": {
       "image": null,
       "code": null,
-      "question": "Một công ty có giá trị hàng bán năm (theo giá mua) 4.800.000 USD và hàng lưu kho bình quân 400.000 USD. Tỷ lệ hàng đã bán trên hàng lưu kho là bao nhiêu lần? (Kiểm tra: 4.800.000/400.000 = 12)",
+      "question": "Ngành có chu kỳ phát triển ở giai đoạn chín muồi có tốc độ tăng trưởng so với nền kinh tế như thế nào?",
       "options": [
-        "8 lần",
-        "10 lần",
-        "12 lần",
-        "15 lần"
+        "Tương đương với tốc độ tăng trưởng chung của nền kinh tế",
+        "Nhanh hơn rất nhiều so với tốc độ tăng trưởng chung của nền kinh tế",
+        "Chậm hơn so với tốc độ tăng trưởng chung của nền kinh tế",
+        "Tăng trưởng vượt trội nhờ đã đạt mức bão hòa hoàn toàn"
       ]
     },
-    "correct_index": 2,
-    "explanation": "Tỷ lệ bằng giá trị hàng bán theo giá mua chia cho hàng lưu kho bình quân: 4.800.000/400.000 = 12 lần. Phương án 10 lần là kết quả của đề bài mẫu, không đúng với số liệu mới. Phương án 8 lần và 15 lần là kết quả chia sai. Cần áp dụng đúng công thức để tránh nhầm lẫn.",
+    "correct_index": 0,
+    "explanation": "Ở giai đoạn chín muồi, ngành có tốc độ tăng trưởng tương đương với tốc độ tăng trưởng chung của nền kinh tế. Tăng trưởng nhanh hơn rất nhiều là đặc trưng của giai đoạn khởi đầu khi ngành mới hình thành. Tăng trưởng chậm hơn nền kinh tế là đặc trưng của giai đoạn suy thoái. Mức bão hòa không đi kèm tăng trưởng vượt trội mà thường gắn với sự chững lại.",
     "approved": true,
     "approved_by": null,
     "approved_at": null,
@@ -2202,18 +1985,19 @@
     "tags": [],
     "gen_tag": "neur-gen-2026-11",
     "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1015:18",
-      "task": "NEUR-TTV_b1015",
-      "pid": "26ab21.535",
-      "quote": "Nếu giá trị hàng hóa bán hàng năm của một công ty là 3.000.000 USD (tính theo giá mua) và giá trị hàng lưu kho trung bình là 300.000 USD, thì tỷ lệ hàng đã bán trên hàng lưu kho của công ty này sẽ là 10 lần.",
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1008:36",
+      "task": "NEUR-TTV_b1008",
+      "pid": "26ab21.503",
+      "quote": "Về lý thuyết, chu kỳ phát triển của ngành gồm bốn giai đoạn",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
     },
-    "created_at": "2026-11-14T09:45:44.000Z",
-    "updated_at": "2026-11-14T09:45:44.000Z"
+    "created_at": "2026-11-14T01:15:37.000Z",
+    "updated_at": "2026-11-14T01:15:37.000Z"
   },
   {
-    "_id": "6af7406c5c9b0270ab554d37",
+    "_id": "6af73ff489d3fed290bec935",
     "set_id": null,
     "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
     "book_id": [
@@ -2221,23 +2005,73 @@
     ],
     "subject_id": "6af653007e76483df139f490",
     "chapter_id": "chuong_7",
-    "level": "hard",
+    "level": "medium",
     "bloom_level": null,
     "difficulty": 0,
     "question_type": "mcq_single",
     "content": {
       "image": null,
       "code": null,
-      "question": "Trong lý thuyết sóng Elliott, sóng trung hạn ngược hướng với sóng dài hạn sẽ được chia thành bao nhiêu sóng ngắn hạn?",
+      "question": "Các doanh nghiệp thuộc ngành có tính chu kỳ thường có kết quả hoạt động ra sao khi nền kinh tế đi vào suy thoái, và điều này tương ứng với loại rủi ro nào?",
       "options": [
-        "2 sóng ngắn hạn",
-        "5 sóng ngắn hạn",
-        "4 sóng ngắn hạn",
-        "3 sóng ngắn hạn"
+        "Hoạt động tốt nhất, phản ánh rủi ro phi hệ thống của doanh nghiệp",
+        "Hoạt động kém nhất, phản ánh rủi ro hệ thống của thị trường",
+        "Hoạt động không đổi, phản ánh không có rủi ro nào tồn tại",
+        "Hoạt động luôn ổn định, phản ánh rủi ro tín dụng của ngân hàng"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Các doanh nghiệp có tính chu kỳ hoạt động kém nhất khi nền kinh tế suy thoái, và sự nhạy cảm với biến động chung của nền kinh tế tương ứng với rủi ro hệ thống. Phương án cho rằng hoạt động tốt nhất là đảo ngược thực tế. Phương án không đổi và ổn định đều trái với mô tả về tính chu kỳ.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1001:21",
+      "task": "NEUR-TTV_b1001",
+      "pid": "26ab21.502",
+      "quote": "Các doanh nghiệp thuộc các ngành có tính chu kỳ thì cổ phiếu thường có giá trị cao, kết quả hoạt động thường tốt nhất trong giai đoạn nền kinh tế tăng trưởng tốt",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
+    },
+    "created_at": "2026-11-13T18:05:36.000Z",
+    "updated_at": "2026-11-13T18:05:36.000Z"
+  },
+  {
+    "_id": "6af7419869116161a7e5610c",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trong chu kỳ phát triển của ngành, giai đoạn nào có tốc độ tăng trưởng chậm hơn tốc độ tăng trưởng chung của nền kinh tế?",
+      "options": [
+        "Giai đoạn khởi đầu",
+        "Giai đoạn củng cố",
+        "Giai đoạn chín muồi",
+        "Giai đoạn suy thoái"
       ]
     },
     "correct_index": 3,
-    "explanation": "Sóng trung hạn ngược hướng với sóng dài hạn được coi là sóng điều chỉnh và chỉ chia thành 3 sóng ngắn hạn. Sóng cùng hướng với xu hướng dài hạn mới được chia thành 5 sóng.",
+    "explanation": "Giai đoạn suy thoái có tốc độ tăng trưởng chậm hơn tốc độ tăng trưởng chung. Giai đoạn khởi đầu tăng rất nhanh, giai đoạn củng cố vẫn cao hơn mức chung, còn giai đoạn chín muồi bằng tốc độ chung của nền kinh tế. Nên chỉ phương án suy thoái là đúng.",
     "approved": true,
     "approved_by": null,
     "approved_at": null,
@@ -2251,15 +2085,316 @@
     "tags": [],
     "gen_tag": "neur-gen-2026-11",
     "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1003:31",
-      "task": "NEUR-TTV_b1003",
-      "pid": "26ab21.553",
-      "quote": "chia làm 3 sóng a, b, c. Và chúng ta có các sóng trung hạn như hình vẽ bên",
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1008:35",
+      "task": "NEUR-TTV_b1008",
+      "pid": "26ab21.503",
+      "quote": "Chu kỳ phát triển của ngành: Trên cơ sở từng giai đoạn của chu",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
     },
-    "created_at": "2026-11-13T19:50:39.000Z",
-    "updated_at": "2026-11-13T19:50:39.000Z"
+    "created_at": "2026-11-14T01:15:37.000Z",
+    "updated_at": "2026-11-14T01:15:37.000Z"
+  },
+  {
+    "_id": "6af74198331e63365d92ac06",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo chu kỳ phát triển của ngành, giai đoạn nào có tốc độ tăng trưởng rất nhanh?",
+      "options": [
+        "Giai đoạn suy thoái",
+        "Giai đoạn củng cố",
+        "Giai đoạn chín muồi",
+        "Giai đoạn khởi đầu"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Giai đoạn khởi đầu có tốc độ tăng trưởng rất nhanh, trong khi củng cố vẫn nhanh nhưng chậm hơn. Chín muồi tương đương nền kinh tế, còn suy thoái chậm hơn nền kinh tế.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1008:23",
+      "task": "NEUR-TTV_b1008",
+      "pid": "26ab21.503",
+      "quote": "Chu kỳ phát triển của ngành: Trên cơ sở từng giai đoạn của chu kỳ kinh doanh, nhà đầu tư có thể ra quyết định đầu tư phù hợp",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
+    },
+    "created_at": "2026-11-14T01:15:37.000Z",
+    "updated_at": "2026-11-14T01:15:37.000Z"
+  },
+  {
+    "_id": "6af74030c815351a51f93ef9",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trong giai đoạn suy thoái của chu kỳ phát triển ngành, đặc điểm nào sau đây đúng?",
+      "options": [
+        "Ngành được đảm bảo lợi nhuận cố định không phụ thuộc vào sản phẩm",
+        "Ngành thường tăng trưởng cao hơn nhiều lần tốc độ của nền kinh tế",
+        "Ngành không chịu áp lực cạnh tranh từ các sản phẩm mới ra đời",
+        "Ngành có thể tăng trưởng thấp hơn nền kinh tế, thậm chí bị co lại"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Ở giai đoạn suy thoái, ngành có thể tăng trưởng thấp hơn nền kinh tế hoặc bị co lại do sản phẩm lạc hậu hay bị cạnh tranh. Việc tăng trưởng cao hơn nhiều lần không phù hợp với giai đoạn này. Ngành vẫn chịu áp lực cạnh tranh từ sản phẩm mới. Không có cơ chế nào đảm bảo lợi nhuận cố định.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1002:29",
+      "task": "NEUR-TTV_b1002",
+      "pid": "26ab21.506",
+      "quote": "Giai đoạn suy thoái: Ở giai đoạn này, ngành có thể tăng trưởng thấp hơn tốc độ tăng trưởng của toàn bộ nền kinh tế, thậm chí có thể bị co lại.",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
+    },
+    "created_at": "2026-11-13T19:05:40.000Z",
+    "updated_at": "2026-11-13T19:05:40.000Z"
+  },
+  {
+    "_id": "6af741d4c2ac57db25d418e1",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Khi nền kinh tế rơi vào suy thoái, nhà đầu tư nên dự đoán nhóm ngành nào sẽ ít bị ảnh hưởng về doanh thu và lợi nhuận hơn, và vì sao?",
+      "options": [
+        "Ngành hàng lâu bền, cao cấp, vì người tiêu dùng vẫn mua nhiều khi thu nhập tăng trong suy thoái",
+        "Ngành có tính phòng thủ như thực phẩm, dược phẩm, vì nhu cầu ít nhạy cảm với biến động chung của nền kinh tế",
+        "Ngành sản xuất tư liệu sản xuất, vì doanh nghiệp luôn tăng đầu tư khi kinh tế suy thoái",
+        "Ngành có tính chu kỳ cao, vì cầu của chúng tăng mạnh khi nền kinh tế bắt đầu hồi phục từ suy thoái"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Khi kinh tế suy thoái, cầu đối với hàng hóa lâu bền, cao cấp và tư liệu sản xuất có tính chu kỳ cao có thể chững lại, làm doanh thu và lợi nhuận bị ảnh hưởng. Các ngành phòng thủ như thực phẩm, dược phẩm ít nhạy cảm hơn với biến động chung. Phương án cho rằng ngành chu kỳ tăng trưởng trong suy thoái là sai vì đó là đặc điểm của giai đoạn hồi phục.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1009:29",
+      "task": "NEUR-TTV_b1009",
+      "pid": "26ab21.501",
+      "quote": "Những ngành có tính chu kỳ cao như những ngành sản xuất và cung ứng hàng hoá, dịch vụ lâu bền, cao cấp",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
+    },
+    "created_at": "2026-11-14T03:05:41.000Z",
+    "updated_at": "2026-11-14T03:05:41.000Z"
+  },
+  {
+    "_id": "6af741d411d772b1b9a3dc11",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Khi nền kinh tế bắt đầu hồi phục sau suy thoái, nhóm ngành nào thường có khuynh hướng phát triển mạnh hơn các ngành khác?",
+      "options": [
+        "Các ngành có tính phòng thủ cao như công nghệ thực phẩm và dược phẩm",
+        "Các ngành không chịu ảnh hưởng của chu kỳ kinh tế và duy trì doanh thu ổn định",
+        "Các ngành dịch vụ công cộng vốn ít nhạy cảm với biến động chung của kinh tế",
+        "Các ngành có tính chu kỳ cao như sản xuất hàng hóa lâu bền và tư liệu sản xuất"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Khi nền kinh tế hồi phục, các ngành có tính chu kỳ cao, nhạy cảm hơn mức bình quân thường phát triển mạnh hơn. Các ngành phòng thủ như thực phẩm, dược phẩm và dịch vụ công cộng ít nhạy cảm nên không tăng nhanh bằng.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1009:31",
+      "task": "NEUR-TTV_b1009",
+      "pid": "26ab21.501",
+      "quote": "Phân tích kinh tế ngành: Đặc trưng phát triển của từng ngành: Trong mỗi giai đoạn cụ thể của nền kinh tế quốc gia",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
+    },
+    "created_at": "2026-11-14T03:05:41.000Z",
+    "updated_at": "2026-11-14T03:05:41.000Z"
+  },
+  {
+    "_id": "6af74030cc84f57badacf691",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "So với đầu tư vào giai đoạn củng cố, đầu tư ngay ở giai đoạn đầu của chu kỳ ngành có đặc điểm nào?",
+      "options": [
+        "Tiềm năng tăng trưởng cao hơn nhưng rủi ro lớn hơn",
+        "Rủi ro thấp hơn nhưng tốc độ tăng trưởng ổn định hơn",
+        "Vừa rủi ro thấp vừa đảm bảo lợi nhuận không đổi",
+        "Không khác biệt về rủi ro và tiềm năng tăng trưởng"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Giai đoạn đầu của chu kỳ ngành thường có tốc độ tăng trưởng cao nhưng quyết định đầu tư ở đây tiềm ẩn nhiều rủi ro hơn giai đoạn củng cố. Phương án rủi ro thấp hơn là đảo ngược. Phương án rủi ro thấp và lợi nhuận không đổi không đúng. Phương án không khác biệt là sai.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1002:30",
+      "task": "NEUR-TTV_b1002",
+      "pid": "26ab21.506",
+      "quote": "Về nguyên tắc, các nhà đầu tư nên chọn những doanh nghiệp trong ngành ở giai đoạn đầu có tốc độ tăng trưởng cao. Tuy nhiên, quyết định đầu tư ngay từ giai đoạn này cũng tiềm ẩn nhiều rủi ro hơn",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
+    },
+    "created_at": "2026-11-13T19:05:40.000Z",
+    "updated_at": "2026-11-13T19:05:40.000Z"
+  },
+  {
+    "_id": "6af658281009755f3f2f7ee9",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Tác động của lạm phát ở mức độ cao đến quyết định đầu tư tài chính của nhà đầu tư là gì, và hệ quả đối với giá chứng khoán là gì?",
+      "options": [
+        "Nhà đầu tư tăng cường đầu tư vào chứng khoán để phòng ngừa rủi ro lạm phát, đẩy giá chứng khoán tăng.",
+        "Nhà đầu tư thận trọng hơn, hạn chế đầu tư, dẫn đến xu hướng giảm giá chứng khoán.",
+        "Lạm phát cao không ảnh hưởng đến quyết định đầu tư vì nhà đầu tư chỉ quan tâm đến lãi suất.",
+        "Lạm phát cao buộc nhà đầu tư phải chuyển sang gửi tiền vào ngân hàng, làm tăng cung tiền cho vay."
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Lạm phát cao tạo rủi ro cho giá trị đầu tư, khiến nhà đầu tư thận trọng, hạn chế đầu tư và có thể chuyển sang các kênh an toàn hơn, dẫn đến áp lực giảm giá lên thị trường chứng khoán. Các phương án còn lại sai vì chúng cho rằng nhà đầu tư sẽ tăng đầu tư hoặc không bị ảnh hưởng, trái với thực tế rủi ro lạm phát.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b12:21",
+      "task": "NEUR-TTV_b12",
+      "pid": "26ab21.498",
+      "quote": "Trong trường hợp lạm phát ở mức độ cao hoặc ở mức không thể kiểm soát được thì nhà đầu tư sẽ thận trọng hơn",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.1 & 7.4.1.2. Phân tích cơ bản & kinh tế vĩ mô"
+    },
+    "created_at": "2026-11-14T01:25:48.000Z",
+    "updated_at": "2026-11-14T01:25:48.000Z"
   },
   {
     "_id": "6af65828d2bbd225fb5af335",
@@ -2305,7 +2440,8 @@
       "pid": "26ab21.519",
       "quote": "Chất lượng tỷ lệ thu nhập = (Dòng tiền từ hoạt động sản xuất kinh doanh / Thu nhập ròng)",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-14T01:25:48.000Z",
     "updated_at": "2026-11-14T01:25:48.000Z"
@@ -2354,7 +2490,8 @@
       "pid": "26ab21.514",
       "quote": "Dòng tiền từ hoạt động tài chính: bao gồm dòng tiền ra và vào liên quan đến các nghiệp vụ tiền tệ với các chủ thể ngoài doanh nghiệp",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-14T09:45:44.000Z",
     "updated_at": "2026-11-14T09:45:44.000Z"
@@ -2413,7 +2550,8 @@
         "score": 3,
         "old_score": null,
         "of": "neur-gen-2026-11:NEUR-TTV_b2013:21"
-      }
+      },
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-25T14:38:52.000Z",
     "updated_at": "2026-11-25T14:38:52.000Z"
@@ -2462,7 +2600,8 @@
       "pid": "26ab21.513",
       "quote": "Chênh lệch giữa dòng tiền vào và dòng tiền ra được gọi là lưu chuyển tiền thuần từ hoạt động sản xuất kinh doanh.",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-13T23:36:00.000Z",
     "updated_at": "2026-11-13T23:36:00.000Z"
@@ -2511,157 +2650,11 @@
       "pid": "26ab21.519",
       "quote": "Chất lượng tỷ lệ thu nhập = (Dòng tiền từ hoạt động sản xuất kinh doanh / Thu nhập ròng)",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-14T05:40:47.000Z",
     "updated_at": "2026-11-14T05:40:47.000Z"
-  },
-  {
-    "_id": "6af65684550485217c217c76",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo Lý thuyết Dow, giá cả chứng khoán biến động theo bao nhiêu xu hướng?",
-      "options": [
-        "Một xu hướng duy nhất là biến động ngẫu nhiên",
-        "Hai xu hướng: tăng và giảm",
-        "Ba xu hướng: chủ đạo, cấp hai và cấp ba",
-        "Bốn xu hướng: tăng, giảm, đi ngang và biến động mạnh"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Theo Lý thuyết Dow, giá cả chứng khoán biến động theo ba xu hướng: chủ đạo, cấp hai và cấp ba. Các phương án khác không phản ánh đúng lý thuyết này.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:34",
-      "task": "NEUR-TTV_b5",
-      "pid": "26ab21.547",
-      "quote": "trên thị trường chứng khoán, giá cả của các chứng khoán sẽ biến động theo ba xu hướng bao gồm xu hướng chủ đạo, xu hướng cấp hai và xu hướng cấp ba",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T01:35:01.000Z",
-    "updated_at": "2026-11-13T01:35:01.000Z"
-  },
-  {
-    "_id": "6af741982c7a58e7d226a92c",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Ngành có chu kỳ phát triển ở giai đoạn chín muồi có tốc độ tăng trưởng so với nền kinh tế như thế nào?",
-      "options": [
-        "Tương đương với tốc độ tăng trưởng chung của nền kinh tế",
-        "Nhanh hơn rất nhiều so với tốc độ tăng trưởng chung của nền kinh tế",
-        "Chậm hơn so với tốc độ tăng trưởng chung của nền kinh tế",
-        "Tăng trưởng vượt trội nhờ đã đạt mức bão hòa hoàn toàn"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Ở giai đoạn chín muồi, ngành có tốc độ tăng trưởng tương đương với tốc độ tăng trưởng chung của nền kinh tế. Tăng trưởng nhanh hơn rất nhiều là đặc trưng của giai đoạn khởi đầu khi ngành mới hình thành. Tăng trưởng chậm hơn nền kinh tế là đặc trưng của giai đoạn suy thoái. Mức bão hòa không đi kèm tăng trưởng vượt trội mà thường gắn với sự chững lại.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1008:36",
-      "task": "NEUR-TTV_b1008",
-      "pid": "26ab21.503",
-      "quote": "Về lý thuyết, chu kỳ phát triển của ngành gồm bốn giai đoạn",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T01:15:37.000Z",
-    "updated_at": "2026-11-14T01:15:37.000Z"
-  },
-  {
-    "_id": "6af73ff489d3fed290bec935",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Các doanh nghiệp thuộc ngành có tính chu kỳ thường có kết quả hoạt động ra sao khi nền kinh tế đi vào suy thoái, và điều này tương ứng với loại rủi ro nào?",
-      "options": [
-        "Hoạt động tốt nhất, phản ánh rủi ro phi hệ thống của doanh nghiệp",
-        "Hoạt động kém nhất, phản ánh rủi ro hệ thống của thị trường",
-        "Hoạt động không đổi, phản ánh không có rủi ro nào tồn tại",
-        "Hoạt động luôn ổn định, phản ánh rủi ro tín dụng của ngân hàng"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Các doanh nghiệp có tính chu kỳ hoạt động kém nhất khi nền kinh tế suy thoái, và sự nhạy cảm với biến động chung của nền kinh tế tương ứng với rủi ro hệ thống. Phương án cho rằng hoạt động tốt nhất là đảo ngược thực tế. Phương án không đổi và ổn định đều trái với mô tả về tính chu kỳ.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1001:21",
-      "task": "NEUR-TTV_b1001",
-      "pid": "26ab21.502",
-      "quote": "Các doanh nghiệp thuộc các ngành có tính chu kỳ thì cổ phiếu thường có giá trị cao, kết quả hoạt động thường tốt nhất trong giai đoạn nền kinh tế tăng trưởng tốt",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T18:05:36.000Z",
-    "updated_at": "2026-11-13T18:05:36.000Z"
   },
   {
     "_id": "6af74120e8e3362170e904ce",
@@ -2707,7 +2700,8 @@
       "pid": "26ab21.510",
       "quote": "surplus) là phần chênh lệch giữa giá phát hành chứng khoán ra công chúng và mệnh giá cổ phiếu",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-13T23:36:00.000Z",
     "updated_at": "2026-11-13T23:36:00.000Z"
@@ -2756,108 +2750,11 @@
       "pid": "26ab21.516",
       "quote": "Khi có một sự tăng của khoản phải thu, lượng tiền thu từ khách hàng luôn nhỏ hơn doanh thu tích lũy; vì vậy, số tăng phải ghi giảm trừ vào dòng tiền từ hoạt động sản xuất kinh doanh.",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-13T20:50:36.000Z",
     "updated_at": "2026-11-13T20:50:36.000Z"
-  },
-  {
-    "_id": "6af7419869116161a7e5610c",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "easy",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Trong chu kỳ phát triển của ngành, giai đoạn nào có tốc độ tăng trưởng chậm hơn tốc độ tăng trưởng chung của nền kinh tế?",
-      "options": [
-        "Giai đoạn khởi đầu",
-        "Giai đoạn củng cố",
-        "Giai đoạn chín muồi",
-        "Giai đoạn suy thoái"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Giai đoạn suy thoái có tốc độ tăng trưởng chậm hơn tốc độ tăng trưởng chung. Giai đoạn khởi đầu tăng rất nhanh, giai đoạn củng cố vẫn cao hơn mức chung, còn giai đoạn chín muồi bằng tốc độ chung của nền kinh tế. Nên chỉ phương án suy thoái là đúng.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1008:35",
-      "task": "NEUR-TTV_b1008",
-      "pid": "26ab21.503",
-      "quote": "Chu kỳ phát triển của ngành: Trên cơ sở từng giai đoạn của chu",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T01:15:37.000Z",
-    "updated_at": "2026-11-14T01:15:37.000Z"
-  },
-  {
-    "_id": "6af74120535526022dc6d3e5",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo lý thuyết giao dịch lô lẻ, khi tỷ lệ lệnh đặt mua theo lô lẻ tăng cao, xu hướng giá thị trường được dự báo là gì?",
-      "options": [
-        "Thị trường có khả năng tăng mạnh, vì các nhà đầu tư tổ chức đang mua vào",
-        "Thị trường có khả năng tăng giá, vì nhà đầu tư nhỏ lẻ thường đặt mua đúng thời điểm",
-        "Thị trường chắc chắn đi ngang, vì lệnh lô lẻ không ảnh hưởng đến giá",
-        "Thị trường có khả năng giảm giá, vì nhà đầu tư nhỏ lẻ thường đặt mua sai thời điểm"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Lý thuyết giao dịch lô lẻ cho rằng khi lệnh mua lô lẻ chiếm tỷ lệ cao thì thị trường có khả năng giảm giá, do nhà đầu tư nhỏ lẻ thường kém thông tin. Các phương án đảo chiều dự báo hoặc gán lý do không có.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1006:23",
-      "task": "NEUR-TTV_b1006",
-      "pid": "26ab21.554",
-      "quote": "Theo nguyên tắc chính của Lý thuyết giao dịch lô lẻ, nếu tỷ lệ các lệnh đặt mua theo lô lẻ càng cao thì thị trường càng có nhiều khả năng giảm giá",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T23:36:00.000Z",
-    "updated_at": "2026-11-13T23:36:00.000Z"
   },
   {
     "_id": "6af74288d3a89de340963f9c",
@@ -2903,157 +2800,11 @@
       "pid": "26ab21.508",
       "quote": "Phần nợ trên bảng tổng kết tài sản cho biết các khoản nợ của công ty. Một số khoản nợ này phải được thanh toán trong một thời gian ngắn (nợ ngắn hạn)",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-14T06:35:42.000Z",
     "updated_at": "2026-11-14T06:35:42.000Z"
-  },
-  {
-    "_id": "6af74198331e63365d92ac06",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "easy",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo chu kỳ phát triển của ngành, giai đoạn nào có tốc độ tăng trưởng rất nhanh?",
-      "options": [
-        "Giai đoạn suy thoái",
-        "Giai đoạn củng cố",
-        "Giai đoạn chín muồi",
-        "Giai đoạn khởi đầu"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Giai đoạn khởi đầu có tốc độ tăng trưởng rất nhanh, trong khi củng cố vẫn nhanh nhưng chậm hơn. Chín muồi tương đương nền kinh tế, còn suy thoái chậm hơn nền kinh tế.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1008:23",
-      "task": "NEUR-TTV_b1008",
-      "pid": "26ab21.503",
-      "quote": "Chu kỳ phát triển của ngành: Trên cơ sở từng giai đoạn của chu kỳ kinh doanh, nhà đầu tư có thể ra quyết định đầu tư phù hợp",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T01:15:37.000Z",
-    "updated_at": "2026-11-14T01:15:37.000Z"
-  },
-  {
-    "_id": "6af74030c815351a51f93ef9",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Trong giai đoạn suy thoái của chu kỳ phát triển ngành, đặc điểm nào sau đây đúng?",
-      "options": [
-        "Ngành được đảm bảo lợi nhuận cố định không phụ thuộc vào sản phẩm",
-        "Ngành thường tăng trưởng cao hơn nhiều lần tốc độ của nền kinh tế",
-        "Ngành không chịu áp lực cạnh tranh từ các sản phẩm mới ra đời",
-        "Ngành có thể tăng trưởng thấp hơn nền kinh tế, thậm chí bị co lại"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Ở giai đoạn suy thoái, ngành có thể tăng trưởng thấp hơn nền kinh tế hoặc bị co lại do sản phẩm lạc hậu hay bị cạnh tranh. Việc tăng trưởng cao hơn nhiều lần không phù hợp với giai đoạn này. Ngành vẫn chịu áp lực cạnh tranh từ sản phẩm mới. Không có cơ chế nào đảm bảo lợi nhuận cố định.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1002:29",
-      "task": "NEUR-TTV_b1002",
-      "pid": "26ab21.506",
-      "quote": "Giai đoạn suy thoái: Ở giai đoạn này, ngành có thể tăng trưởng thấp hơn tốc độ tăng trưởng của toàn bộ nền kinh tế, thậm chí có thể bị co lại.",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T19:05:40.000Z",
-    "updated_at": "2026-11-13T19:05:40.000Z"
-  },
-  {
-    "_id": "6af741d4c2ac57db25d418e1",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Khi nền kinh tế rơi vào suy thoái, nhà đầu tư nên dự đoán nhóm ngành nào sẽ ít bị ảnh hưởng về doanh thu và lợi nhuận hơn, và vì sao?",
-      "options": [
-        "Ngành hàng lâu bền, cao cấp, vì người tiêu dùng vẫn mua nhiều khi thu nhập tăng trong suy thoái",
-        "Ngành có tính phòng thủ như thực phẩm, dược phẩm, vì nhu cầu ít nhạy cảm với biến động chung của nền kinh tế",
-        "Ngành sản xuất tư liệu sản xuất, vì doanh nghiệp luôn tăng đầu tư khi kinh tế suy thoái",
-        "Ngành có tính chu kỳ cao, vì cầu của chúng tăng mạnh khi nền kinh tế bắt đầu hồi phục từ suy thoái"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Khi kinh tế suy thoái, cầu đối với hàng hóa lâu bền, cao cấp và tư liệu sản xuất có tính chu kỳ cao có thể chững lại, làm doanh thu và lợi nhuận bị ảnh hưởng. Các ngành phòng thủ như thực phẩm, dược phẩm ít nhạy cảm hơn với biến động chung. Phương án cho rằng ngành chu kỳ tăng trưởng trong suy thoái là sai vì đó là đặc điểm của giai đoạn hồi phục.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1009:29",
-      "task": "NEUR-TTV_b1009",
-      "pid": "26ab21.501",
-      "quote": "Những ngành có tính chu kỳ cao như những ngành sản xuất và cung ứng hàng hoá, dịch vụ lâu bền, cao cấp",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T03:05:41.000Z",
-    "updated_at": "2026-11-14T03:05:41.000Z"
   },
   {
     "_id": "6af65684836952ee994fe9ab",
@@ -3099,157 +2850,11 @@
       "pid": "26ab21.516",
       "quote": "Khi có một sự giảm trong khoản phải thu, lượng tiền thu từ khách hàng luôn lớn hơn doanh thu tích lũy",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-13T01:35:01.000Z",
     "updated_at": "2026-11-13T01:35:01.000Z"
-  },
-  {
-    "_id": "6af741d411d772b1b9a3dc11",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Khi nền kinh tế bắt đầu hồi phục sau suy thoái, nhóm ngành nào thường có khuynh hướng phát triển mạnh hơn các ngành khác?",
-      "options": [
-        "Các ngành có tính phòng thủ cao như công nghệ thực phẩm và dược phẩm",
-        "Các ngành không chịu ảnh hưởng của chu kỳ kinh tế và duy trì doanh thu ổn định",
-        "Các ngành dịch vụ công cộng vốn ít nhạy cảm với biến động chung của kinh tế",
-        "Các ngành có tính chu kỳ cao như sản xuất hàng hóa lâu bền và tư liệu sản xuất"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Khi nền kinh tế hồi phục, các ngành có tính chu kỳ cao, nhạy cảm hơn mức bình quân thường phát triển mạnh hơn. Các ngành phòng thủ như thực phẩm, dược phẩm và dịch vụ công cộng ít nhạy cảm nên không tăng nhanh bằng.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1009:31",
-      "task": "NEUR-TTV_b1009",
-      "pid": "26ab21.501",
-      "quote": "Phân tích kinh tế ngành: Đặc trưng phát triển của từng ngành: Trong mỗi giai đoạn cụ thể của nền kinh tế quốc gia",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T03:05:41.000Z",
-    "updated_at": "2026-11-14T03:05:41.000Z"
-  },
-  {
-    "_id": "6af74030cc84f57badacf691",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "So với đầu tư vào giai đoạn củng cố, đầu tư ngay ở giai đoạn đầu của chu kỳ ngành có đặc điểm nào?",
-      "options": [
-        "Tiềm năng tăng trưởng cao hơn nhưng rủi ro lớn hơn",
-        "Rủi ro thấp hơn nhưng tốc độ tăng trưởng ổn định hơn",
-        "Vừa rủi ro thấp vừa đảm bảo lợi nhuận không đổi",
-        "Không khác biệt về rủi ro và tiềm năng tăng trưởng"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Giai đoạn đầu của chu kỳ ngành thường có tốc độ tăng trưởng cao nhưng quyết định đầu tư ở đây tiềm ẩn nhiều rủi ro hơn giai đoạn củng cố. Phương án rủi ro thấp hơn là đảo ngược. Phương án rủi ro thấp và lợi nhuận không đổi không đúng. Phương án không khác biệt là sai.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1002:30",
-      "task": "NEUR-TTV_b1002",
-      "pid": "26ab21.506",
-      "quote": "Về nguyên tắc, các nhà đầu tư nên chọn những doanh nghiệp trong ngành ở giai đoạn đầu có tốc độ tăng trưởng cao. Tuy nhiên, quyết định đầu tư ngay từ giai đoạn này cũng tiềm ẩn nhiều rủi ro hơn",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T19:05:40.000Z",
-    "updated_at": "2026-11-13T19:05:40.000Z"
-  },
-  {
-    "_id": "6af7424c296c45554caaa4d4",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Một công ty có thu nhập ròng 50 tỷ đồng và tổng doanh thu 500 tỷ đồng. Tỷ suất lợi nhuận trên doanh thu là bao nhiêu?",
-      "options": [
-        "5%",
-        "10%",
-        "50%",
-        "20%"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Tỷ suất lợi nhuận trên doanh thu bằng thu nhập ròng chia doanh thu: 50/500 = 0,1 tức 10%. Kiểm tra bằng Python: 50/500*100 = 10. Các phương án khác là kết quả của phép chia sai.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1011:21",
-      "task": "NEUR-TTV_b1011",
-      "pid": "26ab21.525",
-      "quote": "Tỷ suất lợi nhuận trên doanh thu cho biết một đồng doanh thu của công ty tạo ra bao nhiêu đồng lợi nhuận.",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T05:40:47.000Z",
-    "updated_at": "2026-11-14T05:40:47.000Z"
   },
   {
     "_id": "6af6577450b9006ec4a8b4d1",
@@ -3295,108 +2900,11 @@
       "pid": "26ab21.518",
       "quote": "có sự tăng ròng trong khoản chi phí phải trả trong kỳ, số tiền trả cho chi phí luôn nhỏ hơn chi phí được ghi nhận",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-13T13:55:01.000Z",
     "updated_at": "2026-11-13T13:55:01.000Z"
-  },
-  {
-    "_id": "6af74120090d809bb745cdaa",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Một công ty có tổng tài sản lưu động 500 tỷ đồng và tổng nợ ngắn hạn 320 tỷ đồng. Vốn hoạt động thuần (NWC) là bao nhiêu?",
-      "options": [
-        "820 tỷ đồng",
-        "180 tỷ đồng",
-        "500 tỷ đồng",
-        "320 tỷ đồng"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "NWC = CA − CL = 500 − 320 = 180 tỷ đồng. Giá trị 820 là phép cộng, 500 và 320 là từng thành phần riêng lẻ, không phải kết quả của NWC.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1006:13",
-      "task": "NEUR-TTV_b1006",
-      "pid": "26ab21.522",
-      "quote": "Vốn hoạt động thuần (NWC - Net Working Capital): là chỉ tiêu phản ánh mức vốn có thể đưa vào hoạt động sản xuất kinh doanh hàng ngày",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T23:36:00.000Z",
-    "updated_at": "2026-11-13T23:36:00.000Z"
-  },
-  {
-    "_id": "6af656847d8302291679f68e",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo nguyên tắc chính của Lý thuyết giao dịch lô lẻ, điều gì báo hiệu thị trường có khả năng giảm giá?",
-      "options": [
-        "Không có lệnh nào được đặt theo lô lẻ",
-        "Tỷ lệ các lệnh đặt bán theo lô lẻ càng cao",
-        "Tỷ lệ lệnh mua và bán theo lô lẻ bằng nhau",
-        "Tỷ lệ các lệnh đặt mua theo lô lẻ càng cao"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Nếu tỷ lệ các lệnh đặt mua theo lô lẻ càng cao thì thị trường càng có nhiều khả năng giảm giá. Ngược lại, tỷ lệ lệnh bán theo lô lẻ cao báo hiệu xu hướng tăng.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:35",
-      "task": "NEUR-TTV_b5",
-      "pid": "26ab21.554",
-      "quote": "nếu tỷ lệ các lệnh đặt mua theo lô lẻ càng cao thì thị trường càng có nhiều khả năng giảm giá",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T01:35:01.000Z",
-    "updated_at": "2026-11-13T01:35:01.000Z"
   },
   {
     "_id": "6af9152c9ee799c601fae67f",
@@ -3452,157 +2960,11 @@
         "score": 2,
         "old_score": null,
         "of": "neur-gen-2026-11:NEUR-TTV_b3003:89"
-      }
+      },
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-25T14:38:52.000Z",
     "updated_at": "2026-11-25T14:38:52.000Z"
-  },
-  {
-    "_id": "6af73ff4baf639fc977e455f",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Công ty có thu nhập ròng 80 tỷ đồng, phải trả cổ tức ưu đãi 20 tỷ đồng và có 60 triệu cổ phiếu phổ thông đang lưu hành. EPS của công ty là bao nhiêu?",
-      "options": [
-        "3.333 đồng",
-        "1.333 đồng",
-        "1.667 đồng",
-        "1.000 đồng"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "EPS bằng (thu nhập ròng − cổ tức ưu đãi) chia số cổ phiếu phổ thông: (80 − 20) tỷ / 60 triệu = 60 tỷ / 60 triệu = 1.000 đồng. Phương án 1.333 là kết quả chia 80 tỷ cho 60 triệu mà không trừ cổ tức ưu đãi. Phương án 1.667 và 3.333 là lỗi chia hoặc trừ khác.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1001:35",
-      "task": "NEUR-TTV_b1001",
-      "pid": "26ab21.530",
-      "quote": "Thu nhập trên mỗi cổ phần (EPS - Earning per share): Chỉ tiêu này phản ánh mức thu nhập từ hoạt động của công ty niêm yết trong mỗi thời kỳ tính cho mỗi cổ phần",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T18:05:36.000Z",
-    "updated_at": "2026-11-13T18:05:36.000Z"
-  },
-  {
-    "_id": "6af73ff49567ecec8a165242",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Công ty có tổng tài sản 1.000 tỷ đồng, tổng nợ 600 tỷ đồng và 20 triệu cổ phiếu phổ thông đang lưu hành. Giá trị sổ sách mỗi cổ phiếu là bao nhiêu?",
-      "options": [
-        "30.000 đồng",
-        "50.000 đồng",
-        "20.000 đồng",
-        "40.000 đồng"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Giá trị sổ sách bằng (tổng tài sản − tổng nợ) chia số cổ phiếu: (1.000 − 600) tỷ / 20 triệu = 400 tỷ / 20 triệu = 20.000 đồng. Phương án 50.000 là kết quả chia cho 8 triệu cổ phiếu. Phương án 30.000 và 40.000 là lỗi trừ hoặc chia không khớp dữ liệu.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1001:34",
-      "task": "NEUR-TTV_b1001",
-      "pid": "26ab21.530",
-      "quote": "Giá trị sổ sách cổ phiếu (BV - Book value): Đây là chỉ tiêu phản ánh giá trị của cổ phiếu phổ thông được tính toán từ sổ sách kế toán",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T18:05:36.000Z",
-    "updated_at": "2026-11-13T18:05:36.000Z"
-  },
-  {
-    "_id": "6af658281009755f3f2f7ee9",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_7",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Tác động của lạm phát ở mức độ cao đến quyết định đầu tư tài chính của nhà đầu tư là gì, và hệ quả đối với giá chứng khoán là gì?",
-      "options": [
-        "Nhà đầu tư tăng cường đầu tư vào chứng khoán để phòng ngừa rủi ro lạm phát, đẩy giá chứng khoán tăng.",
-        "Nhà đầu tư thận trọng hơn, hạn chế đầu tư, dẫn đến xu hướng giảm giá chứng khoán.",
-        "Lạm phát cao không ảnh hưởng đến quyết định đầu tư vì nhà đầu tư chỉ quan tâm đến lãi suất.",
-        "Lạm phát cao buộc nhà đầu tư phải chuyển sang gửi tiền vào ngân hàng, làm tăng cung tiền cho vay."
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Lạm phát cao tạo rủi ro cho giá trị đầu tư, khiến nhà đầu tư thận trọng, hạn chế đầu tư và có thể chuyển sang các kênh an toàn hơn, dẫn đến áp lực giảm giá lên thị trường chứng khoán. Các phương án còn lại sai vì chúng cho rằng nhà đầu tư sẽ tăng đầu tư hoặc không bị ảnh hưởng, trái với thực tế rủi ro lạm phát.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b12:21",
-      "task": "NEUR-TTV_b12",
-      "pid": "26ab21.498",
-      "quote": "Trong trường hợp lạm phát ở mức độ cao hoặc ở mức không thể kiểm soát được thì nhà đầu tư sẽ thận trọng hơn",
-      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T01:25:48.000Z",
-    "updated_at": "2026-11-14T01:25:48.000Z"
   },
   {
     "_id": "6af7415c260fab233464e39d",
@@ -3648,7 +3010,8 @@
       "pid": "26ab21.520",
       "quote": "Các khoản chi phí giảm trừ thường được gọi là chi phí phi tiền bởi nó không trực tiếp ảnh hưởng đến dòng tiền",
       "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-14T00:25:55.000Z",
     "updated_at": "2026-11-14T00:25:55.000Z"
@@ -3707,9 +3070,720 @@
         "score": 2,
         "old_score": null,
         "of": "neur-gen-2026-11:NEUR-TTV_b2020:42"
-      }
+      },
+      "subsection": "7.4.1.3.1. Phân tích tài chính: Căn cứ phân tích (Báo cáo tài chính)"
     },
     "created_at": "2026-11-25T14:38:52.000Z",
     "updated_at": "2026-11-25T14:38:52.000Z"
+  },
+  {
+    "_id": "6af82e8c307098ca9c6ac30e",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Một công ty có tỷ lệ nợ trên vốn cổ phần tăng mạnh trong giai đoạn 10 năm, trong khi khả năng thanh toán và sinh lời vẫn vượt trung bình ngành. Nhận định nào sau đây phản ánh đúng tình hình tài chính và định hướng của công ty?",
+      "options": [
+        "Khả năng sinh lời của công ty thấp hơn trung bình ngành, nên cần giảm nợ bằng cách phát hành thêm trái phiếu",
+        "Tỷ lệ nợ trên vốn cổ phần tăng là dấu hiệu tích cực, cho thấy công ty nên tiếp tục phát hành trái phiếu để gia tăng lợi nhuận",
+        "Khả năng trả nợ của công ty thấp hơn các công ty cùng ngành, do đó cần tăng vốn vay để cải thiện chỉ tiêu bảo chứng tiền lãi",
+        "Khả năng thanh toán và sinh lời của công ty nhìn chung cao hơn các công ty cùng ngành, nhưng đòn bẩy tài chính đang biến động và nên được kiểm soát bằng việc phát hành cổ phiếu"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Công ty có khả năng thanh toán, sinh lời và trả nợ nhìn chung vượt trội so với ngành, nhưng đòn bẩy tài chính tăng cao nên cần kiểm soát. Việc phát hành cổ phiếu thay vì trái phiếu giúp giữ tỷ lệ nợ ở mức hợp lý. Lựa chọn cho rằng khả năng trả nợ thấp hơn ngành trái với thực tế công ty có chỉ tiêu tốt hơn. Lựa chọn cho rằng khả năng sinh lời thấp hơn ngành cũng mâu thuẫn với dữ liệu. Lựa chọn coi việc tăng nợ là tích cực bỏ qua rủi ro của đòn bẩy đã ở mức cao.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2019:42",
+      "task": "NEUR-TTV_b2019",
+      "pid": "26ab21.539",
+      "quote": "một điểm kém hấp dẫn là biến động trong đòn bẩy tài chính của Công ty",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+      "rewrite": {
+        "by": "claude-haiku-5-5",
+        "tier": "ok",
+        "src": "consensus-fix-20261123",
+        "mode": "fix",
+        "at": "2026-11-25T14:38:52.000Z",
+        "score": 2,
+        "old_score": null,
+        "of": "neur-gen-2026-11:NEUR-TTV_b2019:42"
+      },
+      "subsection": "7.4.1.3.2. Phân tích tài chính: Các chỉ tiêu phân tích"
+    },
+    "created_at": "2026-11-25T14:38:52.000Z",
+    "updated_at": "2026-11-25T14:38:52.000Z"
+  },
+  {
+    "_id": "6af74300b86ba2910fcbb4db",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Hệ số thanh toán hiện hành (CR) được tính như thế nào?",
+      "options": [
+        "Tổng tài sản lưu động chia cho tổng nợ ngắn hạn",
+        "Tổng tài sản lưu động trừ hàng lưu kho rồi chia cho tổng nợ dài hạn",
+        "Tổng tài sản cố định chia cho tổng nợ ngắn hạn",
+        "Lưu lượng tiền mặt chia cho tổng tài sản lưu động"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Hệ số tài sản lưu động CR bằng tổng tài sản lưu động chia cho tổng nợ ngắn hạn. Công thức trừ hàng lưu kho chia nợ dài hạn là hệ số thanh toán nhanh gần với QAR, còn tài sản cố định hay lưu lượng tiền không thuộc định nghĩa này.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1014:36",
+      "task": "NEUR-TTV_b1014",
+      "pid": "26ab21.523",
+      "quote": "Hệ số tài sản lưu động (CR - Current Ratio): là chỉ tiêu cho biết khả năng thanh toán nợ hiện hành của một công ty từ tài sản lưu động.",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.2. Phân tích tài chính: Các chỉ tiêu phân tích"
+    },
+    "created_at": "2026-11-14T08:30:34.000Z",
+    "updated_at": "2026-11-14T08:30:34.000Z"
+  },
+  {
+    "_id": "6af7433c3540c73c452dbd61",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Một công ty có giá trị hàng bán năm (theo giá mua) 4.800.000 USD và hàng lưu kho bình quân 400.000 USD. Tỷ lệ hàng đã bán trên hàng lưu kho là bao nhiêu lần? (Kiểm tra: 4.800.000/400.000 = 12)",
+      "options": [
+        "8 lần",
+        "10 lần",
+        "12 lần",
+        "15 lần"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Tỷ lệ bằng giá trị hàng bán theo giá mua chia cho hàng lưu kho bình quân: 4.800.000/400.000 = 12 lần. Phương án 10 lần là kết quả của đề bài mẫu, không đúng với số liệu mới. Phương án 8 lần và 15 lần là kết quả chia sai. Cần áp dụng đúng công thức để tránh nhầm lẫn.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1015:18",
+      "task": "NEUR-TTV_b1015",
+      "pid": "26ab21.535",
+      "quote": "Nếu giá trị hàng hóa bán hàng năm của một công ty là 3.000.000 USD (tính theo giá mua) và giá trị hàng lưu kho trung bình là 300.000 USD, thì tỷ lệ hàng đã bán trên hàng lưu kho của công ty này sẽ là 10 lần.",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.2. Phân tích tài chính: Các chỉ tiêu phân tích"
+    },
+    "created_at": "2026-11-14T09:45:44.000Z",
+    "updated_at": "2026-11-14T09:45:44.000Z"
+  },
+  {
+    "_id": "6af7424c296c45554caaa4d4",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Một công ty có thu nhập ròng 50 tỷ đồng và tổng doanh thu 500 tỷ đồng. Tỷ suất lợi nhuận trên doanh thu là bao nhiêu?",
+      "options": [
+        "5%",
+        "10%",
+        "50%",
+        "20%"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Tỷ suất lợi nhuận trên doanh thu bằng thu nhập ròng chia doanh thu: 50/500 = 0,1 tức 10%. Kiểm tra bằng Python: 50/500*100 = 10. Các phương án khác là kết quả của phép chia sai.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1011:21",
+      "task": "NEUR-TTV_b1011",
+      "pid": "26ab21.525",
+      "quote": "Tỷ suất lợi nhuận trên doanh thu cho biết một đồng doanh thu của công ty tạo ra bao nhiêu đồng lợi nhuận.",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.2. Phân tích tài chính: Các chỉ tiêu phân tích"
+    },
+    "created_at": "2026-11-14T05:40:47.000Z",
+    "updated_at": "2026-11-14T05:40:47.000Z"
+  },
+  {
+    "_id": "6af74120090d809bb745cdaa",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Một công ty có tổng tài sản lưu động 500 tỷ đồng và tổng nợ ngắn hạn 320 tỷ đồng. Vốn hoạt động thuần (NWC) là bao nhiêu?",
+      "options": [
+        "820 tỷ đồng",
+        "180 tỷ đồng",
+        "500 tỷ đồng",
+        "320 tỷ đồng"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "NWC = CA − CL = 500 − 320 = 180 tỷ đồng. Giá trị 820 là phép cộng, 500 và 320 là từng thành phần riêng lẻ, không phải kết quả của NWC.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1006:13",
+      "task": "NEUR-TTV_b1006",
+      "pid": "26ab21.522",
+      "quote": "Vốn hoạt động thuần (NWC - Net Working Capital): là chỉ tiêu phản ánh mức vốn có thể đưa vào hoạt động sản xuất kinh doanh hàng ngày",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.2. Phân tích tài chính: Các chỉ tiêu phân tích"
+    },
+    "created_at": "2026-11-13T23:36:00.000Z",
+    "updated_at": "2026-11-13T23:36:00.000Z"
+  },
+  {
+    "_id": "6af73ff4baf639fc977e455f",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Công ty có thu nhập ròng 80 tỷ đồng, phải trả cổ tức ưu đãi 20 tỷ đồng và có 60 triệu cổ phiếu phổ thông đang lưu hành. EPS của công ty là bao nhiêu?",
+      "options": [
+        "3.333 đồng",
+        "1.333 đồng",
+        "1.667 đồng",
+        "1.000 đồng"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "EPS bằng (thu nhập ròng − cổ tức ưu đãi) chia số cổ phiếu phổ thông: (80 − 20) tỷ / 60 triệu = 60 tỷ / 60 triệu = 1.000 đồng. Phương án 1.333 là kết quả chia 80 tỷ cho 60 triệu mà không trừ cổ tức ưu đãi. Phương án 1.667 và 3.333 là lỗi chia hoặc trừ khác.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1001:35",
+      "task": "NEUR-TTV_b1001",
+      "pid": "26ab21.530",
+      "quote": "Thu nhập trên mỗi cổ phần (EPS - Earning per share): Chỉ tiêu này phản ánh mức thu nhập từ hoạt động của công ty niêm yết trong mỗi thời kỳ tính cho mỗi cổ phần",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.2. Phân tích tài chính: Các chỉ tiêu phân tích"
+    },
+    "created_at": "2026-11-13T18:05:36.000Z",
+    "updated_at": "2026-11-13T18:05:36.000Z"
+  },
+  {
+    "_id": "6af73ff49567ecec8a165242",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Công ty có tổng tài sản 1.000 tỷ đồng, tổng nợ 600 tỷ đồng và 20 triệu cổ phiếu phổ thông đang lưu hành. Giá trị sổ sách mỗi cổ phiếu là bao nhiêu?",
+      "options": [
+        "30.000 đồng",
+        "50.000 đồng",
+        "20.000 đồng",
+        "40.000 đồng"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Giá trị sổ sách bằng (tổng tài sản − tổng nợ) chia số cổ phiếu: (1.000 − 600) tỷ / 20 triệu = 400 tỷ / 20 triệu = 20.000 đồng. Phương án 50.000 là kết quả chia cho 8 triệu cổ phiếu. Phương án 30.000 và 40.000 là lỗi trừ hoặc chia không khớp dữ liệu.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1001:34",
+      "task": "NEUR-TTV_b1001",
+      "pid": "26ab21.530",
+      "quote": "Giá trị sổ sách cổ phiếu (BV - Book value): Đây là chỉ tiêu phản ánh giá trị của cổ phiếu phổ thông được tính toán từ sổ sách kế toán",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.1.3.2. Phân tích tài chính: Các chỉ tiêu phân tích"
+    },
+    "created_at": "2026-11-13T18:05:36.000Z",
+    "updated_at": "2026-11-13T18:05:36.000Z"
+  },
+  {
+    "_id": "6af656c06562d3b39d958ec1",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo lý thuyết bán khống, mối quan hệ giữa số lượng bán khống và triển vọng giá là gì?",
+      "options": [
+        "Số lượng bán khống càng cao thì triển vọng giảm giá càng lớn",
+        "Số lượng bán khống càng cao thì triển vọng tăng giá càng lớn",
+        "Số lượng bán khống không ảnh hưởng đến triển vọng giá",
+        "Số lượng bán khống càng thấp thì triển vọng tăng giá càng lớn"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Theo lý thuyết bán khống, số lượng bán khống càng cao thì số lượng chứng khoán phải mua vào trong tương lai càng lớn, dẫn đến triển vọng tăng giá càng lớn. Các phương án còn lại không phản ánh đúng lý thuyết này.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b6:33",
+      "task": "NEUR-TTV_b6",
+      "pid": "26ab21.555",
+      "quote": "Lý thuyết về bán khống cho rằng, đối với mỗi loại chứng khoán, nếu số lượng bán khống càng cao thì triển vọng tăng giá chứng khoán đó càng lớn.",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.2. Phân tích kỹ thuật (Technical analysis)"
+    },
+    "created_at": "2026-11-13T04:45:01.000Z",
+    "updated_at": "2026-11-13T04:45:01.000Z"
+  },
+  {
+    "_id": "6af742c4c517466aad9f327a",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo giả thuyết của phân tích kỹ thuật, giá chứng khoán biến động theo hướng xác định cho đến khi xảy ra điều gì?",
+      "options": [
+        "Cho đến khi toàn bộ nhà đầu tư cùng bán tháo chứng khoán",
+        "Cho đến khi chính phủ công bố lãi suất mới theo quý",
+        "Cho đến khi công ty phát hành thêm cổ phiếu cho nhân viên",
+        "Cho đến khi có một biến cố xảy ra làm thay đổi xu hướng"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Giả thuyết cho rằng giá biến động theo hướng xác định cho đến khi có một biến cố xảy ra, và xu hướng biến động có tính lặp lại theo thời gian. Các phương án còn lại đưa ra điều kiện không nằm trong giả thuyết này.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1013:11",
+      "task": "NEUR-TTV_b1013",
+      "pid": "26ab21.546",
+      "quote": "Giá cả chứng khoán trên thị trường biến động theo hướng xác",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.2. Phân tích kỹ thuật (Technical analysis)"
+    },
+    "created_at": "2026-11-14T07:30:46.000Z",
+    "updated_at": "2026-11-14T07:30:46.000Z"
+  },
+  {
+    "_id": "6af7406ce55d4424d7c6bcee",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo lý thuyết Dow, giá chứng khoán biến động theo những xu hướng nào?",
+      "options": [
+        "Xu hướng tăng, xu hướng giảm và xu hướng đi ngang",
+        "Xu hướng ngắn hạn, xu hướng trung hạn và xu hướng dài hạn",
+        "Xu hướng chủ đạo, xu hướng cấp hai và xu hướng cấp ba",
+        "Xu hướng cung, xu hướng cầu và xu hướng giá cố định"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Lý thuyết Dow cho rằng giá chứng khoán biến động theo ba xu hướng: chủ đạo, cấp hai và cấp ba. Các cách phân loại khác không phải nội dung nền tảng của lý thuyết Dow.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1003:30",
+      "task": "NEUR-TTV_b1003",
+      "pid": "26ab21.547",
+      "quote": "Lý thuyết Dow (The Dow Theory)",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.2. Phân tích kỹ thuật (Technical analysis)"
+    },
+    "created_at": "2026-11-13T19:50:39.000Z",
+    "updated_at": "2026-11-13T19:50:39.000Z"
+  },
+  {
+    "_id": "6af7406c5c9b0270ab554d37",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trong lý thuyết sóng Elliott, sóng trung hạn ngược hướng với sóng dài hạn sẽ được chia thành bao nhiêu sóng ngắn hạn?",
+      "options": [
+        "2 sóng ngắn hạn",
+        "5 sóng ngắn hạn",
+        "4 sóng ngắn hạn",
+        "3 sóng ngắn hạn"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Sóng trung hạn ngược hướng với sóng dài hạn được coi là sóng điều chỉnh và chỉ chia thành 3 sóng ngắn hạn. Sóng cùng hướng với xu hướng dài hạn mới được chia thành 5 sóng.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1003:31",
+      "task": "NEUR-TTV_b1003",
+      "pid": "26ab21.553",
+      "quote": "chia làm 3 sóng a, b, c. Và chúng ta có các sóng trung hạn như hình vẽ bên",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.2. Phân tích kỹ thuật (Technical analysis)"
+    },
+    "created_at": "2026-11-13T19:50:39.000Z",
+    "updated_at": "2026-11-13T19:50:39.000Z"
+  },
+  {
+    "_id": "6af65684550485217c217c76",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo Lý thuyết Dow, giá cả chứng khoán biến động theo bao nhiêu xu hướng?",
+      "options": [
+        "Một xu hướng duy nhất là biến động ngẫu nhiên",
+        "Hai xu hướng: tăng và giảm",
+        "Ba xu hướng: chủ đạo, cấp hai và cấp ba",
+        "Bốn xu hướng: tăng, giảm, đi ngang và biến động mạnh"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Theo Lý thuyết Dow, giá cả chứng khoán biến động theo ba xu hướng: chủ đạo, cấp hai và cấp ba. Các phương án khác không phản ánh đúng lý thuyết này.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:34",
+      "task": "NEUR-TTV_b5",
+      "pid": "26ab21.547",
+      "quote": "trên thị trường chứng khoán, giá cả của các chứng khoán sẽ biến động theo ba xu hướng bao gồm xu hướng chủ đạo, xu hướng cấp hai và xu hướng cấp ba",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.2. Phân tích kỹ thuật (Technical analysis)"
+    },
+    "created_at": "2026-11-13T01:35:01.000Z",
+    "updated_at": "2026-11-13T01:35:01.000Z"
+  },
+  {
+    "_id": "6af74120535526022dc6d3e5",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo lý thuyết giao dịch lô lẻ, khi tỷ lệ lệnh đặt mua theo lô lẻ tăng cao, xu hướng giá thị trường được dự báo là gì?",
+      "options": [
+        "Thị trường có khả năng tăng mạnh, vì các nhà đầu tư tổ chức đang mua vào",
+        "Thị trường có khả năng tăng giá, vì nhà đầu tư nhỏ lẻ thường đặt mua đúng thời điểm",
+        "Thị trường chắc chắn đi ngang, vì lệnh lô lẻ không ảnh hưởng đến giá",
+        "Thị trường có khả năng giảm giá, vì nhà đầu tư nhỏ lẻ thường đặt mua sai thời điểm"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Lý thuyết giao dịch lô lẻ cho rằng khi lệnh mua lô lẻ chiếm tỷ lệ cao thì thị trường có khả năng giảm giá, do nhà đầu tư nhỏ lẻ thường kém thông tin. Các phương án đảo chiều dự báo hoặc gán lý do không có.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1006:23",
+      "task": "NEUR-TTV_b1006",
+      "pid": "26ab21.554",
+      "quote": "Theo nguyên tắc chính của Lý thuyết giao dịch lô lẻ, nếu tỷ lệ các lệnh đặt mua theo lô lẻ càng cao thì thị trường càng có nhiều khả năng giảm giá",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.2. Phân tích kỹ thuật (Technical analysis)"
+    },
+    "created_at": "2026-11-13T23:36:00.000Z",
+    "updated_at": "2026-11-13T23:36:00.000Z"
+  },
+  {
+    "_id": "6af656847d8302291679f68e",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_7",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo nguyên tắc chính của Lý thuyết giao dịch lô lẻ, điều gì báo hiệu thị trường có khả năng giảm giá?",
+      "options": [
+        "Không có lệnh nào được đặt theo lô lẻ",
+        "Tỷ lệ các lệnh đặt bán theo lô lẻ càng cao",
+        "Tỷ lệ lệnh mua và bán theo lô lẻ bằng nhau",
+        "Tỷ lệ các lệnh đặt mua theo lô lẻ càng cao"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Nếu tỷ lệ các lệnh đặt mua theo lô lẻ càng cao thì thị trường càng có nhiều khả năng giảm giá. Ngược lại, tỷ lệ lệnh bán theo lô lẻ cao báo hiệu xu hướng tăng.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:35",
+      "task": "NEUR-TTV_b5",
+      "pid": "26ab21.554",
+      "quote": "nếu tỷ lệ các lệnh đặt mua theo lô lẻ càng cao thì thị trường càng có nhiều khả năng giảm giá",
+      "section": "7.4. Phân tích đầu tư trên thị trường chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "7.4.2. Phân tích kỹ thuật (Technical analysis)"
+    },
+    "created_at": "2026-11-13T01:35:01.000Z",
+    "updated_at": "2026-11-13T01:35:01.000Z"
   }
 ]

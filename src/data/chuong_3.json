@@ -1,103 +1,5 @@
 [
   {
-    "_id": "6af7415c44031fabe2edff27",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "easy",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo Markowitz, phương sai của phân phối lợi nhuận đại diện cho yếu tố nào của khoản đầu tư?",
-      "options": [
-        "Giá trị vốn hóa thị trường của tài sản",
-        "Lợi nhuận kỳ vọng trung bình của khoản đầu tư",
-        "Mức độ bất định hay rủi ro của khoản đầu tư",
-        "Tỷ lệ cổ tức chia cho cổ đông hằng năm"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Markowitz xem phương sai, tức mức độ cô đọng của các khả năng lợi nhuận, tương đương với mức độ bất định và rủi ro của khoản đầu tư. Lợi nhuận kỳ vọng là giá trị trung bình, không phải phương sai. Vốn hóa thị trường và cổ tức là các khái niệm khác, không được Markowitz dùng để đo rủi ro.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1007:2",
-      "task": "NEUR-TTV_b1007",
-      "pid": "26ab21.129",
-      "quote": "Markowitz cho rằng, mức độ cô đọng hay giá trị phương sai này tương đương với mức độ bất định hay mức độ rủi ro của khoản đầu tư",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T00:25:55.000Z",
-    "updated_at": "2026-11-14T00:25:55.000Z"
-  },
-  {
-    "_id": "6af65684419f910ca755aabf",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Markowitz đã đề xuất phương pháp đo lường rủi ro nào để khắc phục hạn chế?",
-      "options": [
-        "Đo lường rủi ro bằng cách sử dụng lãi suất phi rủi ro",
-        "Đo lường tất cả rủi ro bao gồm cả khả năng lợi nhuận cao",
-        "Đo lường rủi ro tiêu cực thấp hơn lợi nhuận kỳ vọng",
-        "Đo lường rủi ro bằng cách sử dụng tỷ suất sinh lợi trung bình"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Markowitz đề xuất đo lường các rủi ro tiêu cực, bao gồm các khả năng thấp hơn lợi nhuận kỳ vọng, còn được gọi là bán phương sai. Các phương án khác không phản ánh đúng đề xuất của ông.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:26",
-      "task": "NEUR-TTV_b5",
-      "pid": "26ab21.131",
-      "quote": "đã đề xuất việc đo lường các rủi ro tiêu cực - rủi ro bao gồm các khả năng thấp hơn",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T01:35:01.000Z",
-    "updated_at": "2026-11-13T01:35:01.000Z"
-  },
-  {
     "_id": "6af656844b8360efddf123da",
     "set_id": null,
     "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
@@ -141,59 +43,11 @@
       "pid": "26ab21.117",
       "quote": "Nếu lựa chọn đúng đắn, một danh mục chỉ khoảng 15 chứng khoán là có thể loại bỏ được rủi ro phi hệ thống này.",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
     },
     "created_at": "2026-11-13T01:35:01.000Z",
     "updated_at": "2026-11-13T01:35:01.000Z"
-  },
-  {
-    "_id": "6af65864fa6a4ca049b1ac57",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo lý thuyết của Markowitz, đại lượng nào được sử dụng để đo lường mức độ rủi ro của khoản đầu tư?",
-      "options": [
-        "Giá trị trung bình của lợi nhuận, phản ánh khả năng sinh lời cao nhất của khoản đầu tư",
-        "Phương sai của phân phối lợi nhuận, phản ánh mức độ phân tán so với giá trị kỳ vọng",
-        "Tỷ lệ lợi nhuận thực tế so với lợi nhuận kỳ vọng, phản ánh hiệu quả đầu tư",
-        "Tổng giá trị tài sản hiện có, phản ánh quy mô vốn đầu tư ban đầu của nhà đầu tư"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Markowitz định nghĩa rủi ro thông qua phương sai của phân phối lợi nhuận, tức là mức độ phân tán của các khả năng lợi nhuận so với giá trị kỳ vọng. Các phương án khác đo lường lợi nhuận hoặc quy mô chứ không phải rủi ro theo lý thuyết này.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b13:29",
-      "task": "NEUR-TTV_b13",
-      "pid": "26ab21.129",
-      "quote": "Mức độ cô đọng hay giá trị phương sai này tương đương với mức độ bất định hay mức độ rủi ro",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T04:40:49.000Z",
-    "updated_at": "2026-11-14T04:40:49.000Z"
   },
   {
     "_id": "6af742c417f746afbe2f7a81",
@@ -239,7 +93,8 @@
       "pid": "26ab21.120",
       "quote": "Tất cả các điểm trên mỗi đường bàng quan đại diện cho các kết hợp rủi ro và lợi nhuận kỳ vọng mà đem lại cho nhà đầu tư mức lợi ích như nhau.",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
     },
     "created_at": "2026-11-14T07:30:46.000Z",
     "updated_at": "2026-11-14T07:30:46.000Z"
@@ -288,157 +143,11 @@
       "pid": "26ab21.120",
       "quote": "Độ dốc tích cực có đường bàng quan thể hiện rằng, để nhận được mức lợi ích tương tự, nhà đầu tư đòi hỏi mức lợi nhuận kỳ vọng cao hơn để chấp nhận mức rủi ro cao hơn.",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
     },
     "created_at": "2026-11-14T07:30:46.000Z",
     "updated_at": "2026-11-14T07:30:46.000Z"
-  },
-  {
-    "_id": "6af7415ce85b9642acd1df2d",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Với một tài sản phi rủi ro, độ lệch chuẩn của lợi nhuận sẽ có giá trị bằng bao nhiêu?",
-      "options": [
-        "Bằng 1, do lợi nhuận luôn bằng đơn vị chuẩn",
-        "Bằng 0, vì lợi nhuận được xác định chắc chắn",
-        "Bằng lợi nhuận kỳ vọng, do phân tán bằng giá trị trung bình",
-        "Lớn hơn 0 nhưng nhỏ hơn 0,5, do tồn tại một chút biến động"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Tài sản phi rủi ro có lợi nhuận được xác định hoặc bảo đảm nên mức phân tán bằng 0, do đó độ lệch chuẩn cũng bằng 0. Giá trị bằng 1 hay bằng lợi nhuận kỳ vọng không phản ánh đúng khái niệm phân tán. Phương án dương nhỏ mâu thuẫn với tính chất bảo đảm của tài sản.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1007:5",
-      "task": "NEUR-TTV_b1007",
-      "pid": "26ab21.129",
-      "quote": "Với tài sản phi rủi ro, mức độ phân tán của các khả năng lợi nhuận kỳ vọng bằng 0",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T00:25:55.000Z",
-    "updated_at": "2026-11-14T00:25:55.000Z"
-  },
-  {
-    "_id": "6af65684095e58484ef58cd9",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Sự khác biệt chính giữa bán phương sai và phương sai là gì?",
-      "options": [
-        "Bán phương sai không liên quan đến lợi nhuận kỳ vọng",
-        "Bán phương sai tính đến tất cả các khả năng lợi nhuận lớn hơn lợi nhuận kỳ vọng",
-        "Bán phương sai chỉ tính đến các khả năng lợi nhuận bằng lợi nhuận kỳ vọng",
-        "Bán phương sai không tính đến các khả năng lợi nhuận lớn hơn lợi nhuận kỳ vọng"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Giá trị bán phương sai khá tương đồng với phương sai ngoại trừ việc tính toán không tính đến các khả năng lợi nhuận lớn hơn lợi nhuận kỳ vọng. Đây là điểm khác biệt cốt lõi giữa hai khái niệm.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:27",
-      "task": "NEUR-TTV_b5",
-      "pid": "26ab21.131",
-      "quote": "giá trị bán phương sai khá tương đồng với giá trị phương sai ngoại trừ việc tính toán không tính đến các khả năng lợi nhuận lớn hơn",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T01:35:01.000Z",
-    "updated_at": "2026-11-13T01:35:01.000Z"
-  },
-  {
-    "_id": "6af7406cbc2d93b59b7d442b",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Trong mô hình ra quyết định của Markowitz, nhà đầu tư dựa vào những căn cứ nào để lựa chọn đầu tư?",
-      "options": [
-        "Giá trị phương sai và chi phí giao dịch phát sinh khi mua bán tài sản",
-        "Lợi nhuận kỳ vọng và hệ số beta của cổ phiếu trên thị trường",
-        "Lợi nhuận kỳ vọng và giá trị phương sai của các khả năng lợi nhuận",
-        "Hệ số bất đối xứng và lãi suất vay vốn của nhà đầu tư trên thị trường"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Mô hình Markowitz dựa trên hai căn cứ là lợi nhuận kỳ vọng và giá trị phương sai, nên còn gọi là mô hình hai căn cứ. Hệ số beta, chi phí giao dịch hay hệ số bất đối xứng không phải hai căn cứ của mô hình này.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1003:6",
-      "task": "NEUR-TTV_b1003",
-      "pid": "26ab21.132",
-      "quote": "Bởi lợi nhuận kỳ vọng và giá trị phương sai là hai căn cứ duy nhất",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T19:50:39.000Z",
-    "updated_at": "2026-11-13T19:50:39.000Z"
   },
   {
     "_id": "6af7424c6ff5df42b3cf8fbc",
@@ -484,7 +193,8 @@
       "pid": "26ab21.123",
       "quote": "Các loại chứng khoán phát hành bởi chính phủ Mỹ cũng có rủi ro. Ví dụ, một nhà đầu tư mua trái phiếu chính phủ Mỹ đáo hạn trong 30 năm",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
     },
     "created_at": "2026-11-14T05:40:47.000Z",
     "updated_at": "2026-11-14T05:40:47.000Z"
@@ -533,7 +243,8 @@
       "pid": "26ab21.123",
       "quote": "Những tài khoản này được gọi là tài khoản phi rủi ro.",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
     },
     "created_at": "2026-11-12T17:11:22.000Z",
     "updated_at": "2026-11-12T17:11:22.000Z"
@@ -582,108 +293,11 @@
       "pid": "26ab21.120",
       "quote": "Độ dốc tích cực có đường bàng quan thể hiện rằng, để nhận được mức lợi ích tương tự, nhà đầu tư đòi hỏi mức lợi nhuận kỳ vọng cao hơn để chấp nhận mức rủi ro cao hơn",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
     },
     "created_at": "2026-11-12T17:11:22.000Z",
     "updated_at": "2026-11-12T17:11:22.000Z"
-  },
-  {
-    "_id": "6af658647dfb303d9e38b9b4",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Khi phân phối khả năng không đối xứng quanh giá trị lợi nhuận kỳ vọng, cần bổ sung yếu tố nào vào tính toán?",
-      "options": [
-        "Hệ số bất đối xứng của phân phối đó",
-        "Hệ số tương quan giữa các tài sản",
-        "Hệ số biến động của thị trường",
-        "Hệ số lợi nhuận kỳ vọng của tài sản"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Khi phân phối không đối xứng, cần bổ sung hệ số bất đối xứng của phân phối vào tính toán giá trị phương sai. Các phương án khác không phải là yếu tố cần bổ sung trong trường hợp này.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b13:20",
-      "task": "NEUR-TTV_b13",
-      "pid": "26ab21.132",
-      "quote": "Khi một phân phối khả năng không đối xứng quanh giá trị lợi nhuận kỳ vọng, thang đo thống kê của hệ số bất đối xứng của phân phối đó cần được bổ sung vào tính toán giá trị phương sai.",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T04:40:49.000Z",
-    "updated_at": "2026-11-14T04:40:49.000Z"
-  },
-  {
-    "_id": "6af7415c1ee2bcaa11f9a77b",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Hai khoản đầu tư có cùng lợi nhuận kỳ vọng, khoản A có độ lệch chuẩn lợi nhuận lớn hơn khoản B. Kết luận nào phù hợp nhất theo cách đo rủi ro bằng phương sai và độ lệch chuẩn?",
-      "options": [
-        "Khoản A có rủi ro thấp hơn khoản B, vì lợi nhuận của A có xu hướng cao hơn trong các trường hợp xấu",
-        "Khoản A có rủi ro cao hơn khoản B, vì mức phân tán lợi nhuận quanh giá trị kỳ vọng lớn hơn",
-        "Hai khoản có rủi ro như nhau, vì lợi nhuận kỳ vọng của chúng bằng nhau",
-        "Khoản A có rủi ro bằng 0, vì độ lệch chuẩn chỉ phản ánh lợi nhuận đã được bảo đảm"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Độ lệch chuẩn và phương sai có ý nghĩa tương đương, và giá trị càng lớn thì rủi ro càng cao. Vì vậy khoản A với độ lệch chuẩn lớn hơn có rủi ro cao hơn khoản B. Phương án cho rằng A thấp hơn rủi ro nhầm lẫn chiều của quan hệ. Phương án cho rằng rủi ro bằng nhau bỏ qua sự khác biệt về độ phân tán, còn phương án rủi ro bằng 0 chỉ đúng với tài sản phi rủi ro.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1007:25",
-      "task": "NEUR-TTV_b1007",
-      "pid": "26ab21.129",
-      "quote": "Giá trị phương sai và độ lệch chuẩn có ý nghĩa hàm ý tương đương với nhau; cụ thể, giá trị phương sai hoặc độ lệch chuẩn càng lớn, thì rủi ro của khoản đầu tư càng cao.",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T00:25:55.000Z",
-    "updated_at": "2026-11-14T00:25:55.000Z"
   },
   {
     "_id": "6af7424c25e537af937f0afe",
@@ -729,59 +343,11 @@
       "pid": "26ab21.123",
       "quote": "Có một số loại tài sản, ngược lại, hoàn toàn có thể xác định trước lợi nhuận đem lại trong tương lai ngay từ thời điểm hiện tại",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
     },
     "created_at": "2026-11-14T05:40:47.000Z",
     "updated_at": "2026-11-14T05:40:47.000Z"
-  },
-  {
-    "_id": "6af65864af9f8a2a2ac7bd91",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Tại sao mô hình danh mục đầu tư của Markowitz thường được gọi là mô hình hai căn cứ?",
-      "options": [
-        " Vì mô hình yêu cầu phải tính toán hai chỉ số tài chính khác nhau cho mỗi chứng khoán",
-        " Vì nhà đầu tư cần kết hợp hai loại tài sản khác nhau để tối ưu hóa danh mục đầu tư",
-        "Vì nhà đầu tư chỉ dựa vào lợi nhuận kỳ vọng và giá trị phương sai để ra quyết định",
-        " Vì nhà đầu tư cần xem xét hai yếu tố là rủi ro và lợi nhuận từ hai nguồn khác nhau"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Mô hình này được gọi là hai căn cứ vì nó giả định rằng lợi nhuận kỳ vọng và giá trị phương sai là hai yếu tố duy nhất mà nhà đầu tư cân nhắc khi ra quyết định. Các phương án khác không phản ánh đúng bản chất của giả định trong mô hình.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b13:30",
-      "task": "NEUR-TTV_b13",
-      "pid": "26ab21.132",
-      "quote": "Mô hình ra quyết định trong lý thuyết danh mục đầu tư của Markowitz còn được gọi là mô hình hai căn cứ",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T04:40:49.000Z",
-    "updated_at": "2026-11-14T04:40:49.000Z"
   },
   {
     "_id": "6af6560c8ee35761358455d6",
@@ -827,10 +393,381 @@
       "pid": "26ab21.123",
       "quote": "Những tài khoản này được gọi là tài khoản phi rủi ro",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
     },
     "created_at": "2026-11-12T17:11:22.000Z",
     "updated_at": "2026-11-12T17:11:22.000Z"
+  },
+  {
+    "_id": "6af656847328ea5d5ca863d8",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Số lượng chứng khoán tối thiểu trong danh mục để loại bỏ rủi ro phi hệ thống là bao nhiêu?",
+      "options": [
+        "Khoảng 50 chứng khoán",
+        "Khoảng 15 chứng khoán",
+        "Khoảng 100 chứng khoán",
+        "Tất cả các chứng khoán trên thị trường"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Nếu lựa chọn đúng đắn, một danh mục chỉ khoảng 15 chứng khoán là có thể loại bỏ được rủi ro phi hệ thống. Các con số khác không phải là con số tối ưu được đề cập trong lý thuyết.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:25",
+      "task": "NEUR-TTV_b5",
+      "pid": "26ab21.117",
+      "quote": "nếu lựa chọn đúng đắn, một danh mục chỉ khoảng 15 chứng khoán là có thể loại bỏ được rủi ro phi hệ thống này",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
+    },
+    "created_at": "2026-11-13T01:35:01.000Z",
+    "updated_at": "2026-11-13T01:35:01.000Z"
+  },
+  {
+    "_id": "6af82d9ca8568822187ceebe",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trên biểu đồ đường bàng quan của nhà đầu tư, trục tung biểu diễn rủi ro và trục hoành biểu diễn lợi nhuận kỳ vọng. Nhận định nào sau đây về các điểm trên một đường bàng quan là đúng?",
+      "options": [
+        "Các điểm trên cùng một đường bàng quan thể hiện cùng một mức lợi nhuận kỳ vọng nhưng rủi ro khác nhau",
+        "Các điểm trên cùng một đường bàng quan cho nhà đầu tư mức lợi ích như nhau dù lợi nhuận và rủi ro khác nhau",
+        "Các điểm trên cùng một đường bàng quan cho nhà đầu tư mức lợi ích khác nhau tùy theo rủi ro",
+        "Các điểm trên cùng một đường bàng quan thể hiện cùng một mức rủi ro nhưng lợi nhuận kỳ vọng khác nhau"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Mọi kết hợp rủi ro và lợi nhuận kỳ vọng nằm trên cùng một đường bàng quan đều đem lại cho nhà đầu tư mức lợi ích như nhau, nên nhà đầu tư không phân biệt được giữa chúng. Các phương án còn lại đều hiểu sai: hoặc cho rằng lợi ích thay đổi trên cùng đường, hoặc cho rằng mỗi đường cố định một trong hai đại lượng.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2015:76",
+      "task": "NEUR-TTV_b2015",
+      "pid": "26ab21.120",
+      "quote": "Tất cả các điểm trên mỗi",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+      "rewrite": {
+        "by": "claude-haiku-5-5",
+        "tier": "good",
+        "src": "consensus-fix-20261123",
+        "mode": "fix",
+        "at": "2026-11-25T14:38:52.000Z",
+        "score": 4,
+        "old_score": null,
+        "of": "neur-gen-2026-11:NEUR-TTV_b2015:76"
+      },
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
+    },
+    "created_at": "2026-11-25T14:38:52.000Z",
+    "updated_at": "2026-11-25T14:38:52.000Z"
+  },
+  {
+    "_id": "6af65594f1d58a7474afe945",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Đường bàng quan (indifference curve) trong lý thuyết đầu tư biểu thị điều gì?",
+      "options": [
+        "Tập hợp các danh mục đầu tư có tỷ suất sinh lợi bằng không",
+        "Tập hợp các danh mục đầu tư có mức lợi nhuận cao nhất",
+        "Tập hợp các danh mục đầu tư có mức rủi ro thấp nhất",
+        "Tập hợp các danh mục đầu tư mang lại mức lợi ích như nhau"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Đường bàng quan biểu thị các kết hợp rủi ro và lợi nhuận mang lại mức lợi ích như nhau cho nhà đầu tư. Các phương án khác không đúng định nghĩa.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1:19",
+      "task": "NEUR-TTV_b1",
+      "pid": "26ab21.120",
+      "quote": "Mỗi đường bàng quan đại diện cho một tập hợp các danh mục đầu tư",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
+    },
+    "created_at": "2026-11-12T17:11:22.000Z",
+    "updated_at": "2026-11-12T17:11:22.000Z"
+  },
+  {
+    "_id": "6af742c42f9433ff8b939b40",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Độ dốc dương của đường bàng quan thể hiện điều gì về thái độ của nhà đầu tư đối với rủi ro?",
+      "options": [
+        "Nhà đầu tư đòi hỏi lợi nhuận kỳ vọng thấp hơn khi rủi ro tăng lên để giữ mức lợi ích",
+        "Nhà đầu tư sẵn sàng chấp nhận rủi ro cao mà không đòi hỏi thêm lợi nhuận kỳ vọng",
+        "Nhà đầu tư chỉ quan tâm đến rủi ro và không xem xét lợi nhuận kỳ vọng",
+        "Nhà đầu tư đòi hỏi lợi nhuận kỳ vọng cao hơn để chấp nhận mức rủi ro cao hơn"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Độ dốc dương cho thấy để giữ cùng mức lợi ích, nhà đầu tư cần lợi nhuận kỳ vọng cao hơn khi rủi ro tăng. Các phương án đảo ngược quan hệ hoặc bỏ qua vai trò của lợi nhuận kỳ vọng.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1013:27",
+      "task": "NEUR-TTV_b1013",
+      "pid": "26ab21.120",
+      "quote": "Độ dốc tích cực có đường bàng quan thể hiện rằng, để nhận được\nmức lợi ích tương tự, nhà đầu tư đòi hỏi mức lợi nhuận kỳ vọng cao hơn\nđể chấp nhận mức rủi ro cao hơn.",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
+    },
+    "created_at": "2026-11-14T07:30:46.000Z",
+    "updated_at": "2026-11-14T07:30:46.000Z"
+  },
+  {
+    "_id": "6af82c708a71aeb85c3aeca0",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Nhà đầu tư xây dựng danh mục chứng khoán nhằm quản trị rủi ro. Nhận định nào sau đây là đúng về rủi ro hệ thống?",
+      "options": [
+        "Rủi ro hệ thống phát sinh từ nội bộ doanh nghiệp và có thể giảm đáng kể bằng cách mua nhiều loại chứng khoán khác nhau",
+        "Rủi ro hệ thống có thể được loại bỏ khi chọn đúng khoảng 15 chứng khoán để đưa vào danh mục",
+        "Rủi ro hệ thống được đo bằng số lượng chứng khoán có trong danh mục đầu tư của nhà đầu tư",
+        "Rủi ro hệ thống là rủi ro không thể phân tán, xuất phát từ bên ngoài doanh nghiệp hoặc ngành và thường được đo bằng hệ số beta"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Rủi ro hệ thống là rủi ro đến từ bên ngoài doanh nghiệp hoặc ngành, như thiên tai, chiến tranh và các chỉ tiêu kinh tế vĩ mô, không thể phân tán bằng đa dạng hóa và được đo bằng hệ số beta. Các phương án còn lại nhầm lẫn rủi ro hệ thống với rủi ro phi hệ thống, cho rằng nguồn gốc là nội bộ doanh nghiệp, hoặc đo lường bằng số lượng chứng khoán.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2010:53",
+      "task": "NEUR-TTV_b2010",
+      "pid": "26ab21.118",
+      "quote": "Rủi ro không thể phân tán được, được gọi là rủi ro hệ thống, là",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+      "rewrite": {
+        "by": "claude-haiku-5-5",
+        "tier": "good",
+        "src": "consensus-fix-20261123",
+        "mode": "fix",
+        "at": "2026-11-25T14:38:52.000Z",
+        "score": 4,
+        "old_score": null,
+        "of": "neur-gen-2026-11:NEUR-TTV_b2010:53"
+      },
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
+    },
+    "created_at": "2026-11-25T14:38:52.000Z",
+    "updated_at": "2026-11-25T14:38:52.000Z"
+  },
+  {
+    "_id": "6af657ec1cc164a997cf6372",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Rủi ro hệ thống (systematic risk) có đặc điểm gì?",
+      "options": [
+        "Rủi ro chỉ ảnh hưởng đến một ngành cụ thể",
+        "Rủi ro có thể phân tán bằng đa dạng hóa",
+        "Rủi ro không thể phân tán từ bên ngoài",
+        "Rủi ro do quyết định quản lý gây ra"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Rủi ro hệ thống là rủi ro không thể phân tán, xuất phát từ các yếu tố bên ngoài như thiên tai, chiến tranh, kinh tế vĩ mô. Các phương án còn lại mô tả rủi ro phi hệ thống.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b11:22",
+      "task": "NEUR-TTV_b11",
+      "pid": "26ab21.118",
+      "quote": "Rủi ro không thể phân tán được, được gọi là rủi ro hệ thống",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
+    },
+    "created_at": "2026-11-13T22:20:40.000Z",
+    "updated_at": "2026-11-13T22:20:40.000Z"
+  },
+  {
+    "_id": "6af742c4450c77b96223a6b7",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Độ dốc dương của đường bàng quan cho thấy nhà đầu tư đòi hỏi điều gì khi chấp nhận rủi ro cao hơn?",
+      "options": [
+        "Mức lợi ích tăng lên mà không cần thay đổi lợi nhuận kỳ vọng",
+        "Mức lợi nhuận kỳ vọng thấp hơn vì rủi ro đã được bù đắp",
+        "Không cần thêm lợi nhuận vì nhà đầu tư không quan tâm đến rủi ro",
+        "Mức lợi nhuận kỳ vọng cao hơn để duy trì cùng mức lợi ích"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Độ dốc dương nghĩa là khi rủi ro tăng, nhà đầu tư đòi hỏi lợi nhuận kỳ vọng cao hơn để giữ nguyên mức lợi ích. Các phương án còn lại đảo ngược quan hệ hoặc bỏ qua vai trò của rủi ro.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1013:3",
+      "task": "NEUR-TTV_b1013",
+      "pid": "26ab21.120",
+      "quote": "Độ dốc tích cực có đường bàng quan thể hiện rằng, để nhận được",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.1. Một số khái niệm cơ bản (Tỷ suất sinh lời & phương sai)"
+    },
+    "created_at": "2026-11-14T07:30:46.000Z",
+    "updated_at": "2026-11-14T07:30:46.000Z"
   },
   {
     "_id": "6af657b0b8fa490aa9b8685f",
@@ -903,10 +840,561 @@
           "level": "medium",
           "quote": "Giá trị kỳ vọng của mỗi biến bất kỳ được tính toán một cách đơn giản bằng việc tính bình quân gia quyền"
         }
-      }
+      },
+      "subsection": "3.1.2. Đo lường lợi nhuận kỳ vọng của danh mục đầu tư"
     },
     "created_at": "2026-11-13T16:50:51.000Z",
     "updated_at": "2026-12-04T22:09:16.376Z"
+  },
+  {
+    "_id": "6af657b0eb1b7ad04349aef3",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trong công thức tính lợi nhuận kỳ vọng E(Ri), ký hiệu Ri đại diện cho điều gì?",
+      "options": [
+        "Tổng giá trị các khả năng lợi nhuận",
+        "Xác suất xảy ra của khả năng thứ n",
+        "Tỷ suất lợi nhuận khả năng thứ n",
+        "Lợi nhuận kỳ vọng trung bình thị trường"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Trong công thức tính lợi nhuận kỳ vọng, ký hiệu Ri biểu thị tỷ suất lợi nhuận của khả năng thứ n đối với tài sản. Các phương án khác mô tả các thành phần khác như xác suất hoặc các khái niệm tổng hợp không chính xác.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b10:22",
+      "task": "NEUR-TTV_b10",
+      "pid": "26ab21.126",
+      "quote": "E(Ri) = p1R1 + p2R2 + . . . + pnRn",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.2. Đo lường lợi nhuận kỳ vọng của danh mục đầu tư"
+    },
+    "created_at": "2026-11-13T16:50:51.000Z",
+    "updated_at": "2026-11-13T16:50:51.000Z"
+  },
+  {
+    "_id": "6af740a8d95347b8ddf7ad63",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Một tài sản có hai khả năng: lợi nhuận 10% với xác suất 0,6 và lợi nhuận 30% với xác suất 0,4. Lợi nhuận kỳ vọng là bao nhiêu?",
+      "options": [
+        "20%, tính theo trung bình cộng đơn giản của 10% và 30%",
+        "18%, tính theo công thức 0,6×10% + 0,4×30%",
+        "12%, tính theo công thức 0,6×10% + 0,4×10%",
+        "24%, tính theo công thức 0,4×10% + 0,6×30%"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Áp dụng công thức lợi nhuận kỳ vọng: 0,6×10% + 0,4×30% = 6% + 12% = 18%. Trung bình cộng 20% bỏ qua trọng số xác suất, còn các phương án 12% và 24% gán sai xác suất hoặc sai lợi nhuận.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1004:17",
+      "task": "NEUR-TTV_b1004",
+      "pid": "26ab21.127",
+      "quote": "Pn: Phân bổ xác suất của khả năng thứ n của tỷ suất lợi nhuận",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.2. Đo lường lợi nhuận kỳ vọng của danh mục đầu tư"
+    },
+    "created_at": "2026-11-13T20:50:36.000Z",
+    "updated_at": "2026-11-13T20:50:36.000Z"
+  },
+  {
+    "_id": "6af7415c44031fabe2edff27",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo Markowitz, phương sai của phân phối lợi nhuận đại diện cho yếu tố nào của khoản đầu tư?",
+      "options": [
+        "Giá trị vốn hóa thị trường của tài sản",
+        "Lợi nhuận kỳ vọng trung bình của khoản đầu tư",
+        "Mức độ bất định hay rủi ro của khoản đầu tư",
+        "Tỷ lệ cổ tức chia cho cổ đông hằng năm"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Markowitz xem phương sai, tức mức độ cô đọng của các khả năng lợi nhuận, tương đương với mức độ bất định và rủi ro của khoản đầu tư. Lợi nhuận kỳ vọng là giá trị trung bình, không phải phương sai. Vốn hóa thị trường và cổ tức là các khái niệm khác, không được Markowitz dùng để đo rủi ro.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1007:2",
+      "task": "NEUR-TTV_b1007",
+      "pid": "26ab21.129",
+      "quote": "Markowitz cho rằng, mức độ cô đọng hay giá trị phương sai này tương đương với mức độ bất định hay mức độ rủi ro của khoản đầu tư",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
+    },
+    "created_at": "2026-11-14T00:25:55.000Z",
+    "updated_at": "2026-11-14T00:25:55.000Z"
+  },
+  {
+    "_id": "6af65684419f910ca755aabf",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Markowitz đã đề xuất phương pháp đo lường rủi ro nào để khắc phục hạn chế?",
+      "options": [
+        "Đo lường rủi ro bằng cách sử dụng lãi suất phi rủi ro",
+        "Đo lường tất cả rủi ro bao gồm cả khả năng lợi nhuận cao",
+        "Đo lường rủi ro tiêu cực thấp hơn lợi nhuận kỳ vọng",
+        "Đo lường rủi ro bằng cách sử dụng tỷ suất sinh lợi trung bình"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Markowitz đề xuất đo lường các rủi ro tiêu cực, bao gồm các khả năng thấp hơn lợi nhuận kỳ vọng, còn được gọi là bán phương sai. Các phương án khác không phản ánh đúng đề xuất của ông.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:26",
+      "task": "NEUR-TTV_b5",
+      "pid": "26ab21.131",
+      "quote": "đã đề xuất việc đo lường các rủi ro tiêu cực - rủi ro bao gồm các khả năng thấp hơn",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
+    },
+    "created_at": "2026-11-13T01:35:01.000Z",
+    "updated_at": "2026-11-13T01:35:01.000Z"
+  },
+  {
+    "_id": "6af65864fa6a4ca049b1ac57",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo lý thuyết của Markowitz, đại lượng nào được sử dụng để đo lường mức độ rủi ro của khoản đầu tư?",
+      "options": [
+        "Giá trị trung bình của lợi nhuận, phản ánh khả năng sinh lời cao nhất của khoản đầu tư",
+        "Phương sai của phân phối lợi nhuận, phản ánh mức độ phân tán so với giá trị kỳ vọng",
+        "Tỷ lệ lợi nhuận thực tế so với lợi nhuận kỳ vọng, phản ánh hiệu quả đầu tư",
+        "Tổng giá trị tài sản hiện có, phản ánh quy mô vốn đầu tư ban đầu của nhà đầu tư"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Markowitz định nghĩa rủi ro thông qua phương sai của phân phối lợi nhuận, tức là mức độ phân tán của các khả năng lợi nhuận so với giá trị kỳ vọng. Các phương án khác đo lường lợi nhuận hoặc quy mô chứ không phải rủi ro theo lý thuyết này.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b13:29",
+      "task": "NEUR-TTV_b13",
+      "pid": "26ab21.129",
+      "quote": "Mức độ cô đọng hay giá trị phương sai này tương đương với mức độ bất định hay mức độ rủi ro",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
+    },
+    "created_at": "2026-11-14T04:40:49.000Z",
+    "updated_at": "2026-11-14T04:40:49.000Z"
+  },
+  {
+    "_id": "6af7415ce85b9642acd1df2d",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Với một tài sản phi rủi ro, độ lệch chuẩn của lợi nhuận sẽ có giá trị bằng bao nhiêu?",
+      "options": [
+        "Bằng 1, do lợi nhuận luôn bằng đơn vị chuẩn",
+        "Bằng 0, vì lợi nhuận được xác định chắc chắn",
+        "Bằng lợi nhuận kỳ vọng, do phân tán bằng giá trị trung bình",
+        "Lớn hơn 0 nhưng nhỏ hơn 0,5, do tồn tại một chút biến động"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Tài sản phi rủi ro có lợi nhuận được xác định hoặc bảo đảm nên mức phân tán bằng 0, do đó độ lệch chuẩn cũng bằng 0. Giá trị bằng 1 hay bằng lợi nhuận kỳ vọng không phản ánh đúng khái niệm phân tán. Phương án dương nhỏ mâu thuẫn với tính chất bảo đảm của tài sản.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1007:5",
+      "task": "NEUR-TTV_b1007",
+      "pid": "26ab21.129",
+      "quote": "Với tài sản phi rủi ro, mức độ phân tán của các khả năng lợi nhuận kỳ vọng bằng 0",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
+    },
+    "created_at": "2026-11-14T00:25:55.000Z",
+    "updated_at": "2026-11-14T00:25:55.000Z"
+  },
+  {
+    "_id": "6af65684095e58484ef58cd9",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Sự khác biệt chính giữa bán phương sai và phương sai là gì?",
+      "options": [
+        "Bán phương sai không liên quan đến lợi nhuận kỳ vọng",
+        "Bán phương sai tính đến tất cả các khả năng lợi nhuận lớn hơn lợi nhuận kỳ vọng",
+        "Bán phương sai chỉ tính đến các khả năng lợi nhuận bằng lợi nhuận kỳ vọng",
+        "Bán phương sai không tính đến các khả năng lợi nhuận lớn hơn lợi nhuận kỳ vọng"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Giá trị bán phương sai khá tương đồng với phương sai ngoại trừ việc tính toán không tính đến các khả năng lợi nhuận lớn hơn lợi nhuận kỳ vọng. Đây là điểm khác biệt cốt lõi giữa hai khái niệm.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:27",
+      "task": "NEUR-TTV_b5",
+      "pid": "26ab21.131",
+      "quote": "giá trị bán phương sai khá tương đồng với giá trị phương sai ngoại trừ việc tính toán không tính đến các khả năng lợi nhuận lớn hơn",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
+    },
+    "created_at": "2026-11-13T01:35:01.000Z",
+    "updated_at": "2026-11-13T01:35:01.000Z"
+  },
+  {
+    "_id": "6af7406cbc2d93b59b7d442b",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trong mô hình ra quyết định của Markowitz, nhà đầu tư dựa vào những căn cứ nào để lựa chọn đầu tư?",
+      "options": [
+        "Giá trị phương sai và chi phí giao dịch phát sinh khi mua bán tài sản",
+        "Lợi nhuận kỳ vọng và hệ số beta của cổ phiếu trên thị trường",
+        "Lợi nhuận kỳ vọng và giá trị phương sai của các khả năng lợi nhuận",
+        "Hệ số bất đối xứng và lãi suất vay vốn của nhà đầu tư trên thị trường"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Mô hình Markowitz dựa trên hai căn cứ là lợi nhuận kỳ vọng và giá trị phương sai, nên còn gọi là mô hình hai căn cứ. Hệ số beta, chi phí giao dịch hay hệ số bất đối xứng không phải hai căn cứ của mô hình này.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1003:6",
+      "task": "NEUR-TTV_b1003",
+      "pid": "26ab21.132",
+      "quote": "Bởi lợi nhuận kỳ vọng và giá trị phương sai là hai căn cứ duy nhất",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
+    },
+    "created_at": "2026-11-13T19:50:39.000Z",
+    "updated_at": "2026-11-13T19:50:39.000Z"
+  },
+  {
+    "_id": "6af658647dfb303d9e38b9b4",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Khi phân phối khả năng không đối xứng quanh giá trị lợi nhuận kỳ vọng, cần bổ sung yếu tố nào vào tính toán?",
+      "options": [
+        "Hệ số bất đối xứng của phân phối đó",
+        "Hệ số tương quan giữa các tài sản",
+        "Hệ số biến động của thị trường",
+        "Hệ số lợi nhuận kỳ vọng của tài sản"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Khi phân phối không đối xứng, cần bổ sung hệ số bất đối xứng của phân phối vào tính toán giá trị phương sai. Các phương án khác không phải là yếu tố cần bổ sung trong trường hợp này.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b13:20",
+      "task": "NEUR-TTV_b13",
+      "pid": "26ab21.132",
+      "quote": "Khi một phân phối khả năng không đối xứng quanh giá trị lợi nhuận kỳ vọng, thang đo thống kê của hệ số bất đối xứng của phân phối đó cần được bổ sung vào tính toán giá trị phương sai.",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
+    },
+    "created_at": "2026-11-14T04:40:49.000Z",
+    "updated_at": "2026-11-14T04:40:49.000Z"
+  },
+  {
+    "_id": "6af7415c1ee2bcaa11f9a77b",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Hai khoản đầu tư có cùng lợi nhuận kỳ vọng, khoản A có độ lệch chuẩn lợi nhuận lớn hơn khoản B. Kết luận nào phù hợp nhất theo cách đo rủi ro bằng phương sai và độ lệch chuẩn?",
+      "options": [
+        "Khoản A có rủi ro thấp hơn khoản B, vì lợi nhuận của A có xu hướng cao hơn trong các trường hợp xấu",
+        "Khoản A có rủi ro cao hơn khoản B, vì mức phân tán lợi nhuận quanh giá trị kỳ vọng lớn hơn",
+        "Hai khoản có rủi ro như nhau, vì lợi nhuận kỳ vọng của chúng bằng nhau",
+        "Khoản A có rủi ro bằng 0, vì độ lệch chuẩn chỉ phản ánh lợi nhuận đã được bảo đảm"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Độ lệch chuẩn và phương sai có ý nghĩa tương đương, và giá trị càng lớn thì rủi ro càng cao. Vì vậy khoản A với độ lệch chuẩn lớn hơn có rủi ro cao hơn khoản B. Phương án cho rằng A thấp hơn rủi ro nhầm lẫn chiều của quan hệ. Phương án cho rằng rủi ro bằng nhau bỏ qua sự khác biệt về độ phân tán, còn phương án rủi ro bằng 0 chỉ đúng với tài sản phi rủi ro.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1007:25",
+      "task": "NEUR-TTV_b1007",
+      "pid": "26ab21.129",
+      "quote": "Giá trị phương sai và độ lệch chuẩn có ý nghĩa hàm ý tương đương với nhau; cụ thể, giá trị phương sai hoặc độ lệch chuẩn càng lớn, thì rủi ro của khoản đầu tư càng cao.",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
+    },
+    "created_at": "2026-11-14T00:25:55.000Z",
+    "updated_at": "2026-11-14T00:25:55.000Z"
+  },
+  {
+    "_id": "6af65864af9f8a2a2ac7bd91",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Tại sao mô hình danh mục đầu tư của Markowitz thường được gọi là mô hình hai căn cứ?",
+      "options": [
+        " Vì mô hình yêu cầu phải tính toán hai chỉ số tài chính khác nhau cho mỗi chứng khoán",
+        " Vì nhà đầu tư cần kết hợp hai loại tài sản khác nhau để tối ưu hóa danh mục đầu tư",
+        "Vì nhà đầu tư chỉ dựa vào lợi nhuận kỳ vọng và giá trị phương sai để ra quyết định",
+        " Vì nhà đầu tư cần xem xét hai yếu tố là rủi ro và lợi nhuận từ hai nguồn khác nhau"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Mô hình này được gọi là hai căn cứ vì nó giả định rằng lợi nhuận kỳ vọng và giá trị phương sai là hai yếu tố duy nhất mà nhà đầu tư cân nhắc khi ra quyết định. Các phương án khác không phản ánh đúng bản chất của giả định trong mô hình.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b13:30",
+      "task": "NEUR-TTV_b13",
+      "pid": "26ab21.132",
+      "quote": "Mô hình ra quyết định trong lý thuyết danh mục đầu tư của Markowitz còn được gọi là mô hình hai căn cứ",
+      "section": "3.1. Lý thuyết danh mục đầu tư",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
+    },
+    "created_at": "2026-11-14T04:40:49.000Z",
+    "updated_at": "2026-11-14T04:40:49.000Z"
   },
   {
     "_id": "6af7415c0cd07a44d2fb24a3",
@@ -952,7 +1440,8 @@
       "pid": "26ab21.129",
       "quote": "Markowitz cho rằng, mức độ cô đọng hay giá trị phương sai này tương đương với mức độ bất định hay mức độ rủi ro của khoản đầu tư",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-14T00:25:55.000Z",
     "updated_at": "2026-11-14T00:25:55.000Z"
@@ -1001,59 +1490,11 @@
       "pid": "26ab21.129",
       "quote": "Giá trị phương sai và độ lệch chuẩn có ý nghĩa hàm ý tương đương với nhau; cụ thể, giá trị phương sai hoặc độ lệch chuẩn càng lớn",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-14T00:25:55.000Z",
     "updated_at": "2026-11-14T00:25:55.000Z"
-  },
-  {
-    "_id": "6af656847328ea5d5ca863d8",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Số lượng chứng khoán tối thiểu trong danh mục để loại bỏ rủi ro phi hệ thống là bao nhiêu?",
-      "options": [
-        "Khoảng 50 chứng khoán",
-        "Khoảng 15 chứng khoán",
-        "Khoảng 100 chứng khoán",
-        "Tất cả các chứng khoán trên thị trường"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Nếu lựa chọn đúng đắn, một danh mục chỉ khoảng 15 chứng khoán là có thể loại bỏ được rủi ro phi hệ thống. Các con số khác không phải là con số tối ưu được đề cập trong lý thuyết.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b5:25",
-      "task": "NEUR-TTV_b5",
-      "pid": "26ab21.117",
-      "quote": "nếu lựa chọn đúng đắn, một danh mục chỉ khoảng 15 chứng khoán là có thể loại bỏ được rủi ro phi hệ thống này",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T01:35:01.000Z",
-    "updated_at": "2026-11-13T01:35:01.000Z"
   },
   {
     "_id": "6af7415c34a252c976433605",
@@ -1099,7 +1540,8 @@
       "pid": "26ab21.129",
       "quote": "giá trị phương sai hoặc độ lệch chuẩn càng lớn, thì rủi ro của khoản đầu tư càng cao",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-14T00:25:55.000Z",
     "updated_at": "2026-11-14T00:25:55.000Z"
@@ -1148,7 +1590,8 @@
       "pid": "26ab21.130",
       "quote": "giá trị phương sai hoặc độ lệch chuẩn càng lớn, thì rủi ro của khoản đầu tư càng cao",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-14T08:30:34.000Z",
     "updated_at": "2026-11-14T08:30:34.000Z"
@@ -1197,7 +1640,8 @@
       "pid": "26ab21.129",
       "quote": "Markowitz cho rằng, mức độ cô đọng hay giá trị phương sai này tương đương với mức độ bất định hay mức độ rủi ro của khoản đầu tư.",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-14T04:40:49.000Z",
     "updated_at": "2026-11-14T04:40:49.000Z"
@@ -1246,7 +1690,8 @@
       "pid": "26ab21.132",
       "quote": "Khi một phân phối khả năng không đối xứng quanh giá trị lợi nhuận kỳ vọng,",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-13T19:50:39.000Z",
     "updated_at": "2026-11-13T19:50:39.000Z"
@@ -1295,7 +1740,8 @@
       "pid": "26ab21.132",
       "quote": "Khi một phân phối khả năng không đối xứng quanh giá trị lợi nhuận kỳ vọng, thang đo thống kê của hệ số bất đối xứng của phân phối đó cần được bổ sung vào tính toán giá trị phương sai.",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-14T04:40:49.000Z",
     "updated_at": "2026-11-14T04:40:49.000Z"
@@ -1344,7 +1790,8 @@
       "pid": "26ab21.132",
       "quote": "giá trị phương sai chỉ là một thang đo mức độ phân tán",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-13T19:50:39.000Z",
     "updated_at": "2026-11-13T19:50:39.000Z"
@@ -1393,118 +1840,11 @@
       "pid": "26ab21.129",
       "quote": "Giá trị phương sai hoặc độ lệch chuẩn càng lớn, thì rủi ro của khoản đầu tư càng cao.",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-14T04:40:49.000Z",
     "updated_at": "2026-11-14T04:40:49.000Z"
-  },
-  {
-    "_id": "6af657b0eb1b7ad04349aef3",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Trong công thức tính lợi nhuận kỳ vọng E(Ri), ký hiệu Ri đại diện cho điều gì?",
-      "options": [
-        "Tổng giá trị các khả năng lợi nhuận",
-        "Xác suất xảy ra của khả năng thứ n",
-        "Tỷ suất lợi nhuận khả năng thứ n",
-        "Lợi nhuận kỳ vọng trung bình thị trường"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Trong công thức tính lợi nhuận kỳ vọng, ký hiệu Ri biểu thị tỷ suất lợi nhuận của khả năng thứ n đối với tài sản. Các phương án khác mô tả các thành phần khác như xác suất hoặc các khái niệm tổng hợp không chính xác.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b10:22",
-      "task": "NEUR-TTV_b10",
-      "pid": "26ab21.126",
-      "quote": "E(Ri) = p1R1 + p2R2 + . . . + pnRn",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T16:50:51.000Z",
-    "updated_at": "2026-11-13T16:50:51.000Z"
-  },
-  {
-    "_id": "6af82d9ca8568822187ceebe",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Trên biểu đồ đường bàng quan của nhà đầu tư, trục tung biểu diễn rủi ro và trục hoành biểu diễn lợi nhuận kỳ vọng. Nhận định nào sau đây về các điểm trên một đường bàng quan là đúng?",
-      "options": [
-        "Các điểm trên cùng một đường bàng quan thể hiện cùng một mức lợi nhuận kỳ vọng nhưng rủi ro khác nhau",
-        "Các điểm trên cùng một đường bàng quan cho nhà đầu tư mức lợi ích như nhau dù lợi nhuận và rủi ro khác nhau",
-        "Các điểm trên cùng một đường bàng quan cho nhà đầu tư mức lợi ích khác nhau tùy theo rủi ro",
-        "Các điểm trên cùng một đường bàng quan thể hiện cùng một mức rủi ro nhưng lợi nhuận kỳ vọng khác nhau"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Mọi kết hợp rủi ro và lợi nhuận kỳ vọng nằm trên cùng một đường bàng quan đều đem lại cho nhà đầu tư mức lợi ích như nhau, nên nhà đầu tư không phân biệt được giữa chúng. Các phương án còn lại đều hiểu sai: hoặc cho rằng lợi ích thay đổi trên cùng đường, hoặc cho rằng mỗi đường cố định một trong hai đại lượng.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2015:76",
-      "task": "NEUR-TTV_b2015",
-      "pid": "26ab21.120",
-      "quote": "Tất cả các điểm trên mỗi",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
-      "rewrite": {
-        "by": "claude-haiku-5-5",
-        "tier": "good",
-        "src": "consensus-fix-20261123",
-        "mode": "fix",
-        "at": "2026-11-25T14:38:52.000Z",
-        "score": 4,
-        "old_score": null,
-        "of": "neur-gen-2026-11:NEUR-TTV_b2015:76"
-      }
-    },
-    "created_at": "2026-11-25T14:38:52.000Z",
-    "updated_at": "2026-11-25T14:38:52.000Z"
   },
   {
     "_id": "6af6586464775efcd131bf3d",
@@ -1550,108 +1890,11 @@
       "pid": "26ab21.129",
       "quote": "Với tài sản phi rủi ro, mức độ phân tán của các khả năng lợi nhuận kỳ vọng bằng 0.",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-14T04:40:49.000Z",
     "updated_at": "2026-11-14T04:40:49.000Z"
-  },
-  {
-    "_id": "6af65594f1d58a7474afe945",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Đường bàng quan (indifference curve) trong lý thuyết đầu tư biểu thị điều gì?",
-      "options": [
-        "Tập hợp các danh mục đầu tư có tỷ suất sinh lợi bằng không",
-        "Tập hợp các danh mục đầu tư có mức lợi nhuận cao nhất",
-        "Tập hợp các danh mục đầu tư có mức rủi ro thấp nhất",
-        "Tập hợp các danh mục đầu tư mang lại mức lợi ích như nhau"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Đường bàng quan biểu thị các kết hợp rủi ro và lợi nhuận mang lại mức lợi ích như nhau cho nhà đầu tư. Các phương án khác không đúng định nghĩa.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1:19",
-      "task": "NEUR-TTV_b1",
-      "pid": "26ab21.120",
-      "quote": "Mỗi đường bàng quan đại diện cho một tập hợp các danh mục đầu tư",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-12T17:11:22.000Z",
-    "updated_at": "2026-11-12T17:11:22.000Z"
-  },
-  {
-    "_id": "6af740a8d95347b8ddf7ad63",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Một tài sản có hai khả năng: lợi nhuận 10% với xác suất 0,6 và lợi nhuận 30% với xác suất 0,4. Lợi nhuận kỳ vọng là bao nhiêu?",
-      "options": [
-        "20%, tính theo trung bình cộng đơn giản của 10% và 30%",
-        "18%, tính theo công thức 0,6×10% + 0,4×30%",
-        "12%, tính theo công thức 0,6×10% + 0,4×10%",
-        "24%, tính theo công thức 0,4×10% + 0,6×30%"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Áp dụng công thức lợi nhuận kỳ vọng: 0,6×10% + 0,4×30% = 6% + 12% = 18%. Trung bình cộng 20% bỏ qua trọng số xác suất, còn các phương án 12% và 24% gán sai xác suất hoặc sai lợi nhuận.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1004:17",
-      "task": "NEUR-TTV_b1004",
-      "pid": "26ab21.127",
-      "quote": "Pn: Phân bổ xác suất của khả năng thứ n của tỷ suất lợi nhuận",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T20:50:36.000Z",
-    "updated_at": "2026-11-13T20:50:36.000Z"
   },
   {
     "_id": "6af65864b9c95163f1b89c41",
@@ -1697,216 +1940,11 @@
       "pid": "26ab21.129",
       "quote": "Markowitz cho rằng, mức độ cô đọng hay giá trị phương sai này tương đương với mức độ bất định hay mức độ rủi ro của khoản đầu tư.",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-14T04:40:49.000Z",
     "updated_at": "2026-11-14T04:40:49.000Z"
-  },
-  {
-    "_id": "6af742c42f9433ff8b939b40",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Độ dốc dương của đường bàng quan thể hiện điều gì về thái độ của nhà đầu tư đối với rủi ro?",
-      "options": [
-        "Nhà đầu tư đòi hỏi lợi nhuận kỳ vọng thấp hơn khi rủi ro tăng lên để giữ mức lợi ích",
-        "Nhà đầu tư sẵn sàng chấp nhận rủi ro cao mà không đòi hỏi thêm lợi nhuận kỳ vọng",
-        "Nhà đầu tư chỉ quan tâm đến rủi ro và không xem xét lợi nhuận kỳ vọng",
-        "Nhà đầu tư đòi hỏi lợi nhuận kỳ vọng cao hơn để chấp nhận mức rủi ro cao hơn"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Độ dốc dương cho thấy để giữ cùng mức lợi ích, nhà đầu tư cần lợi nhuận kỳ vọng cao hơn khi rủi ro tăng. Các phương án đảo ngược quan hệ hoặc bỏ qua vai trò của lợi nhuận kỳ vọng.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1013:27",
-      "task": "NEUR-TTV_b1013",
-      "pid": "26ab21.120",
-      "quote": "Độ dốc tích cực có đường bàng quan thể hiện rằng, để nhận được\nmức lợi ích tương tự, nhà đầu tư đòi hỏi mức lợi nhuận kỳ vọng cao hơn\nđể chấp nhận mức rủi ro cao hơn.",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T07:30:46.000Z",
-    "updated_at": "2026-11-14T07:30:46.000Z"
-  },
-  {
-    "_id": "6af82c708a71aeb85c3aeca0",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Nhà đầu tư xây dựng danh mục chứng khoán nhằm quản trị rủi ro. Nhận định nào sau đây là đúng về rủi ro hệ thống?",
-      "options": [
-        "Rủi ro hệ thống phát sinh từ nội bộ doanh nghiệp và có thể giảm đáng kể bằng cách mua nhiều loại chứng khoán khác nhau",
-        "Rủi ro hệ thống có thể được loại bỏ khi chọn đúng khoảng 15 chứng khoán để đưa vào danh mục",
-        "Rủi ro hệ thống được đo bằng số lượng chứng khoán có trong danh mục đầu tư của nhà đầu tư",
-        "Rủi ro hệ thống là rủi ro không thể phân tán, xuất phát từ bên ngoài doanh nghiệp hoặc ngành và thường được đo bằng hệ số beta"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Rủi ro hệ thống là rủi ro đến từ bên ngoài doanh nghiệp hoặc ngành, như thiên tai, chiến tranh và các chỉ tiêu kinh tế vĩ mô, không thể phân tán bằng đa dạng hóa và được đo bằng hệ số beta. Các phương án còn lại nhầm lẫn rủi ro hệ thống với rủi ro phi hệ thống, cho rằng nguồn gốc là nội bộ doanh nghiệp, hoặc đo lường bằng số lượng chứng khoán.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2010:53",
-      "task": "NEUR-TTV_b2010",
-      "pid": "26ab21.118",
-      "quote": "Rủi ro không thể phân tán được, được gọi là rủi ro hệ thống, là",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
-      "rewrite": {
-        "by": "claude-haiku-5-5",
-        "tier": "good",
-        "src": "consensus-fix-20261123",
-        "mode": "fix",
-        "at": "2026-11-25T14:38:52.000Z",
-        "score": 4,
-        "old_score": null,
-        "of": "neur-gen-2026-11:NEUR-TTV_b2010:53"
-      }
-    },
-    "created_at": "2026-11-25T14:38:52.000Z",
-    "updated_at": "2026-11-25T14:38:52.000Z"
-  },
-  {
-    "_id": "6af657ec1cc164a997cf6372",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "easy",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Rủi ro hệ thống (systematic risk) có đặc điểm gì?",
-      "options": [
-        "Rủi ro chỉ ảnh hưởng đến một ngành cụ thể",
-        "Rủi ro có thể phân tán bằng đa dạng hóa",
-        "Rủi ro không thể phân tán từ bên ngoài",
-        "Rủi ro do quyết định quản lý gây ra"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Rủi ro hệ thống là rủi ro không thể phân tán, xuất phát từ các yếu tố bên ngoài như thiên tai, chiến tranh, kinh tế vĩ mô. Các phương án còn lại mô tả rủi ro phi hệ thống.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b11:22",
-      "task": "NEUR-TTV_b11",
-      "pid": "26ab21.118",
-      "quote": "Rủi ro không thể phân tán được, được gọi là rủi ro hệ thống",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T22:20:40.000Z",
-    "updated_at": "2026-11-13T22:20:40.000Z"
-  },
-  {
-    "_id": "6af742c4450c77b96223a6b7",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Độ dốc dương của đường bàng quan cho thấy nhà đầu tư đòi hỏi điều gì khi chấp nhận rủi ro cao hơn?",
-      "options": [
-        "Mức lợi ích tăng lên mà không cần thay đổi lợi nhuận kỳ vọng",
-        "Mức lợi nhuận kỳ vọng thấp hơn vì rủi ro đã được bù đắp",
-        "Không cần thêm lợi nhuận vì nhà đầu tư không quan tâm đến rủi ro",
-        "Mức lợi nhuận kỳ vọng cao hơn để duy trì cùng mức lợi ích"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Độ dốc dương nghĩa là khi rủi ro tăng, nhà đầu tư đòi hỏi lợi nhuận kỳ vọng cao hơn để giữ nguyên mức lợi ích. Các phương án còn lại đảo ngược quan hệ hoặc bỏ qua vai trò của rủi ro.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1013:3",
-      "task": "NEUR-TTV_b1013",
-      "pid": "26ab21.120",
-      "quote": "Độ dốc tích cực có đường bàng quan thể hiện rằng, để nhận được",
-      "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T07:30:46.000Z",
-    "updated_at": "2026-11-14T07:30:46.000Z"
   },
   {
     "_id": "6af6568493a5fe205d9b9c0a",
@@ -1952,7 +1990,8 @@
       "pid": "26ab21.131",
       "quote": "đo lường các rủi ro tiêu cực - rủi ro bao gồm các khả năng thấp hơn lợi nhuận kỳ vọng",
       "section": "3.1. Lý thuyết danh mục đầu tư",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.1.3. Đo lường rủi ro của danh mục đầu tư"
     },
     "created_at": "2026-11-13T01:35:01.000Z",
     "updated_at": "2026-11-13T01:35:01.000Z"
@@ -2001,7 +2040,8 @@
       "pid": "26ab21.140",
       "quote": "nhà đầu tư khi đối diện với lựa chọn giữa hai danh mục đầu tư có cùng thu nhập kỳ vọng",
       "section": "3.2. Lý thuyết thị trường vốn",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.2.1. Các giả định về hành vi nhà đầu tư"
     },
     "created_at": "2026-11-14T01:25:48.000Z",
     "updated_at": "2026-11-14T01:25:48.000Z"
@@ -2050,7 +2090,8 @@
       "pid": "26ab21.140",
       "quote": "Để chấp nhận mức rủi ro lớn hơn, nhà đầu tư cần có cơ hội nhận được thu nhập cao hơn",
       "section": "3.2. Lý thuyết thị trường vốn",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.2.1. Các giả định về hành vi nhà đầu tư"
     },
     "created_at": "2026-11-14T01:25:48.000Z",
     "updated_at": "2026-11-14T01:25:48.000Z"
@@ -2126,7 +2167,8 @@
           "level": "medium",
           "quote": "các giả định này lại giúp cho các lý thuyết kinh tế trở nên có tính thuyết phục hơn"
         }
-      }
+      },
+      "subsection": "3.2.1. Các giả định về hành vi nhà đầu tư"
     },
     "created_at": "2026-11-13T10:55:01.000Z",
     "updated_at": "2026-11-25T14:39:09.887Z"
@@ -2175,7 +2217,8 @@
       "pid": "26ab21.140",
       "quote": "các nhà đầu tư đưa ra quyết định đầu tư dựa trên hai tiêu thức: thu nhập kỳ vọng và phương sai của thu nhập kỳ vọng",
       "section": "3.2. Lý thuyết thị trường vốn",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.2.1. Các giả định về hành vi nhà đầu tư"
     },
     "created_at": "2026-11-13T20:50:36.000Z",
     "updated_at": "2026-11-13T20:50:36.000Z"
@@ -2224,7 +2267,8 @@
       "pid": "26ab21.139",
       "quote": "Lý thuyết kinh tế được hiểu là sự trừu tượng hóa của các hoạt động trong thế giới thực",
       "section": "3.2. Lý thuyết thị trường vốn",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.2.1. Các giả định về hành vi nhà đầu tư"
     },
     "created_at": "2026-11-13T10:55:01.000Z",
     "updated_at": "2026-11-13T10:55:01.000Z"
@@ -2273,7 +2317,8 @@
       "pid": "26ab21.142",
       "quote": "Do đó, tất cả các nhà đầu tư là người chấp nhận giá, và giá thị trường được quyết định bởi quy luật cung - cầu.",
       "section": "3.2. Lý thuyết thị trường vốn",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.2.2. Các giả định về thị trường vốn"
     },
     "created_at": "2026-11-12T17:11:22.000Z",
     "updated_at": "2026-11-12T17:11:22.000Z"
@@ -2322,7 +2367,8 @@
       "pid": "26ab21.143",
       "quote": "Các chi phí đi kèm với các “trở ngại” này thường dẫn đến việc bên cần vốn phải trả giá cao hơn và bên có vốn phải nhận về ít hơn",
       "section": "3.2. Lý thuyết thị trường vốn",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.2.2. Các giả định về thị trường vốn"
     },
     "created_at": "2026-11-13T18:05:36.000Z",
     "updated_at": "2026-11-13T18:05:36.000Z"
@@ -2371,7 +2417,8 @@
       "pid": "26ab21.143",
       "quote": "Lý thuyết thị trường vốn giả định rằng, không có bất kỳ phí giao dịch hay rào cản nào can thiệp tới cung và cầu của mỗi tài sản",
       "section": "3.2. Lý thuyết thị trường vốn",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.2.2. Các giả định về thị trường vốn"
     },
     "created_at": "2026-11-13T18:05:36.000Z",
     "updated_at": "2026-11-13T18:05:36.000Z"
@@ -2420,7 +2467,8 @@
       "pid": "26ab21.143",
       "quote": "Lý thuyết thị trường vốn giả định rằng, không có bất kỳ phí giao dịch hay rào cản nào can thiệp tới cung và cầu của mỗi tài sản.",
       "section": "3.2. Lý thuyết thị trường vốn",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.2.2. Các giả định về thị trường vốn"
     },
     "created_at": "2026-11-13T18:05:36.000Z",
     "updated_at": "2026-11-13T18:05:36.000Z"
@@ -2469,10 +2517,61 @@
       "pid": "26ab21.143",
       "quote": "Các chi phí đi kèm với các “trở ngại” này thường dẫn đến việc",
       "section": "3.2. Lý thuyết thị trường vốn",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.2.2. Các giả định về thị trường vốn"
     },
     "created_at": "2026-11-13T19:50:39.000Z",
     "updated_at": "2026-11-13T19:50:39.000Z"
+  },
+  {
+    "_id": "6af655941d179d59db78884d",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Yếu tố nào tác động chủ yếu đến tỷ suất sinh lợi yêu cầu của nhà đầu tư theo mô hình CAPM?",
+      "options": [
+        "Rủi ro phi hệ thống của từng chứng khoán",
+        "Rủi ro tổng thể của danh mục đầu tư",
+        "Rủi ro hệ thống của từng chứng khoán",
+        "Rủi ro lạm phát của nền kinh tế"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Theo CAPM, khi danh mục đã đa dạng hóa hoàn toàn, rủi ro phi hệ thống đã được loại bỏ, chỉ còn rủi ro hệ thống tác động đến tỷ suất sinh lợi.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1:22",
+      "task": "NEUR-TTV_b1",
+      "pid": "26ab21.152",
+      "quote": "những đòi hỏi về tỷ suất sinh lợi của nhà đầu tư bị tác động chủ yếu bởi rủi ro hệ thống",
+      "section": "3.2. Lý thuyết thị trường vốn",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.2.3. Nội dung Lý thuyết thị trường vốn"
+    },
+    "created_at": "2026-11-12T17:11:22.000Z",
+    "updated_at": "2026-11-12T17:11:22.000Z"
   },
   {
     "_id": "6af7412085343badb20d16f7",
@@ -2518,59 +2617,11 @@
       "pid": "26ab21.155",
       "quote": "ri e = rf + (rM - rf)βi",
       "section": "3.3. Mô hình định giá tài sản vốn (CAPM)",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.3.2. Nội dung của mô hình định giá tài sản vốn (CAPM)"
     },
     "created_at": "2026-11-13T23:36:00.000Z",
     "updated_at": "2026-11-13T23:36:00.000Z"
-  },
-  {
-    "_id": "6af655941d179d59db78884d",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Yếu tố nào tác động chủ yếu đến tỷ suất sinh lợi yêu cầu của nhà đầu tư theo mô hình CAPM?",
-      "options": [
-        "Rủi ro phi hệ thống của từng chứng khoán",
-        "Rủi ro tổng thể của danh mục đầu tư",
-        "Rủi ro hệ thống của từng chứng khoán",
-        "Rủi ro lạm phát của nền kinh tế"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Theo CAPM, khi danh mục đã đa dạng hóa hoàn toàn, rủi ro phi hệ thống đã được loại bỏ, chỉ còn rủi ro hệ thống tác động đến tỷ suất sinh lợi.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1:22",
-      "task": "NEUR-TTV_b1",
-      "pid": "26ab21.152",
-      "quote": "những đòi hỏi về tỷ suất sinh lợi của nhà đầu tư bị tác động chủ yếu bởi rủi ro hệ thống",
-      "section": "3.3. Mô hình định giá tài sản vốn (CAPM)",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-12T17:11:22.000Z",
-    "updated_at": "2026-11-12T17:11:22.000Z"
   },
   {
     "_id": "6af74120e35bd5e74770684b",
@@ -2616,7 +2667,8 @@
       "pid": "26ab21.155",
       "quote": "Mô hình định giá tài sản vốn là một mô hình kinh tế mô tả cơ chế hình thành giá cả của chứng khoán trên thị trường",
       "section": "3.3. Mô hình định giá tài sản vốn (CAPM)",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.3.2. Nội dung của mô hình định giá tài sản vốn (CAPM)"
     },
     "created_at": "2026-11-13T23:36:00.000Z",
     "updated_at": "2026-11-13T23:36:00.000Z"
@@ -2665,7 +2717,8 @@
       "pid": "26ab21.155",
       "quote": "đường thị trường chứng khoán có dạng sau: ri e = rf + (rM - rf)βi",
       "section": "3.3. Mô hình định giá tài sản vốn (CAPM)",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.3.2. Nội dung của mô hình định giá tài sản vốn (CAPM)"
     },
     "created_at": "2026-11-13T23:36:00.000Z",
     "updated_at": "2026-11-13T23:36:00.000Z"
@@ -2714,59 +2767,11 @@
       "pid": "26ab21.155",
       "quote": "Thu nhập kỳ vọng của một chứng khoán sẽ có mối quan hệ đồng biến và tuyến tính với giá trị hệ số bêta",
       "section": "3.3. Mô hình định giá tài sản vốn (CAPM)",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.3.2. Nội dung của mô hình định giá tài sản vốn (CAPM)"
     },
     "created_at": "2026-11-14T01:25:48.000Z",
     "updated_at": "2026-11-14T01:25:48.000Z"
-  },
-  {
-    "_id": "6af65648c7a444304c44be48",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Trong một thị trường hiệu quả dạng trung bình, tại sao nhà đầu tư không thể thu được lợi nhuận vượt trội chỉ dựa trên báo cáo tài chính đã công bố?",
-      "options": [
-        "Vì các thông tin công khai chỉ có giá trị đối với các nhà đầu tư tổ chức chuyên nghiệp",
-        "Vì báo cáo tài chính thường được công bố chậm trễ so với thời điểm ra quyết định đầu tư",
-        "Vì nhà đầu tư cá nhân không có đủ kiến thức để phân tích các thông tin công khai này",
-        "Vì mức giá hiện tại đã phản ánh đầy đủ mọi thông tin công khai đã được công bố"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Lý thuyết thị trường hiệu quả dạng trung bình cho rằng giá chứng khoán đã điều chỉnh nhanh chóng để phản ánh đầy đủ mọi thông tin công khai, nên không ai có thể kiếm lời từ thông tin đó. Các phương án còn lại phủ nhận khả năng phản ánh giá của thị trường hoặc quy trách nhiệm cho năng lực nhà đầu tư.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b4:11",
-      "task": "NEUR-TTV_b4",
-      "pid": "26ab21.168",
-      "quote": "Thông tin công khai bao gồm: các báo cáo tài chính công khai của doanh nghiệp, các thông báo về thu nhập và cổ tức",
-      "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-12T21:45:01.000Z",
-    "updated_at": "2026-11-12T21:45:01.000Z"
   },
   {
     "_id": "6af74288e3579637b6df5978",
@@ -2812,10 +2817,511 @@
       "pid": "26ab21.160",
       "quote": "Khuyến khích phân phối một cách hiệu quả. Trong một thị trường hiệu quả, đồng vốn cũng sẽ tự tìm đến được những doanh nghiệp làm ăn có hiệu quả kinh tế thực sự",
       "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.1. Tầm quan trọng của một thị trường hiệu quả"
     },
     "created_at": "2026-11-14T06:35:42.000Z",
     "updated_at": "2026-11-14T06:35:42.000Z"
+  },
+  {
+    "_id": "6af741982c2b68df32576ea0",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo giả thuyết thị trường hiệu quả, nhà đầu tư không thể kiếm được lợi nhuận bất thường dựa trên điều gì?",
+      "options": [
+        "Các thông tin chưa được công bố và chưa phản ánh vào giá chứng khoán",
+        "Các thông tin đã được phản ánh trong tập thông tin của thị trường",
+        "Các phân tích kỹ thuật dựa trên đồ thị giá lịch sử của cổ phiếu",
+        "Các dự báo vĩ mô về lạm phát và lãi suất trong dài hạn của quốc gia"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Thị trường hiệu quả theo tập thông tin hiện có hàm ý nhà đầu tư không thể thu lợi nhuận bất thường từ các thông tin đã có trong tập thông tin đó. Lợi nhuận bất thường vẫn có thể đạt được khi khai thác thông tin mới chưa phản ánh vào giá, nên các phương án khác đều không đúng.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1008:33",
+      "task": "NEUR-TTV_b1008",
+      "pid": "26ab21.158",
+      "quote": "Lý thuyết thị trường hiệu quả (Efficient Market Hypothesis - EMH) là một trong những lý thuyết quan trọng nhất",
+      "section": "3.4. Lý thuyết thị trường hiệu quả",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.1. Tầm quan trọng của một thị trường hiệu quả"
+    },
+    "created_at": "2026-11-14T01:15:37.000Z",
+    "updated_at": "2026-11-14T01:15:37.000Z"
+  },
+  {
+    "_id": "6af65864793b4fc95b6c59c2",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Định nghĩa nào sau đây đúng về thị trường hiệu quả về mặt thông tin?",
+      "options": [
+        "Thị trường mà giá cả chỉ phản ánh thông tin quá khứ của hàng hóa",
+        "Thị trường mà giá cả phản ánh đầy đủ và tức thời thông tin có sẵn",
+        "Thị trường mà giá cả phản ánh thông tin của các đối thủ cạnh tranh",
+        "Thị trường mà giá cả phản ánh thông tin môi trường kinh tế vĩ mô"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Thị trường hiệu quả về thông tin là thị trường nơi giá cả của hàng hóa được phản ánh đầy đủ và tức thời bởi tất cả các thông tin có sẵn liên quan.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b13:13",
+      "task": "NEUR-TTV_b13",
+      "pid": "26ab21.159",
+      "quote": "Một thị trường được coi là hiệu quả về mặt thông tin khi giá cả của loại hàng hóa giao dịch trên thị trường được phản ánh đầy đủ và tức thời bởi các thông tin có sẵn liên quan.",
+      "section": "3.4. Lý thuyết thị trường hiệu quả",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.1. Tầm quan trọng của một thị trường hiệu quả"
+    },
+    "created_at": "2026-11-14T04:40:49.000Z",
+    "updated_at": "2026-11-14T04:40:49.000Z"
+  },
+  {
+    "_id": "6af656c0c549c41b38d0f735",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Thông tin trong một thị trường hiệu quả được phản ánh vào giá cả như thế nào?",
+      "options": [
+        "Một cách theo quy định của pháp luật",
+        "Một cách chậm chạp và không chính xác",
+        "Một cách ngẫu nhiên và không có quy luật",
+        "Một cách chuẩn xác và nhanh nhạy"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Trong một thị trường hiệu quả, thông tin được phản ánh vào giá cả một cách chuẩn xác và nhanh nhạy, giúp thị trường phản ánh đúng giá trị thực của tài sản. Các phương án chậm chạp, ngẫu nhiên hay theo quy định pháp luật không phản ánh đúng đặc điểm của thị trường hiệu quả. Việc phản ánh nhanh và chính xác thông tin là yếu tố cốt lõi của thị trường hiệu quả.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b6:23",
+      "task": "NEUR-TTV_b6",
+      "pid": "26ab21.160",
+      "quote": "Với một thị trường hiệu quả, thông tin được phản ánh vào trong giá cả một cách chuẩn xác và nhanh nhạy...",
+      "section": "3.4. Lý thuyết thị trường hiệu quả",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.1. Tầm quan trọng của một thị trường hiệu quả"
+    },
+    "created_at": "2026-11-13T04:45:01.000Z",
+    "updated_at": "2026-11-13T04:45:01.000Z"
+  },
+  {
+    "_id": "6af74288d13baabe559fc507",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Vì sao một thị trường vốn hiệu quả có thể giúp người đầu tư yên tâm hơn khi ra quyết định?",
+      "options": [
+        "Vì thông tin được phản ánh đầy đủ vào giá, nhà đầu tư có cơ hội lựa chọn tự do mà ít lo rủi ro ngoài tầm kiểm soát",
+        "Vì thị trường hiệu quả đảm bảo giá cổ phiếu luôn tăng theo thời gian, nên nhà đầu tư không phải lo mất vốn",
+        "Vì chi phí giao dịch cao khiến nhà đầu tư ít phải ra quyết định nên tránh được rủi ro thị trường",
+        "Vì nhà nước can thiệp trực tiếp vào giá nên các nhà đầu tư không chịu rủi ro hệ thống"
+      ]
+    },
+    "correct_index": 0,
+    "explanation": "Trong thị trường hiệu quả, thông tin được phản ánh nhanh và chính xác vào giá, nhờ đó người đầu tư có nhiều cơ hội lựa chọn mà không lo bị rủi ro bất ngờ ngoài tầm kiểm soát. Phương án cho rằng giá luôn tăng là sai vì thị trường hiệu quả không đảm bảo lợi nhuận, còn chi phí giao dịch cao và can thiệp trực tiếp của nhà nước đều không phải đặc điểm của thị trường hiệu quả.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1012:35",
+      "task": "NEUR-TTV_b1012",
+      "pid": "26ab21.160",
+      "quote": "Người đầu tư luôn nghĩ rằng, họ đang được tự do lựa chọn cơ hội cho chính mình",
+      "section": "3.4. Lý thuyết thị trường hiệu quả",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.1. Tầm quan trọng của một thị trường hiệu quả"
+    },
+    "created_at": "2026-11-14T06:35:42.000Z",
+    "updated_at": "2026-11-14T06:35:42.000Z"
+  },
+  {
+    "_id": "6af742881cf137c2bd59e468",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo định nghĩa của Fama về thị trường hiệu quả, điều kiện nào được xem là cần thiết để giá phản ánh đầy đủ thông tin trong thực tế?",
+      "options": [
+        "Thị trường chỉ cần có ít người tham gia để thông tin dễ được lan truyền và phản ánh vào giá nhanh",
+        "Người đầu tư chỉ cần có vốn lớn và chi phí giao dịch ở mức cao để kiểm soát được biến động giá",
+        "Giá cổ phiếu chỉ được quyết định bởi quyết định của nhà nước và không chịu ảnh hưởng của thông tin",
+        "Người đầu tư phải hành động hợp lý ở mức tuyệt đối và thông tin lưu thông hoàn hảo, chi phí giao dịch gần như bằng không"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Fama nêu rằng để thị trường hiệu quả theo định nghĩa đầy đủ, người đầu tư phải hành động hợp lý, chi phí giao dịch rất nhỏ và thông tin lưu thông hoàn hảo, nên giá phản ánh đầy đủ thông tin có sẵn. Các phương án còn lại đảo ngược hoặc sai bản chất của điều kiện này, như chi phí cao hay giá do nhà nước quyết định.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1012:34",
+      "task": "NEUR-TTV_b1012",
+      "pid": "26ab21.163",
+      "quote": "một thị trường được coi là hiệu quả khi giá cả luôn được phản ánh đầy đủ bởi các thông tin có sẵn",
+      "section": "3.4. Lý thuyết thị trường hiệu quả",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.2. Sự phát triển của Lý thuyết thị trường hiệu quả"
+    },
+    "created_at": "2026-11-14T06:35:42.000Z",
+    "updated_at": "2026-11-14T06:35:42.000Z"
+  },
+  {
+    "_id": "6af74288c41a395e8c2e59d5",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo định nghĩa của Fama, thị trường hiệu quả được hiểu là thị trường như thế nào?",
+      "options": [
+        "Nhà đầu tư thu được lợi nhuận cao hơn mức trung bình thị trường",
+        "Giá cả không thay đổi trước các thông tin mới phát sinh",
+        "Giá cả phản ánh đầy đủ các thông tin có sẵn",
+        "Chi phí giao dịch được nhà nước trợ cấp để giữ mức giá ổn định"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Fama định nghĩa thị trường hiệu quả khi giá cả phản ánh đầy đủ các thông tin có sẵn. Các phương án khác mô tả sai bản chất, đặc biệt là việc giá không thay đổi hoặc nhà đầu tư luôn sinh lời cao hơn thị trường.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1012:14",
+      "task": "NEUR-TTV_b1012",
+      "pid": "26ab21.163",
+      "quote": "một thị trường được coi là hiệu quả khi giá cả luôn được phản ánh đầy đủ bởi các thông tin có sẵn",
+      "section": "3.4. Lý thuyết thị trường hiệu quả",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.2. Sự phát triển của Lý thuyết thị trường hiệu quả"
+    },
+    "created_at": "2026-11-14T06:35:42.000Z",
+    "updated_at": "2026-11-14T06:35:42.000Z"
+  },
+  {
+    "_id": "6af65738abce93c17b9b8040",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Giả thuyết bước ngẫu nhiên (RWH) nghiên cứu mối quan hệ giữa yếu tố nào?",
+      "options": [
+        "Giữa lãi suất ngân hàng và tỷ giá hối đoái trong ngắn hạn",
+        "Giữa giá cả trong quá khứ và giá tương lai của các tài sản",
+        "Giữa khối lượng giao dịch và biến động giá của cổ phiếu trong ngày",
+        "Giữa lợi nhuận doanh nghiệp và mức độ cổ tức chi trả cho cổ đông"
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "RWH nghiên cứu mối quan hệ giữa giá cả quá khứ và giá tương lai, cho thấy giá tương lai không phụ thuộc vào giá quá khứ. Các phương án sai vì RWH không tập trung vào lãi suất, khối lượng giao dịch hay lợi nhuận doanh nghiệp.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b8:5",
+      "task": "NEUR-TTV_b8",
+      "pid": "26ab21.162",
+      "quote": "giả thuyết về bước ngẫu nhiên (Random Walk Hypothesis - RWH)",
+      "section": "3.4. Lý thuyết thị trường hiệu quả",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.2. Sự phát triển của Lý thuyết thị trường hiệu quả"
+    },
+    "created_at": "2026-11-13T10:55:01.000Z",
+    "updated_at": "2026-11-13T10:55:01.000Z"
+  },
+  {
+    "_id": "6af65864c7e8b8281a41b912",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Điều kiện cần và đủ để một thị trường vốn được coi là hiệu quả theo định nghĩa toàn diện của Malkiel là gì?",
+      "options": [
+        "Thị trường chỉ phản ánh các thông tin lịch sử về giá và lợi suất trong quá khứ của chứng khoán.",
+        "Thị trường phản ánh đầy đủ và chính xác tất cả thông tin có sẵn trong việc xác định giá chứng khoán.",
+        "Thị trường phản ánh các thông tin đã được công bố công chúng nhưng không bao gồm thông tin nội bộ.",
+        "Thị trường phản ánh các thông tin nội bộ của công ty phát hành trước khi công bố ra công chúng."
+      ]
+    },
+    "correct_index": 1,
+    "explanation": "Định nghĩa của Malkiel về thị trường hiệu quả yêu cầu phản ánh đầy đủ và chính xác tất cả thông tin có sẵn, bao gồm cả công bố và không công bố. Các phương án còn lại chỉ mô tả các dạng hiệu quả yếu hoặc trung bình, không phải định nghĩa toàn diện.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b13:21",
+      "task": "NEUR-TTV_b13",
+      "pid": "26ab21.164",
+      "quote": "Một thị trường vốn (cũng đúng cho thị trường chứng khoán) được cho là hiệu quả nếu nó phản ánh đầy đủ và chính xác tất cả các thông tin có sẵn trong việc xác định giá chứng khoán.",
+      "section": "3.4. Lý thuyết thị trường hiệu quả",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.2. Sự phát triển của Lý thuyết thị trường hiệu quả"
+    },
+    "created_at": "2026-11-14T04:40:49.000Z",
+    "updated_at": "2026-11-14T04:40:49.000Z"
+  },
+  {
+    "_id": "6af742c4f65adafbf5fb00b7",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Giả thuyết bước ngẫu nhiên (Random Walk) nghiên cứu mối quan hệ nào và tương ứng với dạng nào của EMH?",
+      "options": [
+        "Mối quan hệ giữa lãi suất và lạm phát, tương ứng EMH dạng trung bình",
+        "Mối quan hệ giữa lợi nhuận và rủi ro, tương ứng EMH dạng mạnh",
+        "Mối quan hệ giữa giá quá khứ và giá tương lai, tương ứng EMH dạng yếu",
+        "Mối quan hệ giữa cổ tức và giá cổ phiếu, tương ứng EMH dạng trung bình"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Giả thuyết bước ngẫu nhiên nghiên cứu mối quan hệ giữa giá trong quá khứ và giá tương lai, và ngày nay được xếp vào EMH dạng yếu. Các phương án còn lại gán sai đối tượng nghiên cứu hoặc dạng của EMH.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1013:14",
+      "task": "NEUR-TTV_b1013",
+      "pid": "26ab21.162",
+      "quote": "Cho đến những năm 1960, các tác giả đương đại đã chỉ ra những bằng chứng liên quan đến EMH chính là giả thuyết về bước ngẫu nhiên",
+      "section": "3.4. Lý thuyết thị trường hiệu quả",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.2. Sự phát triển của Lý thuyết thị trường hiệu quả"
+    },
+    "created_at": "2026-11-14T07:30:46.000Z",
+    "updated_at": "2026-11-14T07:30:46.000Z"
+  },
+  {
+    "_id": "6af65648c7a444304c44be48",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trong một thị trường hiệu quả dạng trung bình, tại sao nhà đầu tư không thể thu được lợi nhuận vượt trội chỉ dựa trên báo cáo tài chính đã công bố?",
+      "options": [
+        "Vì các thông tin công khai chỉ có giá trị đối với các nhà đầu tư tổ chức chuyên nghiệp",
+        "Vì báo cáo tài chính thường được công bố chậm trễ so với thời điểm ra quyết định đầu tư",
+        "Vì nhà đầu tư cá nhân không có đủ kiến thức để phân tích các thông tin công khai này",
+        "Vì mức giá hiện tại đã phản ánh đầy đủ mọi thông tin công khai đã được công bố"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Lý thuyết thị trường hiệu quả dạng trung bình cho rằng giá chứng khoán đã điều chỉnh nhanh chóng để phản ánh đầy đủ mọi thông tin công khai, nên không ai có thể kiếm lời từ thông tin đó. Các phương án còn lại phủ nhận khả năng phản ánh giá của thị trường hoặc quy trách nhiệm cho năng lực nhà đầu tư.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b4:11",
+      "task": "NEUR-TTV_b4",
+      "pid": "26ab21.168",
+      "quote": "Thông tin công khai bao gồm: các báo cáo tài chính công khai của doanh nghiệp, các thông báo về thu nhập và cổ tức",
+      "section": "3.4. Lý thuyết thị trường hiệu quả",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.3. Các dạng thị trường hiệu quả (Yếu, Trung bình, Mạnh)"
+    },
+    "created_at": "2026-11-12T21:45:01.000Z",
+    "updated_at": "2026-11-12T21:45:01.000Z"
   },
   {
     "_id": "6af65648784b7887bde54f2f",
@@ -2888,59 +3394,11 @@
           "level": "medium",
           "quote": "Lý thuyết thị trường hiệu quả dạng trung bình cho rằng, giá chứng khoán sẽ điều chỉnh nhanh chóng trước bất kỳ thông tin công khai nào"
         }
-      }
+      },
+      "subsection": "3.4.3. Các dạng thị trường hiệu quả (Yếu, Trung bình, Mạnh)"
     },
     "created_at": "2026-11-12T21:45:01.000Z",
     "updated_at": "2026-12-04T22:09:16.376Z"
-  },
-  {
-    "_id": "6af742881cf137c2bd59e468",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo định nghĩa của Fama về thị trường hiệu quả, điều kiện nào được xem là cần thiết để giá phản ánh đầy đủ thông tin trong thực tế?",
-      "options": [
-        "Thị trường chỉ cần có ít người tham gia để thông tin dễ được lan truyền và phản ánh vào giá nhanh",
-        "Người đầu tư chỉ cần có vốn lớn và chi phí giao dịch ở mức cao để kiểm soát được biến động giá",
-        "Giá cổ phiếu chỉ được quyết định bởi quyết định của nhà nước và không chịu ảnh hưởng của thông tin",
-        "Người đầu tư phải hành động hợp lý ở mức tuyệt đối và thông tin lưu thông hoàn hảo, chi phí giao dịch gần như bằng không"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Fama nêu rằng để thị trường hiệu quả theo định nghĩa đầy đủ, người đầu tư phải hành động hợp lý, chi phí giao dịch rất nhỏ và thông tin lưu thông hoàn hảo, nên giá phản ánh đầy đủ thông tin có sẵn. Các phương án còn lại đảo ngược hoặc sai bản chất của điều kiện này, như chi phí cao hay giá do nhà nước quyết định.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1012:34",
-      "task": "NEUR-TTV_b1012",
-      "pid": "26ab21.163",
-      "quote": "một thị trường được coi là hiệu quả khi giá cả luôn được phản ánh đầy đủ bởi các thông tin có sẵn",
-      "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T06:35:42.000Z",
-    "updated_at": "2026-11-14T06:35:42.000Z"
   },
   {
     "_id": "6af65648cd3cd5c840a61943",
@@ -2986,59 +3444,11 @@
       "pid": "26ab21.170",
       "quote": "Thông tin thị trường chứng khoán rất đa dạng và phong phú, được chia theo nhiều nhóm tiêu chí khác nhau",
       "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.3. Các dạng thị trường hiệu quả (Yếu, Trung bình, Mạnh)"
     },
     "created_at": "2026-11-12T21:45:01.000Z",
     "updated_at": "2026-11-12T21:45:01.000Z"
-  },
-  {
-    "_id": "6af74288c41a395e8c2e59d5",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "easy",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo định nghĩa của Fama, thị trường hiệu quả được hiểu là thị trường như thế nào?",
-      "options": [
-        "Nhà đầu tư thu được lợi nhuận cao hơn mức trung bình thị trường",
-        "Giá cả không thay đổi trước các thông tin mới phát sinh",
-        "Giá cả phản ánh đầy đủ các thông tin có sẵn",
-        "Chi phí giao dịch được nhà nước trợ cấp để giữ mức giá ổn định"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Fama định nghĩa thị trường hiệu quả khi giá cả phản ánh đầy đủ các thông tin có sẵn. Các phương án khác mô tả sai bản chất, đặc biệt là việc giá không thay đổi hoặc nhà đầu tư luôn sinh lời cao hơn thị trường.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1012:14",
-      "task": "NEUR-TTV_b1012",
-      "pid": "26ab21.163",
-      "quote": "một thị trường được coi là hiệu quả khi giá cả luôn được phản ánh đầy đủ bởi các thông tin có sẵn",
-      "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T06:35:42.000Z",
-    "updated_at": "2026-11-14T06:35:42.000Z"
   },
   {
     "_id": "6af7419849bb0258d7200a9d",
@@ -3084,255 +3494,11 @@
       "pid": "26ab21.170",
       "quote": "Nguồn thông tin: Thông tin trong nước và quốc tế; thông tin của",
       "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.3. Các dạng thị trường hiệu quả (Yếu, Trung bình, Mạnh)"
     },
     "created_at": "2026-11-14T01:15:37.000Z",
     "updated_at": "2026-11-14T01:15:37.000Z"
-  },
-  {
-    "_id": "6af741982c2b68df32576ea0",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo giả thuyết thị trường hiệu quả, nhà đầu tư không thể kiếm được lợi nhuận bất thường dựa trên điều gì?",
-      "options": [
-        "Các thông tin chưa được công bố và chưa phản ánh vào giá chứng khoán",
-        "Các thông tin đã được phản ánh trong tập thông tin của thị trường",
-        "Các phân tích kỹ thuật dựa trên đồ thị giá lịch sử của cổ phiếu",
-        "Các dự báo vĩ mô về lạm phát và lãi suất trong dài hạn của quốc gia"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Thị trường hiệu quả theo tập thông tin hiện có hàm ý nhà đầu tư không thể thu lợi nhuận bất thường từ các thông tin đã có trong tập thông tin đó. Lợi nhuận bất thường vẫn có thể đạt được khi khai thác thông tin mới chưa phản ánh vào giá, nên các phương án khác đều không đúng.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1008:33",
-      "task": "NEUR-TTV_b1008",
-      "pid": "26ab21.158",
-      "quote": "Lý thuyết thị trường hiệu quả (Efficient Market Hypothesis - EMH) là một trong những lý thuyết quan trọng nhất",
-      "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T01:15:37.000Z",
-    "updated_at": "2026-11-14T01:15:37.000Z"
-  },
-  {
-    "_id": "6af65864793b4fc95b6c59c2",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "easy",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Định nghĩa nào sau đây đúng về thị trường hiệu quả về mặt thông tin?",
-      "options": [
-        "Thị trường mà giá cả chỉ phản ánh thông tin quá khứ của hàng hóa",
-        "Thị trường mà giá cả phản ánh đầy đủ và tức thời thông tin có sẵn",
-        "Thị trường mà giá cả phản ánh thông tin của các đối thủ cạnh tranh",
-        "Thị trường mà giá cả phản ánh thông tin môi trường kinh tế vĩ mô"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Thị trường hiệu quả về thông tin là thị trường nơi giá cả của hàng hóa được phản ánh đầy đủ và tức thời bởi tất cả các thông tin có sẵn liên quan.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b13:13",
-      "task": "NEUR-TTV_b13",
-      "pid": "26ab21.159",
-      "quote": "Một thị trường được coi là hiệu quả về mặt thông tin khi giá cả của loại hàng hóa giao dịch trên thị trường được phản ánh đầy đủ và tức thời bởi các thông tin có sẵn liên quan.",
-      "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T04:40:49.000Z",
-    "updated_at": "2026-11-14T04:40:49.000Z"
-  },
-  {
-    "_id": "6af656c0c549c41b38d0f735",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Thông tin trong một thị trường hiệu quả được phản ánh vào giá cả như thế nào?",
-      "options": [
-        "Một cách theo quy định của pháp luật",
-        "Một cách chậm chạp và không chính xác",
-        "Một cách ngẫu nhiên và không có quy luật",
-        "Một cách chuẩn xác và nhanh nhạy"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Trong một thị trường hiệu quả, thông tin được phản ánh vào giá cả một cách chuẩn xác và nhanh nhạy, giúp thị trường phản ánh đúng giá trị thực của tài sản. Các phương án chậm chạp, ngẫu nhiên hay theo quy định pháp luật không phản ánh đúng đặc điểm của thị trường hiệu quả. Việc phản ánh nhanh và chính xác thông tin là yếu tố cốt lõi của thị trường hiệu quả.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b6:23",
-      "task": "NEUR-TTV_b6",
-      "pid": "26ab21.160",
-      "quote": "Với một thị trường hiệu quả, thông tin được phản ánh vào trong giá cả một cách chuẩn xác và nhanh nhạy...",
-      "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T04:45:01.000Z",
-    "updated_at": "2026-11-13T04:45:01.000Z"
-  },
-  {
-    "_id": "6af65738abce93c17b9b8040",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "easy",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Giả thuyết bước ngẫu nhiên (RWH) nghiên cứu mối quan hệ giữa yếu tố nào?",
-      "options": [
-        "Giữa lãi suất ngân hàng và tỷ giá hối đoái trong ngắn hạn",
-        "Giữa giá cả trong quá khứ và giá tương lai của các tài sản",
-        "Giữa khối lượng giao dịch và biến động giá của cổ phiếu trong ngày",
-        "Giữa lợi nhuận doanh nghiệp và mức độ cổ tức chi trả cho cổ đông"
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "RWH nghiên cứu mối quan hệ giữa giá cả quá khứ và giá tương lai, cho thấy giá tương lai không phụ thuộc vào giá quá khứ. Các phương án sai vì RWH không tập trung vào lãi suất, khối lượng giao dịch hay lợi nhuận doanh nghiệp.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b8:5",
-      "task": "NEUR-TTV_b8",
-      "pid": "26ab21.162",
-      "quote": "giả thuyết về bước ngẫu nhiên (Random Walk Hypothesis - RWH)",
-      "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T10:55:01.000Z",
-    "updated_at": "2026-11-13T10:55:01.000Z"
-  },
-  {
-    "_id": "6af65864c7e8b8281a41b912",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Điều kiện cần và đủ để một thị trường vốn được coi là hiệu quả theo định nghĩa toàn diện của Malkiel là gì?",
-      "options": [
-        "Thị trường chỉ phản ánh các thông tin lịch sử về giá và lợi suất trong quá khứ của chứng khoán.",
-        "Thị trường phản ánh đầy đủ và chính xác tất cả thông tin có sẵn trong việc xác định giá chứng khoán.",
-        "Thị trường phản ánh các thông tin đã được công bố công chúng nhưng không bao gồm thông tin nội bộ.",
-        "Thị trường phản ánh các thông tin nội bộ của công ty phát hành trước khi công bố ra công chúng."
-      ]
-    },
-    "correct_index": 1,
-    "explanation": "Định nghĩa của Malkiel về thị trường hiệu quả yêu cầu phản ánh đầy đủ và chính xác tất cả thông tin có sẵn, bao gồm cả công bố và không công bố. Các phương án còn lại chỉ mô tả các dạng hiệu quả yếu hoặc trung bình, không phải định nghĩa toàn diện.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b13:21",
-      "task": "NEUR-TTV_b13",
-      "pid": "26ab21.164",
-      "quote": "Một thị trường vốn (cũng đúng cho thị trường chứng khoán) được cho là hiệu quả nếu nó phản ánh đầy đủ và chính xác tất cả các thông tin có sẵn trong việc xác định giá chứng khoán.",
-      "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T04:40:49.000Z",
-    "updated_at": "2026-11-14T04:40:49.000Z"
   },
   {
     "_id": "6af655940ceef742e2c36539",
@@ -3378,7 +3544,8 @@
       "pid": "26ab21.167",
       "quote": "không thể dự báo được giá chứng khoán trong tương lai hay là có thể kiếm được lợi nhuận vượt trội",
       "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.3. Các dạng thị trường hiệu quả (Yếu, Trung bình, Mạnh)"
     },
     "created_at": "2026-11-12T17:11:22.000Z",
     "updated_at": "2026-11-12T17:11:22.000Z"
@@ -3427,59 +3594,11 @@
       "pid": "26ab21.168",
       "quote": "Trong một thị trường hiệu quả dạng này, các nhà đầu tư khi ra quyết định dựa trên các thông tin sau khi nó được công bố sẽ không thu được lợi nhuận cao hơn mức trung bình",
       "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.3. Các dạng thị trường hiệu quả (Yếu, Trung bình, Mạnh)"
     },
     "created_at": "2026-11-12T21:45:01.000Z",
     "updated_at": "2026-11-12T21:45:01.000Z"
-  },
-  {
-    "_id": "6af74288d13baabe559fc507",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Vì sao một thị trường vốn hiệu quả có thể giúp người đầu tư yên tâm hơn khi ra quyết định?",
-      "options": [
-        "Vì thông tin được phản ánh đầy đủ vào giá, nhà đầu tư có cơ hội lựa chọn tự do mà ít lo rủi ro ngoài tầm kiểm soát",
-        "Vì thị trường hiệu quả đảm bảo giá cổ phiếu luôn tăng theo thời gian, nên nhà đầu tư không phải lo mất vốn",
-        "Vì chi phí giao dịch cao khiến nhà đầu tư ít phải ra quyết định nên tránh được rủi ro thị trường",
-        "Vì nhà nước can thiệp trực tiếp vào giá nên các nhà đầu tư không chịu rủi ro hệ thống"
-      ]
-    },
-    "correct_index": 0,
-    "explanation": "Trong thị trường hiệu quả, thông tin được phản ánh nhanh và chính xác vào giá, nhờ đó người đầu tư có nhiều cơ hội lựa chọn mà không lo bị rủi ro bất ngờ ngoài tầm kiểm soát. Phương án cho rằng giá luôn tăng là sai vì thị trường hiệu quả không đảm bảo lợi nhuận, còn chi phí giao dịch cao và can thiệp trực tiếp của nhà nước đều không phải đặc điểm của thị trường hiệu quả.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1012:35",
-      "task": "NEUR-TTV_b1012",
-      "pid": "26ab21.160",
-      "quote": "Người đầu tư luôn nghĩ rằng, họ đang được tự do lựa chọn cơ hội cho chính mình",
-      "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T06:35:42.000Z",
-    "updated_at": "2026-11-14T06:35:42.000Z"
   },
   {
     "_id": "6af656481a4d952d996dda81",
@@ -3525,59 +3644,11 @@
       "pid": "26ab21.170",
       "quote": "Thông tin thị trường chứng khoán rất đa dạng và phong phú, được chia theo nhiều nhóm tiêu chí khác nhau",
       "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.3. Các dạng thị trường hiệu quả (Yếu, Trung bình, Mạnh)"
     },
     "created_at": "2026-11-12T21:45:01.000Z",
     "updated_at": "2026-11-12T21:45:01.000Z"
-  },
-  {
-    "_id": "6af742c4f65adafbf5fb00b7",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Giả thuyết bước ngẫu nhiên (Random Walk) nghiên cứu mối quan hệ nào và tương ứng với dạng nào của EMH?",
-      "options": [
-        "Mối quan hệ giữa lãi suất và lạm phát, tương ứng EMH dạng trung bình",
-        "Mối quan hệ giữa lợi nhuận và rủi ro, tương ứng EMH dạng mạnh",
-        "Mối quan hệ giữa giá quá khứ và giá tương lai, tương ứng EMH dạng yếu",
-        "Mối quan hệ giữa cổ tức và giá cổ phiếu, tương ứng EMH dạng trung bình"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Giả thuyết bước ngẫu nhiên nghiên cứu mối quan hệ giữa giá trong quá khứ và giá tương lai, và ngày nay được xếp vào EMH dạng yếu. Các phương án còn lại gán sai đối tượng nghiên cứu hoặc dạng của EMH.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1013:14",
-      "task": "NEUR-TTV_b1013",
-      "pid": "26ab21.162",
-      "quote": "Cho đến những năm 1960, các tác giả đương đại đã chỉ ra những bằng chứng liên quan đến EMH chính là giả thuyết về bước ngẫu nhiên",
-      "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T07:30:46.000Z",
-    "updated_at": "2026-11-14T07:30:46.000Z"
   },
   {
     "_id": "6af65864056932dfa45ea010",
@@ -3623,108 +3694,11 @@
       "pid": "26ab21.166",
       "quote": "Tập thông tin dạng yếu: là tập thông tin chỉ bao hàm các dữ liệu lịch sử về loại chứng khoán đang phân tích, đó là các thông tin giá quá khứ, lợi suất, thu nhập... trong quá khứ.",
       "section": "3.4. Lý thuyết thị trường hiệu quả",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.4.3. Các dạng thị trường hiệu quả (Yếu, Trung bình, Mạnh)"
     },
     "created_at": "2026-11-14T04:40:49.000Z",
     "updated_at": "2026-11-14T04:40:49.000Z"
-  },
-  {
-    "_id": "6af7415c13a6b86022b79f79",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo lý thuyết Modigliani-Miller trong điều kiện không có thuế, việc tăng tỷ lệ nợ trong cơ cấu vốn sẽ ảnh hưởng thế nào đến chi phí vốn chủ sở hữu và giá trị doanh nghiệp?",
-      "options": [
-        "Chi phí vốn chủ sở hữu không đổi khi có nợ, nhưng giá trị doanh nghiệp giảm vì phải trả lãi",
-        "Chi phí vốn chủ sở hữu giảm hoàn toàn vì nợ rẻ hơn, nên giá trị doanh nghiệp tăng lên",
-        "Chi phí vốn chủ sở hữu tăng để bù đắp rủi ro tăng thêm, nên giá trị doanh nghiệp không thay đổi",
-        "Chi phí vốn chủ sở hữu giảm nhưng rủi ro tăng, nên giá trị doanh nghiệp giảm do bị vỡ nợ"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Trong lý thuyết Modigliani-Miller khi bỏ qua thuế, lợi ích của nợ rẻ hơn được cân bằng bởi chi phí vốn chủ sở hữu tăng lên do rủi ro tăng, nên giá trị doanh nghiệp không đổi. Phương án cho rằng chi phí vốn chủ sở hữu giảm bỏ qua tác động của rủi ro. Phương án cho rằng chi phí không đổi trái với lập luận về tỷ lệ vốn vay. Phương án dựa vào vỡ nợ đi ngoài giả định của lý thuyết.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1007:22",
-      "task": "NEUR-TTV_b1007",
-      "pid": "26ab21.176",
-      "quote": "Việc sử dụng nợ mang đến cho chủ sở hữu tỷ suất lợi tức cao hơn, nhưng lợi tức cao hơn này chính xác là những gì họ bù đắp cho nguy cơ tăng lên",
-      "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-14T00:25:55.000Z",
-    "updated_at": "2026-11-14T00:25:55.000Z"
-  },
-  {
-    "_id": "6af74120d4a1d5ae4c17c633",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Trong mô hình Modigliani và Miller, giả định thị trường vốn hoàn hảo bao gồm điều gì?",
-      "options": [
-        "Doanh nghiệp không được phép vay nợ và chỉ được dùng vốn chủ sở hữu để tài trợ hoạt động",
-        "Thị trường có thuế thu nhập doanh nghiệp cao và chi phí giao dịch lớn ảnh hưởng đến cấu trúc vốn",
-        "Lãi suất vay luôn cao hơn lãi suất cho vay để phản ánh rủi ro tín dụng của doanh nghiệp đi vay",
-        "Không có chi phí giao dịch, lãi suất vay bằng lãi suất cho vay và việc đánh thuế được bỏ qua"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Thị trường vốn hoàn hảo trong mô hình MM không có chi phí giao dịch, tỷ lệ vay bằng tỷ lệ cho vay và việc đánh thuế được bỏ qua. Các phương án còn lại mô tả những điều kiện trái với giả định của mô hình.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1006:3",
-      "task": "NEUR-TTV_b1006",
-      "pid": "26ab21.175",
-      "quote": "Họ giả định là thị trường vốn là hoàn hảo, vì vậy sẽ không có các chi phí giao dịch và tỷ lệ vay giống như tỷ lệ cho vay",
-      "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T23:36:00.000Z",
-    "updated_at": "2026-11-13T23:36:00.000Z"
   },
   {
     "_id": "6af65738bc82403c8807c649",
@@ -3770,7 +3744,8 @@
       "pid": "26ab21.172",
       "quote": "một nhà đầu tư có thể kiếm lợi phi rủi ro bằng cách mua một khoản đầu tư với tỷ suất sinh lợi kỳ vọng cao hơn",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.1. Lý thuyết kinh doanh chênh lệch (APT)"
     },
     "created_at": "2026-11-13T10:55:01.000Z",
     "updated_at": "2026-11-13T10:55:01.000Z"
@@ -3819,7 +3794,8 @@
       "pid": "26ab21.173",
       "quote": "APT mô tả cơ chế nhờ đó nhà đầu tư thực hiện kinh doanh chênh lệch sẽ mang một tài sản từ chỗ bị định giá sai theo mô hình APT trở lại đúng trên đường thẳng APT",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.1. Lý thuyết kinh doanh chênh lệch (APT)"
     },
     "created_at": "2026-11-13T10:55:01.000Z",
     "updated_at": "2026-11-13T10:55:01.000Z"
@@ -3868,7 +3844,8 @@
       "pid": "26ab21.172",
       "quote": "nhà đầu tư đã nắm giữ một danh mục được đa dạng hóa tốt",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.1. Lý thuyết kinh doanh chênh lệch (APT)"
     },
     "created_at": "2026-11-13T10:55:01.000Z",
     "updated_at": "2026-11-13T10:55:01.000Z"
@@ -3917,10 +3894,261 @@
       "pid": "26ab21.173",
       "quote": "APT mô tả cơ chế nhờ đó nhà đầu tư thực hiện kinh doanh chênh lệch sẽ mang một tài sản từ chỗ bị định giá sai theo mô hình APT trở lại đúng trên đường thẳng APT",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.1. Lý thuyết kinh doanh chênh lệch (APT)"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
+  },
+  {
+    "_id": "6af65738344acc19397b689c",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "easy",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Lý thuyết kinh doanh chênh lệch (APT) dựa trên mối quan hệ nào giữa các biến số?",
+      "options": [
+        "Mối quan hệ giữa lãi suất ngân hàng và tỷ lệ lạm phát của nền kinh tế",
+        "Mối quan hệ giữa giá cổ phiếu và số lượng cổ phiếu lưu hành trên thị trường",
+        "Mối quan hệ giữa tỷ suất sinh lợi kỳ vọng và các hệ số beta nhân tố",
+        "Mối quan hệ giữa lợi nhuận ròng và tổng tài sản của doanh nghiệp"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "APT thiết lập mối quan hệ giữa tỷ suất sinh lợi kỳ vọng của chứng khoán với các hệ số beta nhân tố. Các phương án sai vì không dựa trên số lượng cổ phiếu, lãi suất ngân hàng hay lợi nhuận ròng và tài sản.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b8:10",
+      "task": "NEUR-TTV_b8",
+      "pid": "26ab21.173",
+      "quote": "công thức thể hiện mối quan hệ giữa tỷ suất sinh lợi kỳ vọng của chứng khoán với các hệ số beta nhân tố",
+      "section": "3.5. Một số lý thuyết khác",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.1. Lý thuyết kinh doanh chênh lệch (APT)"
+    },
+    "created_at": "2026-11-13T10:55:01.000Z",
+    "updated_at": "2026-11-13T10:55:01.000Z"
+  },
+  {
+    "_id": "6af65738f64e29ec3065708b",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Mục tiêu chính của hoạt động kinh doanh chênh lệch theo mô hình APT là gì?",
+      "options": [
+        "Xác định mối quan hệ giữa tỷ suất sinh lợi kỳ vọng và các hệ số beta nhân tố",
+        "Đảm bảo rằng mọi nhà đầu tư đều nhận được lợi nhuận phi rủi ro tuyệt đối",
+        "Giúp các doanh nghiệp giảm thiểu rủi ro riêng có thông qua đa dạng hóa danh mục",
+        "Tìm kiếm lợi nhuận từ tình trạng mất cân bằng giữa các thị trường"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "APT mô tả kinh doanh chênh lệch là tìm kiếm lợi nhuận từ sự mất cân bằng giữa các thị trường. Phương án hai sai vì lợi nhuận phi rủi ro chỉ là kỳ vọng trong một số trường hợp, phương án ba là kết quả của đa dạng hóa chứ không phải mục tiêu của kinh doanh chênh lệch, phương án bốn là cơ sở lý thuyết chứ không phải mục tiêu hành động.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b8:31",
+      "task": "NEUR-TTV_b8",
+      "pid": "26ab21.172",
+      "quote": "APT mô tả kinh doanh chênh lệch là việc thực hiện tìm kiếm lợi nhuận từ tình trạng mất cân bằng",
+      "section": "3.5. Một số lý thuyết khác",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.1. Lý thuyết kinh doanh chênh lệch (APT)"
+    },
+    "created_at": "2026-11-13T10:55:01.000Z",
+    "updated_at": "2026-11-13T10:55:01.000Z"
+  },
+  {
+    "_id": "6af65738a8a1a898679ac702",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Điểm khác biệt cơ bản giữa kinh doanh chênh lệch đúng nghĩa và kinh doanh chênh lệch APT là gì?",
+      "options": [
+        "Kinh doanh chênh lệch đúng nghĩa chỉ xảy ra khi có sự biến động giá lớn trên thị trường",
+        "Kinh doanh chênh lệch đúng nghĩa chỉ áp dụng cho thị trường trái phiếu, không áp dụng cho cổ phiếu",
+        "Kinh doanh chênh lệch APT yêu cầu nhà đầu tư phải nắm giữ danh mục không đa dạng hóa",
+        "Kinh doanh chênh lệch APT mang lại mức tưởng thưởng kỳ vọng dương, không phải bảo đảm tuyệt đối"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Khác với kinh doanh chênh lệch đúng nghĩa mang lại lợi nhuận bảo đảm, APT chỉ mang lại mức tưởng thưởng kỳ vọng dương. Các phương án sai vì không giới hạn ở trái phiếu, không yêu cầu danh mục không đa dạng, và không phụ thuộc vào biến động giá lớn.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b8:11",
+      "task": "NEUR-TTV_b8",
+      "pid": "26ab21.173",
+      "quote": "kinh doanh chênh lệch APT được mô tả bên dưới, nhà đầu tư lại chỉ có mức tưởng thưởng kỳ vọng dương",
+      "section": "3.5. Một số lý thuyết khác",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.1. Lý thuyết kinh doanh chênh lệch (APT)"
+    },
+    "created_at": "2026-11-13T10:55:01.000Z",
+    "updated_at": "2026-11-13T10:55:01.000Z"
+  },
+  {
+    "_id": "6af7415c13a6b86022b79f79",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "hard",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo lý thuyết Modigliani-Miller trong điều kiện không có thuế, việc tăng tỷ lệ nợ trong cơ cấu vốn sẽ ảnh hưởng thế nào đến chi phí vốn chủ sở hữu và giá trị doanh nghiệp?",
+      "options": [
+        "Chi phí vốn chủ sở hữu không đổi khi có nợ, nhưng giá trị doanh nghiệp giảm vì phải trả lãi",
+        "Chi phí vốn chủ sở hữu giảm hoàn toàn vì nợ rẻ hơn, nên giá trị doanh nghiệp tăng lên",
+        "Chi phí vốn chủ sở hữu tăng để bù đắp rủi ro tăng thêm, nên giá trị doanh nghiệp không thay đổi",
+        "Chi phí vốn chủ sở hữu giảm nhưng rủi ro tăng, nên giá trị doanh nghiệp giảm do bị vỡ nợ"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Trong lý thuyết Modigliani-Miller khi bỏ qua thuế, lợi ích của nợ rẻ hơn được cân bằng bởi chi phí vốn chủ sở hữu tăng lên do rủi ro tăng, nên giá trị doanh nghiệp không đổi. Phương án cho rằng chi phí vốn chủ sở hữu giảm bỏ qua tác động của rủi ro. Phương án cho rằng chi phí không đổi trái với lập luận về tỷ lệ vốn vay. Phương án dựa vào vỡ nợ đi ngoài giả định của lý thuyết.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1007:22",
+      "task": "NEUR-TTV_b1007",
+      "pid": "26ab21.176",
+      "quote": "Việc sử dụng nợ mang đến cho chủ sở hữu tỷ suất lợi tức cao hơn, nhưng lợi tức cao hơn này chính xác là những gì họ bù đắp cho nguy cơ tăng lên",
+      "section": "3.5. Một số lý thuyết khác",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
+    },
+    "created_at": "2026-11-14T00:25:55.000Z",
+    "updated_at": "2026-11-14T00:25:55.000Z"
+  },
+  {
+    "_id": "6af74120d4a1d5ae4c17c633",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_3",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Trong mô hình Modigliani và Miller, giả định thị trường vốn hoàn hảo bao gồm điều gì?",
+      "options": [
+        "Doanh nghiệp không được phép vay nợ và chỉ được dùng vốn chủ sở hữu để tài trợ hoạt động",
+        "Thị trường có thuế thu nhập doanh nghiệp cao và chi phí giao dịch lớn ảnh hưởng đến cấu trúc vốn",
+        "Lãi suất vay luôn cao hơn lãi suất cho vay để phản ánh rủi ro tín dụng của doanh nghiệp đi vay",
+        "Không có chi phí giao dịch, lãi suất vay bằng lãi suất cho vay và việc đánh thuế được bỏ qua"
+      ]
+    },
+    "correct_index": 3,
+    "explanation": "Thị trường vốn hoàn hảo trong mô hình MM không có chi phí giao dịch, tỷ lệ vay bằng tỷ lệ cho vay và việc đánh thuế được bỏ qua. Các phương án còn lại mô tả những điều kiện trái với giả định của mô hình.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b1006:3",
+      "task": "NEUR-TTV_b1006",
+      "pid": "26ab21.175",
+      "quote": "Họ giả định là thị trường vốn là hoàn hảo, vì vậy sẽ không có các chi phí giao dịch và tỷ lệ vay giống như tỷ lệ cho vay",
+      "section": "3.5. Một số lý thuyết khác",
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
+    },
+    "created_at": "2026-11-13T23:36:00.000Z",
+    "updated_at": "2026-11-13T23:36:00.000Z"
   },
   {
     "_id": "6af7415cc235d698f205d678",
@@ -3966,7 +4194,8 @@
       "pid": "26ab21.176",
       "quote": "Giả định là không có việc đánh thuế: đây là vấn đề quan trọng và một trong những thuận lợi then chốt của nợ",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
     },
     "created_at": "2026-11-14T00:25:55.000Z",
     "updated_at": "2026-11-14T00:25:55.000Z"
@@ -4015,7 +4244,8 @@
       "pid": "26ab21.178",
       "quote": "Một danh mục đầu tư với 60 chứng khoán trong cùng một ngành đường sắt, lấy ví dụ, có thể không được xem là đa dạng bằng một danh mục với độ lớn tương tự nhưng có một vài cổ phiếu ngành đường sắt, năng lượng, khai khoáng và sản xuất",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
     },
     "created_at": "2026-11-13T07:45:01.000Z",
     "updated_at": "2026-11-13T07:45:01.000Z"
@@ -4064,59 +4294,11 @@
       "pid": "26ab21.175",
       "quote": "Họ giả định là thị trường vốn là hoàn hảo, vì vậy sẽ không có các chi phí giao dịch",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
     },
     "created_at": "2026-11-13T23:36:00.000Z",
     "updated_at": "2026-11-13T23:36:00.000Z"
-  },
-  {
-    "_id": "6af65738344acc19397b689c",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "easy",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Lý thuyết kinh doanh chênh lệch (APT) dựa trên mối quan hệ nào giữa các biến số?",
-      "options": [
-        "Mối quan hệ giữa lãi suất ngân hàng và tỷ lệ lạm phát của nền kinh tế",
-        "Mối quan hệ giữa giá cổ phiếu và số lượng cổ phiếu lưu hành trên thị trường",
-        "Mối quan hệ giữa tỷ suất sinh lợi kỳ vọng và các hệ số beta nhân tố",
-        "Mối quan hệ giữa lợi nhuận ròng và tổng tài sản của doanh nghiệp"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "APT thiết lập mối quan hệ giữa tỷ suất sinh lợi kỳ vọng của chứng khoán với các hệ số beta nhân tố. Các phương án sai vì không dựa trên số lượng cổ phiếu, lãi suất ngân hàng hay lợi nhuận ròng và tài sản.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b8:10",
-      "task": "NEUR-TTV_b8",
-      "pid": "26ab21.173",
-      "quote": "công thức thể hiện mối quan hệ giữa tỷ suất sinh lợi kỳ vọng của chứng khoán với các hệ số beta nhân tố",
-      "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T10:55:01.000Z",
-    "updated_at": "2026-11-13T10:55:01.000Z"
   },
   {
     "_id": "6af655d096c0166226e2f085",
@@ -4162,59 +4344,11 @@
       "pid": "26ab21.176",
       "quote": "Giả định là không có việc đánh thuế: đây là vấn đề quan trọng và một trong những thuận lợi then chốt của nợ là việc giảm nhẹ thuế cho những chi tiêu tiền lãi.",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
     },
     "created_at": "2026-11-12T17:11:22.000Z",
     "updated_at": "2026-11-12T17:11:22.000Z"
-  },
-  {
-    "_id": "6af65738f64e29ec3065708b",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Mục tiêu chính của hoạt động kinh doanh chênh lệch theo mô hình APT là gì?",
-      "options": [
-        "Xác định mối quan hệ giữa tỷ suất sinh lợi kỳ vọng và các hệ số beta nhân tố",
-        "Đảm bảo rằng mọi nhà đầu tư đều nhận được lợi nhuận phi rủi ro tuyệt đối",
-        "Giúp các doanh nghiệp giảm thiểu rủi ro riêng có thông qua đa dạng hóa danh mục",
-        "Tìm kiếm lợi nhuận từ tình trạng mất cân bằng giữa các thị trường"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "APT mô tả kinh doanh chênh lệch là tìm kiếm lợi nhuận từ sự mất cân bằng giữa các thị trường. Phương án hai sai vì lợi nhuận phi rủi ro chỉ là kỳ vọng trong một số trường hợp, phương án ba là kết quả của đa dạng hóa chứ không phải mục tiêu của kinh doanh chênh lệch, phương án bốn là cơ sở lý thuyết chứ không phải mục tiêu hành động.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b8:31",
-      "task": "NEUR-TTV_b8",
-      "pid": "26ab21.172",
-      "quote": "APT mô tả kinh doanh chênh lệch là việc thực hiện tìm kiếm lợi nhuận từ tình trạng mất cân bằng",
-      "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T10:55:01.000Z",
-    "updated_at": "2026-11-13T10:55:01.000Z"
   },
   {
     "_id": "6af7406c5b5ac13dc183f32c",
@@ -4260,7 +4394,8 @@
       "pid": "26ab21.177",
       "quote": "Năm 1963, Modilligani và Miller đưa ra một nghiên cứu tiếp theo",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
     },
     "created_at": "2026-11-13T19:50:39.000Z",
     "updated_at": "2026-11-13T19:50:39.000Z"
@@ -4309,59 +4444,11 @@
       "pid": "26ab21.175",
       "quote": "chi phí vốn bình quân gia quyền (WACC) giống nhau ở mọi mức độ tỷ lệ giữa vốn nợ và vốn chủ sở hữu",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
     },
     "created_at": "2026-11-13T23:36:00.000Z",
     "updated_at": "2026-11-13T23:36:00.000Z"
-  },
-  {
-    "_id": "6af65738a8a1a898679ac702",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_3",
-    "level": "hard",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Điểm khác biệt cơ bản giữa kinh doanh chênh lệch đúng nghĩa và kinh doanh chênh lệch APT là gì?",
-      "options": [
-        "Kinh doanh chênh lệch đúng nghĩa chỉ xảy ra khi có sự biến động giá lớn trên thị trường",
-        "Kinh doanh chênh lệch đúng nghĩa chỉ áp dụng cho thị trường trái phiếu, không áp dụng cho cổ phiếu",
-        "Kinh doanh chênh lệch APT yêu cầu nhà đầu tư phải nắm giữ danh mục không đa dạng hóa",
-        "Kinh doanh chênh lệch APT mang lại mức tưởng thưởng kỳ vọng dương, không phải bảo đảm tuyệt đối"
-      ]
-    },
-    "correct_index": 3,
-    "explanation": "Khác với kinh doanh chênh lệch đúng nghĩa mang lại lợi nhuận bảo đảm, APT chỉ mang lại mức tưởng thưởng kỳ vọng dương. Các phương án sai vì không giới hạn ở trái phiếu, không yêu cầu danh mục không đa dạng, và không phụ thuộc vào biến động giá lớn.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b8:11",
-      "task": "NEUR-TTV_b8",
-      "pid": "26ab21.173",
-      "quote": "kinh doanh chênh lệch APT được mô tả bên dưới, nhà đầu tư lại chỉ có mức tưởng thưởng kỳ vọng dương",
-      "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
-    },
-    "created_at": "2026-11-13T10:55:01.000Z",
-    "updated_at": "2026-11-13T10:55:01.000Z"
   },
   {
     "_id": "6af65738044b49a87bb5f814",
@@ -4407,7 +4494,8 @@
       "pid": "26ab21.177",
       "quote": "Sử dụng nợ càng cao thì giá trị doanh nghiệp càng tăng và gia tăng đến tối đa khi doanh nghiệp được tài trợ 100% nợ",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
     },
     "created_at": "2026-11-13T10:55:01.000Z",
     "updated_at": "2026-11-13T10:55:01.000Z"
@@ -4456,7 +4544,8 @@
       "pid": "26ab21.177",
       "quote": "Tổng giá trị của doanh nghiệp sử dụng nợ bằng tổng giá trị của doanh nghiệp không sử dụng nợ",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
     },
     "created_at": "2026-11-13T10:55:01.000Z",
     "updated_at": "2026-11-13T10:55:01.000Z"
@@ -4505,7 +4594,8 @@
       "pid": "26ab21.176",
       "quote": "Nguy cơ trong lý thuyết của MM được tính toán hoàn toàn bởi tính biến đổi của các luồng tiền.",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
     },
     "created_at": "2026-11-12T17:11:22.000Z",
     "updated_at": "2026-11-12T17:11:22.000Z"
@@ -4554,7 +4644,8 @@
       "pid": "26ab21.176",
       "quote": "và Miler chỉ ra rằng những tác động này cân bằng một cách chính xác",
       "section": "3.5. Một số lý thuyết khác",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "3.5.2. Lý thuyết cấu trúc vốn hiện đại (Học thuyết MM)"
     },
     "created_at": "2026-11-14T00:25:55.000Z",
     "updated_at": "2026-11-14T00:25:55.000Z"

@@ -43,7 +43,8 @@
       "pid": "26ab21.670",
       "quote": "Tín thác đầu tư chứng khoán là việc đầu tư một tài sản đã được ủy thác của Quỹ đầu tư theo mô hình tín thác",
       "section": "9.2. Phân loại quỹ đầu tư chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "9.2. Phân loại quỹ đầu tư chứng khoán"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -102,66 +103,8 @@
         "score": 4,
         "old_score": null,
         "of": "neur-gen-2026-11:NEUR-TTV_b2018:25"
-      }
-    },
-    "created_at": "2026-11-25T14:38:52.000Z",
-    "updated_at": "2026-11-25T14:38:52.000Z"
-  },
-  {
-    "_id": "6af82acc33e5f4efe635d260",
-    "set_id": null,
-    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
-    "book_id": [
-      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
-    ],
-    "subject_id": "6af653007e76483df139f490",
-    "chapter_id": "chuong_9",
-    "level": "medium",
-    "bloom_level": null,
-    "difficulty": 0,
-    "question_type": "mcq_single",
-    "content": {
-      "image": null,
-      "code": null,
-      "question": "Theo quy định về hồ sơ thành lập công ty quản lý quỹ đầu tư chứng khoán, khi cổ đông sáng lập là pháp nhân góp từ 10% vốn điều lệ đã góp trở lên, tài liệu nào sau đây KHÔNG thuộc danh mục hồ sơ bắt buộc phải nộp kèm?",
-      "options": [
-        "Dự thảo điều lệ công ty đề nghị cấp giấy phép thành lập",
-        "Bản sao báo cáo tài chính năm gần nhất của pháp nhân đó, có xác nhận của tổ chức kiểm toán độc lập",
-        "Bản xác nhận số dư tài khoản ngân hàng của cổ đông sáng lập trong sáu tháng gần nhất",
-        "Giấy chứng nhận đăng ký kinh doanh của pháp nhân tham gia góp vốn thành lập công ty"
-      ]
-    },
-    "correct_index": 2,
-    "explanation": "Hồ sơ bắt buộc gồm báo cáo tài chính năm gần nhất có xác nhận kiểm toán độc lập đối với pháp nhân góp vốn từ 10% trở lên, Giấy chứng nhận đăng ký kinh doanh của pháp nhân, dự thảo điều lệ và phương án hoạt động ba năm đầu. Xác nhận số dư tài khoản ngân hàng không nằm trong danh mục này nên là tài liệu cần loại trừ.",
-    "approved": true,
-    "approved_by": null,
-    "approved_at": null,
-    "source": "ai-generated",
-    "is_visible_for_practice": true,
-    "status": "published",
-    "lang": "vi",
-    "deleted_at": null,
-    "created_via_api_client": null,
-    "external_id": null,
-    "tags": [],
-    "gen_tag": "neur-gen-2026-11",
-    "metadata": {
-      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2003:40",
-      "task": "NEUR-TTV_b2003",
-      "pid": "26ab21.693",
-      "quote": "+ Bản sao Báo cáo tài chính năm gần nhất có xác nhận của tổ chức",
-      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
-      "rewrite": {
-        "by": "claude-haiku-5-5",
-        "tier": "ok",
-        "src": "consensus-fix-20261123",
-        "mode": "fix",
-        "at": "2026-11-25T14:38:52.000Z",
-        "score": 2,
-        "old_score": null,
-        "of": "neur-gen-2026-11:NEUR-TTV_b2003:40"
-      }
+      },
+      "subsection": "9.2. Phân loại quỹ đầu tư chứng khoán"
     },
     "created_at": "2026-11-25T14:38:52.000Z",
     "updated_at": "2026-11-25T14:38:52.000Z"
@@ -210,7 +153,8 @@
       "pid": "26ab21.690",
       "quote": "Chia tách, hợp nhất, sáp nhập, giải thể quỹ đầu tư chứng khoán",
       "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "9.3.2.1. Cơ chế quản lý quỹ: Nhà đầu tư"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -259,7 +203,8 @@
       "pid": "26ab21.690",
       "quote": "Quyết định các thay đổi cơ bản trong chính sách đầu tư, phương án phân phối lợi nhuận",
       "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "9.3.2.1. Cơ chế quản lý quỹ: Nhà đầu tư"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -308,7 +253,8 @@
       "pid": "26ab21.690",
       "quote": "Thông qua các báo cáo về tình hình tài chính, tài sản và hoạt động hàng năm của quỹ đầu tư chứng khoán",
       "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "9.3.2.1. Cơ chế quản lý quỹ: Nhà đầu tư"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -357,7 +303,8 @@
       "pid": "26ab21.690",
       "quote": "Quyết định các thay đổi cơ bản trong chính sách đầu tư, phương án phân phối lợi nhuận, mục tiêu đầu tư của quỹ đầu tư chứng khoán và giải thể quỹ đầu tư chứng khoán.",
       "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "9.3.2.1. Cơ chế quản lý quỹ: Nhà đầu tư"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -416,7 +363,8 @@
         "score": 2,
         "old_score": null,
         "of": "neur-gen-2026-11:NEUR-TTV_b3000:16"
-      }
+      },
+      "subsection": "9.3.2.1. Cơ chế quản lý quỹ: Nhà đầu tư"
     },
     "created_at": "2026-11-25T14:38:52.000Z",
     "updated_at": "2026-11-25T14:38:52.000Z"
@@ -465,7 +413,8 @@
       "pid": "26ab21.690",
       "quote": "Quyết định sửa đổi, bổ sung Điều lệ quỹ đầu tư chứng khoán, hợp đồng giám sát, quyết định việc niêm yết chứng chỉ quỹ đầu tư của quỹ đầu tư dạng đóng.",
       "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "9.3.2.1. Cơ chế quản lý quỹ: Nhà đầu tư"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -514,7 +463,8 @@
       "pid": "26ab21.690",
       "quote": "Quyết định thay đổi công ty quản lý quỹ đầu tư chứng khoán, ngân hàng giám sát.",
       "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "9.3.2.1. Cơ chế quản lý quỹ: Nhà đầu tư"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -563,7 +513,8 @@
       "pid": "26ab21.690",
       "quote": "Quyết định sửa đổi, bổ sung Điều lệ quỹ đầu tư chứng khoán, hợp đồng giám sát, quyết định việc niêm yết chứng chỉ quỹ đầu tư của quỹ đầu tư dạng đóng.",
       "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "9.3.2.1. Cơ chế quản lý quỹ: Nhà đầu tư"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
@@ -612,9 +563,70 @@
       "pid": "26ab21.690",
       "quote": "Quyết định thay đổi công ty quản lý quỹ đầu tư chứng khoán, ngân hàng giám sát.",
       "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
-      "generator": "qwen3.5-35b-a3b-int4"
+      "generator": "qwen3.5-35b-a3b-int4",
+      "subsection": "9.3.2.1. Cơ chế quản lý quỹ: Nhà đầu tư"
     },
     "created_at": "2026-11-15T02:15:21.000Z",
     "updated_at": "2026-11-15T02:15:21.000Z"
+  },
+  {
+    "_id": "6af82acc33e5f4efe635d260",
+    "set_id": null,
+    "set_title": "Thị trường vốn - Ngân hàng câu hỏi (NEU Reader)",
+    "book_id": [
+      "26ab21dd-98c5-4f6a-a131-e6f2bc0e4d44"
+    ],
+    "subject_id": "6af653007e76483df139f490",
+    "chapter_id": "chuong_9",
+    "level": "medium",
+    "bloom_level": null,
+    "difficulty": 0,
+    "question_type": "mcq_single",
+    "content": {
+      "image": null,
+      "code": null,
+      "question": "Theo quy định về hồ sơ thành lập công ty quản lý quỹ đầu tư chứng khoán, khi cổ đông sáng lập là pháp nhân góp từ 10% vốn điều lệ đã góp trở lên, tài liệu nào sau đây KHÔNG thuộc danh mục hồ sơ bắt buộc phải nộp kèm?",
+      "options": [
+        "Dự thảo điều lệ công ty đề nghị cấp giấy phép thành lập",
+        "Bản sao báo cáo tài chính năm gần nhất của pháp nhân đó, có xác nhận của tổ chức kiểm toán độc lập",
+        "Bản xác nhận số dư tài khoản ngân hàng của cổ đông sáng lập trong sáu tháng gần nhất",
+        "Giấy chứng nhận đăng ký kinh doanh của pháp nhân tham gia góp vốn thành lập công ty"
+      ]
+    },
+    "correct_index": 2,
+    "explanation": "Hồ sơ bắt buộc gồm báo cáo tài chính năm gần nhất có xác nhận kiểm toán độc lập đối với pháp nhân góp vốn từ 10% trở lên, Giấy chứng nhận đăng ký kinh doanh của pháp nhân, dự thảo điều lệ và phương án hoạt động ba năm đầu. Xác nhận số dư tài khoản ngân hàng không nằm trong danh mục này nên là tài liệu cần loại trừ.",
+    "approved": true,
+    "approved_by": null,
+    "approved_at": null,
+    "source": "ai-generated",
+    "is_visible_for_practice": true,
+    "status": "published",
+    "lang": "vi",
+    "deleted_at": null,
+    "created_via_api_client": null,
+    "external_id": null,
+    "tags": [],
+    "gen_tag": "neur-gen-2026-11",
+    "metadata": {
+      "neur_key": "neur-gen-2026-11:NEUR-TTV_b2003:40",
+      "task": "NEUR-TTV_b2003",
+      "pid": "26ab21.693",
+      "quote": "+ Bản sao Báo cáo tài chính năm gần nhất có xác nhận của tổ chức",
+      "section": "9.3. Chiến lược đầu tư và cơ chế quản lý quỹ đầu tư chứng khoán",
+      "generator": "qwen3.5-35b-a3b-int4+haiku-5-5-rewrite",
+      "rewrite": {
+        "by": "claude-haiku-5-5",
+        "tier": "ok",
+        "src": "consensus-fix-20261123",
+        "mode": "fix",
+        "at": "2026-11-25T14:38:52.000Z",
+        "score": 2,
+        "old_score": null,
+        "of": "neur-gen-2026-11:NEUR-TTV_b2003:40"
+      },
+      "subsection": "9.3.2.2–9.3.3. Công ty quản lý quỹ, ngân hàng giám sát & giải thể"
+    },
+    "created_at": "2026-11-25T14:38:52.000Z",
+    "updated_at": "2026-11-25T14:38:52.000Z"
   }
 ]

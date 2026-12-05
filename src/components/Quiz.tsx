@@ -1208,12 +1208,12 @@ export default function Quiz({
                 <div className="font-sans text-sm sm:text-[15px] leading-relaxed font-medium bg-surface-soft border-2 sm:border-[3px] border-ink p-4 sm:p-5 shadow-[4px_4px_0px_0px_#141D26] rounded-none">
                   <ContentRenderer content={currentQuestion.explanation} />
 
-                  {(currentQuestion.knowledge_area || currentQuestion.quote) && (
+                  {(currentQuestion.subsection || currentQuestion.knowledge_area || currentQuestion.quote) && (
                     <div className="mt-4 pt-4 border-t-2 border-ink/20 text-sm flex flex-col gap-2">
-                      {currentQuestion.knowledge_area && (
+                      {(currentQuestion.subsection || currentQuestion.knowledge_area) && (
                         <div className="flex flex-wrap gap-2 items-center">
                           <span className="font-bold">Chủ đề:</span>
-                          <span>{currentQuestion.knowledge_area}</span>
+                          <span>{currentQuestion.subsection || currentQuestion.knowledge_area}</span>
                         </div>
                       )}
                       {currentQuestion.quote && (

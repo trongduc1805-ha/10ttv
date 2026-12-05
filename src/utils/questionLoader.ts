@@ -54,6 +54,9 @@ function mapRawQuestion(raw: RawNeuQuestion, chapterNumber: number, index: numbe
   const normalizedSection = raw.metadata?.section
     ? raw.metadata.section.replace(/\s+/g, ' ').trim()
     : undefined;
+  const normalizedSubsection = raw.metadata?.subsection
+    ? raw.metadata.subsection.replace(/\s+/g, ' ').trim()
+    : undefined;
 
   return {
     id: index + 1,
@@ -63,6 +66,7 @@ function mapRawQuestion(raw: RawNeuQuestion, chapterNumber: number, index: numbe
     bloom_level: raw.bloom_level || undefined,
     question_type: raw.question_type || undefined,
     knowledge_area: normalizedSection,
+    subsection: normalizedSubsection,
     quote: raw.metadata?.quote?.trim() || undefined,
     image: raw.content?.image || null,
     content: questionText,
@@ -95,7 +99,9 @@ export function loadChapters(): Chapter[] {
     return {
       chapter: chapterNumber,
       chapter_title: catalog ? `Chương ${chapterNumber}: ${catalog.title}` : `Chương ${chapterNumber}`,
-      knowledge_map: catalog ? { topics: catalog.sections } : undefined,
+      knowledge_map: catalog
+        ? { topics: catalog.sections, groups: catalog.groups }
+        : undefined,
       questions,
     };
   });
