@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ttv-srs-cache-v5';
+const CACHE_NAME = 'ttv-srs-cache-v6';
 const STATIC_ASSETS = [
   '/',
   '/index.html',

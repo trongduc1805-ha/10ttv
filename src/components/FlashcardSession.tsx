@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import {
   AudioPreferences,
   Question,
@@ -13,6 +13,7 @@ import AudioControlsBar from './AudioControlsBar';
 import PdfViewerModal from './PdfViewerModal';
 import { audioEngine, AudioStateSnapshot } from '../utils/audioEngine';
 import { useLongPressSpeak } from '../utils/useLongPressSpeak';
+import { RemoteCommand, RemoteStatePayload } from '../utils/remoteBridge';
 import {
   clearSavedSession,
   computeNextIntervalMinutes,
@@ -31,6 +32,8 @@ interface FlashcardSessionProps {
   srsRecords: Record<string, QuestionSrsRecord>;
   scheduleConfig: SrsScheduleConfig;
   onSrsUpdated: (next: Record<string, QuestionSrsRecord>) => void;
+  onRemoteStateChange?: (state: RemoteStatePayload) => void;
+  registerRemoteCommandHandler?: (handler: ((cmd: RemoteCommand) => void) | null) => void;
   onBack: () => void;
 }
 
@@ -44,6 +47,8 @@ export default function FlashcardSession({
   srsRecords,
   scheduleConfig,
   onSrsUpdated,
+  onRemoteStateChange,
+  registerRemoteCommandHandler,
   onBack,
 }: FlashcardSessionProps) {
   const [queue, setQueue] = useState<Question[]>(initialQuestions);
@@ -267,6 +272,111 @@ export default function FlashcardSession({
     }
     setIsFlipped(false);
   };
+
+  // Sync Flashcard state to paired Phone Remote
+  useEffect(() => {
+    if (!onRemoteStateChange) return;
+    if (!currentQuestion) {
+      onRemoteStateChange({
+        mode: 'flashcard',
+        sessionTitle: title,
+        questionIndex: completedCount,
+        totalQuestions: initialTotal,
+        questionText: '',
+        options: {},
+        selectedOption: null,
+        correctAnswer: null,
+        isCorrect: null,
+        isFlipped: false,
+        isFinished: initialTotal > 0,
+        isSpeaking: audioState.isSpeaking,
+        updatedAt: Date.now(),
+      });
+      return;
+    }
+
+    const prevRecord = srsRecords[currentQuestion.uid];
+    const r1 = computeNextIntervalMinutes(prevRecord, 1, false, scheduleConfig);
+    const r2 = computeNextIntervalMinutes(prevRecord, 2, false, scheduleConfig);
+    const r3 = computeNextIntervalMinutes(prevRecord, 3, true, scheduleConfig);
+    const r4 = computeNextIntervalMinutes(prevRecord, 4, true, scheduleConfig);
+
+    onRemoteStateChange({
+      mode: 'flashcard',
+      sessionTitle: title,
+      questionIndex: Math.min(completedCount, Math.max(initialTotal - 1, 0)),
+      totalQuestions: initialTotal,
+      questionId: currentQuestion.id,
+      questionUid: currentQuestion.uid,
+      subsection: currentQuestion.subsection || currentQuestion.knowledge_area,
+      questionText: frontText,
+      options: currentQuestion.options || {},
+      selectedOption: null,
+      correctAnswer: correctKey,
+      isCorrect: null,
+      explanation: currentQuestion.explanation,
+      isFlipped,
+      isFinished: false,
+      isSpeaking: audioState.isSpeaking,
+      srsIntervals: {
+        1: formatMinutesLabel(r1),
+        2: formatMinutesLabel(r2),
+        3: formatMinutesLabel(r3),
+        4: formatMinutesLabel(r4),
+      },
+      updatedAt: Date.now(),
+    });
+  }, [
+    onRemoteStateChange,
+    currentQuestion,
+    frontText,
+    correctKey,
+    isFlipped,
+    completedCount,
+    initialTotal,
+    title,
+    audioState.isSpeaking,
+    srsRecords,
+    scheduleConfig,
+  ]);
+
+  const remoteHandlerRef = useRef<(cmd: RemoteCommand) => void>(() => {});
+  remoteHandlerRef.current = (cmd: RemoteCommand) => {
+    if (!currentQuestion) return;
+    switch (cmd.action) {
+      case 'flip_card':
+        handleFlip();
+        break;
+      case 'rate_srs':
+        handleRate(cmd.level);
+        break;
+      case 'speak_question':
+        audioEngine.unlockAndResume().catch(() => {});
+        audioEngine.speakText(frontText).catch(() => {});
+        break;
+      case 'speak_answer':
+        if (correctAnswerText) {
+          audioEngine.unlockAndResume().catch(() => {});
+          audioEngine.speakText(`Đáp án đúng: ${correctKey}. ${correctAnswerText}`).catch(() => {});
+        }
+        break;
+      case 'speak_explanation':
+        if (isFlipped && currentQuestion.explanation) {
+          audioEngine.unlockAndResume().catch(() => {});
+          audioEngine.speakText(`Giải thích: ${currentQuestion.explanation}`).catch(() => {});
+        }
+        break;
+      case 'stop_speak':
+        audioEngine.stopSpeaking();
+        break;
+    }
+  };
+
+  useEffect(() => {
+    if (!registerRemoteCommandHandler) return;
+    registerRemoteCommandHandler((cmd) => remoteHandlerRef.current(cmd));
+    return () => registerRemoteCommandHandler(null);
+  }, [registerRemoteCommandHandler]);
 
   if (initialTotal === 0) {
     return (

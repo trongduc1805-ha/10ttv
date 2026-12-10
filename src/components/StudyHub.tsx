@@ -88,21 +88,29 @@ export default function StudyHub({
       const subItems = group.subsections.map((subTitle) => {
         const subQuestions = questions.filter((q) => q.subsection === subTitle);
         const subSrs = computeSrsStats(subQuestions, srsRecords);
+        const subLearned = subSrs.total - subSrs.unlearned;
         return {
           title: subTitle,
           questions: subQuestions,
           total: subSrs.total,
+          learned: subLearned,
           mastered: subSrs.mastered,
           due: subSrs.due,
+          learnedPct: subSrs.total > 0 ? Math.round((subLearned / subSrs.total) * 100) : 0,
+          masteredPct: subSrs.total > 0 ? Math.round((subSrs.mastered / subSrs.total) * 100) : 0,
         };
       });
 
+      const parentLearned = parentSrs.total - parentSrs.unlearned;
       return {
         title: group.title,
         questions: parentQuestions,
         total: parentSrs.total,
+        learned: parentLearned,
         mastered: parentSrs.mastered,
         due: parentSrs.due,
+        learnedPct: parentSrs.total > 0 ? Math.round((parentLearned / parentSrs.total) * 100) : 0,
+        masteredPct: parentSrs.total > 0 ? Math.round((parentSrs.mastered / parentSrs.total) * 100) : 0,
         subItems,
       };
     });
@@ -288,7 +296,7 @@ export default function StudyHub({
 
       {/* Scope Header & Study Mode Toggle */}
       <div className="bg-white border-2 sm:border-[3px] border-ink p-4 sm:p-6 shadow-[4px_4px_0px_#141D26] flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-        <div className="min-w-0">
+        <div className="min-w-0 flex-1">
           <h2 className="heading-bauhaus text-xl sm:text-2xl lg:text-3xl text-ink leading-snug text-balance">
             {scopeTitle}
           </h2>
@@ -297,8 +305,35 @@ export default function StudyHub({
             {groupedSections.length > 0
               ? ` · ${groupedSections.length} mục lớn · ${totalSubsectionCount} tiểu mục`
               : ''}{' '}
-            · Tổng {stats.total} · Đã thuộc {stats.mastered} · Chưa học {stats.unlearned}
+            · Tổng {stats.total} · Đã học {stats.total - stats.unlearned} · Đã thuộc {stats.mastered}
           </p>
+          {stats.total > 0 && (() => {
+            const scopeLearned = stats.total - stats.unlearned;
+            const scopeLearnedPct = Math.round((scopeLearned / stats.total) * 100);
+            const scopeMasteredPct = Math.round((stats.mastered / stats.total) * 100);
+            return (
+              <div className="mt-2.5 max-w-md space-y-1">
+                <div className="h-2.5 w-full border-2 border-ink bg-canvas flex overflow-hidden">
+                  {scopeMasteredPct > 0 && (
+                    <div
+                      className="h-full bg-semantic-success"
+                      style={{ width: `${scopeMasteredPct}%` }}
+                    />
+                  )}
+                  {scopeLearnedPct > scopeMasteredPct && (
+                    <div
+                      className="h-full bg-primary"
+                      style={{ width: `${scopeLearnedPct - scopeMasteredPct}%` }}
+                    />
+                  )}
+                </div>
+                <div className="flex items-center justify-between text-[11px] font-bold text-slate tabular-nums">
+                  <span>Tiến độ chung: {scopeLearnedPct}% đã học</span>
+                  <span>{scopeMasteredPct}% đã thuộc (Mức 4)</span>
+                </div>
+              </div>
+            );
+          })()}
         </div>
 
         <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 shrink-0">
@@ -457,16 +492,39 @@ export default function StudyHub({
                 >
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
                     <div className="min-w-0 flex-1">
-                      <p className="text-sm sm:text-base font-black text-ink leading-snug">
-                        {group.title}
-                      </p>
+                      <div className="flex items-baseline justify-between gap-2">
+                        <p className="text-sm sm:text-base font-black text-ink leading-snug">
+                          {group.title}
+                        </p>
+                        {!parentDisabled && (
+                          <span className="text-xs font-black text-primary tabular-nums shrink-0">
+                            {group.learnedPct}%
+                          </span>
+                        )}
+                      </div>
                       <p className="text-xs font-semibold text-slate mt-0.5 tabular-nums">
                         {parentDisabled
                           ? 'Chưa có câu hỏi trong mục này'
-                          : `Đã thuộc ${group.mastered}/${group.total}${
+                          : `Đã học ${group.learned}/${group.total} · Đã thuộc ${group.mastered}/${group.total}${
                               group.due > 0 ? ` · Đến hạn ${group.due}` : ''
                             }`}
                       </p>
+                      {!parentDisabled && (
+                        <div className="mt-2 h-2 w-full border border-ink bg-canvas flex overflow-hidden">
+                          {group.masteredPct > 0 && (
+                            <div
+                              className="h-full bg-semantic-success"
+                              style={{ width: `${group.masteredPct}%` }}
+                            />
+                          )}
+                          {group.learnedPct > group.masteredPct && (
+                            <div
+                              className="h-full bg-primary"
+                              style={{ width: `${group.learnedPct - group.masteredPct}%` }}
+                            />
+                          )}
+                        </div>
+                      )}
                     </div>
 
                     <button
@@ -493,31 +551,57 @@ export default function StudyHub({
                             type="button"
                             disabled={subDisabled}
                             onClick={() => handleLaunchSection(sub.title, sub.questions)}
-                            className={`p-2.5 sm:p-3 border-2 border-ink text-left flex items-center justify-between gap-2.5 min-h-[64px] transition-all ${
+                            className={`p-2.5 sm:p-3 border-2 border-ink text-left flex flex-col justify-between gap-2 min-h-[78px] transition-all ${
                               subDisabled
                                 ? 'bg-surface-soft opacity-50 cursor-not-allowed'
                                 : 'bg-canvas hover:bg-white shadow-[2px_2px_0px_#141D26] hover:-translate-y-0.5 hover:shadow-[3px_3px_0px_#141D26] cursor-pointer'
                             }`}
                           >
-                            <div className="min-w-0 flex-1">
-                              <p className="text-xs sm:text-[13px] font-bold text-ink leading-snug line-clamp-2">
-                                {sub.title}
-                              </p>
-                              <p className="text-[11px] font-medium text-slate mt-1 tabular-nums">
-                                {subDisabled
-                                  ? 'Chưa có câu hỏi'
-                                  : `Đã thuộc ${sub.mastered}/${sub.total}${
-                                      sub.due > 0 ? ` · Đến hạn ${sub.due}` : ''
-                                    }`}
-                              </p>
+                            <div className="flex items-start justify-between gap-2.5 w-full">
+                              <div className="min-w-0 flex-1">
+                                <p className="text-xs sm:text-[13px] font-bold text-ink leading-snug line-clamp-2">
+                                  {sub.title}
+                                </p>
+                                <p className="text-[11px] font-medium text-slate mt-1 tabular-nums">
+                                  {subDisabled
+                                    ? 'Chưa có câu hỏi'
+                                    : `Đã học ${sub.learned}/${sub.total} · Thuộc ${sub.mastered}${
+                                        sub.due > 0 ? ` · Hạn ${sub.due}` : ''
+                                      }`}
+                                </p>
+                              </div>
+                              <div className="shrink-0 flex flex-col items-end gap-0.5">
+                                <span
+                                  className={`min-w-[40px] px-2 py-0.5 border-2 border-ink text-xs sm:text-sm font-black text-center tabular-nums ${
+                                    subDisabled ? 'bg-white text-slate' : 'bg-white text-ink'
+                                  }`}
+                                >
+                                  {sub.total}
+                                </span>
+                                {!subDisabled && (
+                                  <span className="text-[10px] font-black text-primary tabular-nums">
+                                    {sub.learnedPct}%
+                                  </span>
+                                )}
+                              </div>
                             </div>
-                            <span
-                              className={`shrink-0 min-w-[40px] px-2 py-1 border-2 border-ink text-xs sm:text-sm font-black text-center tabular-nums ${
-                                subDisabled ? 'bg-white text-slate' : 'bg-white text-ink'
-                              }`}
-                            >
-                              {sub.total}
-                            </span>
+
+                            {!subDisabled && (
+                              <div className="w-full h-1.5 border border-ink/60 bg-white flex overflow-hidden">
+                                {sub.masteredPct > 0 && (
+                                  <div
+                                    className="h-full bg-semantic-success"
+                                    style={{ width: `${sub.masteredPct}%` }}
+                                  />
+                                )}
+                                {sub.learnedPct > sub.masteredPct && (
+                                  <div
+                                    className="h-full bg-primary"
+                                    style={{ width: `${sub.learnedPct - sub.masteredPct}%` }}
+                                  />
+                                )}
+                              </div>
+                            )}
                           </button>
                         );
                       })}

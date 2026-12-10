@@ -3,7 +3,8 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React, { useState, useEffect, useMemo, useRef } from 'react';
+import React, { useState, useEffect, useMemo, useRef, useCallback } from 'react';
+import { Smartphone } from 'lucide-react';
 import ChapterList from './components/ChapterList';
 import Quiz from './components/Quiz';
 import FlashcardSession from './components/FlashcardSession';
@@ -11,6 +12,8 @@ import ExamBuilderModal from './components/ExamBuilderModal';
 import ScheduleSettingsModal from './components/ScheduleSettingsModal';
 import StudyHub from './components/StudyHub';
 import PdfViewerModal from './components/PdfViewerModal';
+import RemotePairingModal from './components/RemotePairingModal';
+import PhoneRemoteView from './components/PhoneRemoteView';
 import { PWAInstallButton, OfflineIndicator } from './components/PWAInstallButton';
 import {
   Chapter,
@@ -30,6 +33,15 @@ import {
   loadSrsRecords,
   saveScheduleConfig,
 } from './utils/srsStorage';
+import {
+  getOrCreateHostRoomCode,
+  getRemoteCodeFromUrl,
+  regenerateHostRoomCode,
+  RemoteCommand,
+  RemotePresence,
+  RemoteSocketClient,
+  RemoteStatePayload,
+} from './utils/remoteBridge';
 
 export default function App() {
   const [chapters, setChapters] = useState<Chapter[]>([]);
@@ -46,15 +58,59 @@ export default function App() {
     loadSavedSession()
   );
 
+  const [remoteModeRoomId, setRemoteModeRoomId] = useState<string | null>(() =>
+    getRemoteCodeFromUrl()
+  );
+  const [hostRoomId, setHostRoomId] = useState<string>(() => getOrCreateHostRoomCode());
+  const [remotePresence, setRemotePresence] = useState<RemotePresence>({
+    roomId: hostRoomId,
+    hostCount: 0,
+    remoteCount: 0,
+    connected: false,
+  });
+  const [isRemoteModalOpen, setIsRemoteModalOpen] = useState(false);
+
   const [isExamModalOpen, setIsExamModalOpen] = useState(false);
   const [isScheduleModalOpen, setIsScheduleModalOpen] = useState(false);
   const [pdfModalChapter, setPdfModalChapter] = useState<number | null>(null);
 
   const mainScrollRef = useRef<HTMLDivElement>(null);
+  const hostSocketRef = useRef<RemoteSocketClient | null>(null);
+  const remoteCommandHandlerRef = useRef<((cmd: RemoteCommand) => void) | null>(null);
 
   useEffect(() => {
     setChapters(loadChapters());
   }, []);
+
+  useEffect(() => {
+    if (remoteModeRoomId) return;
+    const client = new RemoteSocketClient({
+      roomId: hostRoomId,
+      role: 'host',
+      onPresence: setRemotePresence,
+      onCommand: (cmd) => {
+        remoteCommandHandlerRef.current?.(cmd);
+      },
+    });
+    hostSocketRef.current = client;
+    client.connect();
+
+    return () => {
+      client.destroy();
+      hostSocketRef.current = null;
+    };
+  }, [remoteModeRoomId, hostRoomId]);
+
+  const handleRemoteStateChange = useCallback((state: RemoteStatePayload) => {
+    hostSocketRef.current?.sendHostState(state);
+  }, []);
+
+  const registerRemoteCommandHandler = useCallback(
+    (handler: ((cmd: RemoteCommand) => void) | null) => {
+      remoteCommandHandlerRef.current = handler;
+    },
+    []
+  );
 
   const refreshSavedSession = () => {
     setSavedSession(loadSavedSession());
@@ -147,6 +203,47 @@ export default function App() {
     ? `Ôn tập riêng Chương ${selectedScopeChapter.chapter}`
     : `Tổng hợp ${chapters.length} chương`;
 
+  useEffect(() => {
+    if (remoteModeRoomId || activeSession) return;
+    handleRemoteStateChange({
+      mode: 'idle',
+      sessionTitle: currentScopeTitle,
+      questionIndex: 0,
+      totalQuestions: currentScopeQuestions.length,
+      questionText: '',
+      options: {},
+      selectedOption: null,
+      correctAnswer: null,
+      isCorrect: null,
+      updatedAt: Date.now(),
+    });
+  }, [remoteModeRoomId, activeSession, currentScopeTitle, currentScopeQuestions.length, handleRemoteStateChange]);
+
+  const handleExitRemote = () => {
+    const url = new URL(window.location.href);
+    url.searchParams.delete('remote');
+    window.history.replaceState({}, '', url.toString());
+    setRemoteModeRoomId(null);
+  };
+
+  const handleSwitchToRemote = (targetRoomId: string) => {
+    setIsRemoteModalOpen(false);
+    const url = new URL(window.location.href);
+    url.searchParams.set('remote', targetRoomId);
+    window.history.replaceState({}, '', url.toString());
+    setRemoteModeRoomId(targetRoomId);
+  };
+
+  const handleRegenerateRemoteCode = () => {
+    const nextCode = regenerateHostRoomCode();
+    setHostRoomId(nextCode);
+    hostSocketRef.current?.updateRoom(nextCode);
+  };
+
+  if (remoteModeRoomId) {
+    return <PhoneRemoteView roomId={remoteModeRoomId} onExitRemote={handleExitRemote} />;
+  }
+
   const headerTitle = activeSession
     ? activeSession.mode === 'exam'
       ? 'ĐỀ THI TÙY CHỈNH'
@@ -183,6 +280,18 @@ export default function App() {
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={() => setIsRemoteModalOpen(true)}
+            className={`border-2 border-ink px-2.5 sm:px-3 min-h-[40px] text-xs font-black uppercase tracking-wider flex items-center gap-1.5 transition-colors shadow-[2px_2px_0px_#141D26] cursor-pointer whitespace-nowrap shrink-0 ${
+              remotePresence.remoteCount > 0
+                ? 'bg-semantic-success text-white'
+                : 'bg-primary-yellow/35 text-ink hover:bg-primary hover:text-white'
+            }`}
+          >
+            <Smartphone className="w-4 h-4 shrink-0" strokeWidth={2.5} />
+            <span>Remote{remotePresence.remoteCount > 0 ? ` (${remotePresence.remoteCount})` : ''}</span>
+          </button>
           <button
             type="button"
             onClick={() => setIsScheduleModalOpen(true)}
@@ -230,6 +339,7 @@ export default function App() {
                 chapters={chapters}
                 onSelectChapter={(ch) => handleSelectChapterScope(ch)}
                 selectedChapter={selectedScopeChapter}
+                srsRecords={srsRecords}
               />
             </div>
           </aside>
@@ -253,6 +363,8 @@ export default function App() {
                     srsRecords={srsRecords}
                     scheduleConfig={scheduleConfig}
                     onSrsUpdated={setSrsRecords}
+                    onRemoteStateChange={handleRemoteStateChange}
+                    registerRemoteCommandHandler={registerRemoteCommandHandler}
                     onBack={handleBackFromSession}
                   />
                 </React.Fragment>
@@ -267,6 +379,8 @@ export default function App() {
                     srsRecords={srsRecords}
                     scheduleConfig={scheduleConfig}
                     onSrsUpdated={setSrsRecords}
+                    onRemoteStateChange={handleRemoteStateChange}
+                    registerRemoteCommandHandler={registerRemoteCommandHandler}
                     onBack={handleBackFromSession}
                   />
                 </React.Fragment>
@@ -343,6 +457,7 @@ export default function App() {
                   chapters={chapters}
                   onSelectChapter={(ch) => handleSelectChapterScope(ch)}
                   selectedChapter={selectedScopeChapter}
+                  srsRecords={srsRecords}
                 />
               </div>
             </div>
@@ -363,6 +478,15 @@ export default function App() {
         config={scheduleConfig}
         onSave={handleSaveSchedule}
         onClose={() => setIsScheduleModalOpen(false)}
+      />
+
+      <RemotePairingModal
+        isOpen={isRemoteModalOpen}
+        roomId={hostRoomId}
+        presence={remotePresence}
+        onRegenerateCode={handleRegenerateRemoteCode}
+        onSwitchToRemote={handleSwitchToRemote}
+        onClose={() => setIsRemoteModalOpen(false)}
       />
 
       <PdfViewerModal

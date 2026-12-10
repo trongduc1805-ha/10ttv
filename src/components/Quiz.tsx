@@ -14,6 +14,7 @@ import { ContentRenderer } from './ContentRenderer';
 import AudioControlsBar from './AudioControlsBar';
 import { audioEngine, AudioStateSnapshot } from '../utils/audioEngine';
 import { useLongPressSpeak } from '../utils/useLongPressSpeak';
+import { RemoteCommand, RemoteStatePayload } from '../utils/remoteBridge';
 import {
   clearSavedSession,
   computeNextIntervalMinutes,
@@ -32,6 +33,8 @@ interface Props {
   srsRecords: Record<string, QuestionSrsRecord>;
   scheduleConfig: SrsScheduleConfig;
   onSrsUpdated: (next: Record<string, QuestionSrsRecord>) => void;
+  onRemoteStateChange?: (state: RemoteStatePayload) => void;
+  registerRemoteCommandHandler?: (handler: ((cmd: RemoteCommand) => void) | null) => void;
   onBack: () => void;
 }
 
@@ -178,6 +181,8 @@ export default function Quiz({
   srsRecords,
   scheduleConfig,
   onSrsUpdated,
+  onRemoteStateChange,
+  registerRemoteCommandHandler,
   onBack,
 }: Props) {
   const isExamMode = chapter.chapter === 999;
@@ -568,6 +573,149 @@ export default function Quiz({
     audioEngine.unlockSync();
     audioEngine.speakText(mainQuestion).catch(() => {});
   };
+
+  // Sync live Quiz / Exam state to any paired Phone Remote
+  useEffect(() => {
+    if (!onRemoteStateChange) return;
+    if (!currentQuestion) {
+      onRemoteStateChange({
+        mode: isExamMode ? 'exam' : 'quiz',
+        sessionTitle: chapter.chapter_title || `Chương ${chapter.chapter}`,
+        questionIndex: isExamMode ? currentExamIndex : completedCount,
+        totalQuestions,
+        questionText: '',
+        options: {},
+        selectedOption: null,
+        correctAnswer: null,
+        isCorrect: null,
+        isFinished: totalQuestions > 0 && (isExamMode ? examSubmitted : queue.length === 0),
+        isSpeaking: audioState.isSpeaking,
+        updatedAt: Date.now(),
+      });
+      return;
+    }
+
+    const prevRecord = srsRecords[currentQuestion.uid];
+    const m1 = computeNextIntervalMinutes(prevRecord, 1, false, scheduleConfig);
+    const m2 = computeNextIntervalMinutes(prevRecord, 2, false, scheduleConfig);
+    const m3 = computeNextIntervalMinutes(prevRecord, 3, true, scheduleConfig);
+    const m4 = computeNextIntervalMinutes(prevRecord, 4, true, scheduleConfig);
+
+    onRemoteStateChange({
+      mode: isExamMode ? 'exam' : 'quiz',
+      sessionTitle: chapter.chapter_title || `Chương ${chapter.chapter}`,
+      questionIndex: isExamMode ? currentExamIndex : Math.min(completedCount, Math.max(totalQuestions - 1, 0)),
+      totalQuestions,
+      questionId: currentQuestion.id,
+      questionUid: currentQuestion.uid,
+      subsection: currentQuestion.subsection || currentQuestion.knowledge_area,
+      questionText: mainQuestion,
+      options: currentQuestion.options || {},
+      selectedOption,
+      correctAnswer: currentQuestion.correct_answer || null,
+      isCorrect: isExamMode ? null : isCorrect,
+      explanation: currentQuestion.explanation,
+      isFinished: false,
+      isSpeaking: audioState.isSpeaking,
+      srsIntervals: {
+        1: formatMinutesLabel(m1),
+        2: formatMinutesLabel(m2),
+        3: formatMinutesLabel(m3),
+        4: formatMinutesLabel(m4),
+      },
+      updatedAt: Date.now(),
+    });
+  }, [
+    onRemoteStateChange,
+    currentQuestion,
+    mainQuestion,
+    selectedOption,
+    isCorrect,
+    isExamMode,
+    examSubmitted,
+    currentExamIndex,
+    completedCount,
+    totalQuestions,
+    queue.length,
+    chapter.chapter,
+    chapter.chapter_title,
+    audioState.isSpeaking,
+    srsRecords,
+    scheduleConfig,
+  ]);
+
+  // Execute incoming commands from paired Phone Remote using latest state refs
+  const remoteHandlerRef = useRef<(cmd: RemoteCommand) => void>(() => {});
+  remoteHandlerRef.current = (cmd: RemoteCommand) => {
+    if (!currentQuestion) return;
+    switch (cmd.action) {
+      case 'select_option':
+        if (currentQuestion.options?.[cmd.optionKey]) {
+          handleSelectOption(cmd.optionKey);
+        }
+        break;
+      case 'rate_srs':
+        if (!isExamMode && selectedOption && isCorrect !== null) {
+          handleRateSrs(cmd.level);
+        }
+        break;
+      case 'next_question':
+        if (isExamMode) jumpToExamQuestion(currentExamIndex + 1);
+        break;
+      case 'prev_question':
+        if (isExamMode) jumpToExamQuestion(currentExamIndex - 1);
+        break;
+      case 'jump_question':
+        if (isExamMode) jumpToExamQuestion(cmd.index);
+        break;
+      case 'submit_exam':
+        if (isExamMode && !examSubmitted) finishExam();
+        break;
+      case 'speak_question':
+        audioEngine.unlockAndResume().catch(() => {});
+        audioEngine.speakText(mainQuestion).catch(() => {});
+        break;
+      case 'speak_option': {
+        const text = currentQuestion.options?.[cmd.optionKey];
+        if (text) {
+          audioEngine.unlockAndResume().catch(() => {});
+          audioEngine.speakText(`${cmd.optionKey}. ${text}`).catch(() => {});
+        }
+        break;
+      }
+      case 'speak_answer': {
+        const cKey = currentQuestion.correct_answer?.trim().toUpperCase() || '';
+        const cText = currentQuestion.options?.[cKey];
+        const revealed = !isExamMode && Boolean(practiceSelectedOption);
+        const payload =
+          revealed && cText
+            ? `Đáp án đúng: ${cKey}. ${cText}`
+            : Object.entries(currentQuestion.options || {})
+                .map(([k, v]) => `${k}. ${v}`)
+                .join('. ');
+        if (payload.trim()) {
+          audioEngine.unlockAndResume().catch(() => {});
+          audioEngine.speakText(payload).catch(() => {});
+        }
+        break;
+      }
+      case 'speak_explanation':
+        if (currentQuestion.explanation && (!isExamMode && Boolean(practiceSelectedOption))) {
+          audioEngine.unlockAndResume().catch(() => {});
+          audioEngine.speakText(`Giải thích: ${currentQuestion.explanation}`).catch(() => {});
+        }
+        break;
+      case 'stop_speak':
+        audioEngine.stopSpeaking();
+        break;
+    }
+  };
+
+  useEffect(() => {
+    if (!registerRemoteCommandHandler) return;
+    registerRemoteCommandHandler((cmd) => remoteHandlerRef.current(cmd));
+    return () => registerRemoteCommandHandler(null);
+  }, [registerRemoteCommandHandler]);
 
   // Keyboard Navigation + Long-press 1,2,3,4 (~0.4s) to read answer option aloud
   useEffect(() => {
