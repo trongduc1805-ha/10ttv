@@ -24,7 +24,15 @@ export default function RemotePairingModal({
   const [copied, setCopied] = useState(false);
   const [manualCode, setManualCode] = useState('');
 
-  const joinUrl = buildRemoteJoinUrl(roomId);
+  const joinUrl = buildRemoteJoinUrl(roomId, presence.transport);
+  const transportLabel =
+    presence.transport === 'cloud-mqtt'
+      ? 'Cloud Relay (Vercel / Internet)'
+      : presence.transport === 'cloud-https'
+        ? 'Port 443 Dự phòng'
+        : presence.transport === 'local-ws'
+          ? 'Máy chủ trực tiếp'
+          : 'Đang dò kết nối';
 
   useEffect(() => {
     if (!isOpen) return;
@@ -80,7 +88,7 @@ export default function RemotePairingModal({
                 BIẾN ĐIỆN THOẠI THÀNH REMOTE
               </h3>
               <p className="text-xs font-medium text-slate mt-0.5">
-                Chọn A/B/C/D, đọc đáp án, giải thích &amp; chọn mức SRS từ điện thoại
+                Hiển thị 4 nút A / B / C / D to, đọc đáp án &amp; chọn mức SRS từ điện thoại
               </p>
             </div>
           </div>
@@ -100,17 +108,22 @@ export default function RemotePairingModal({
             presence.remoteCount > 0 ? 'bg-semantic-success/15' : 'bg-primary-yellow/20'
           }`}
         >
-          <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-ink">
-            <Wifi className="w-4 h-4 shrink-0" strokeWidth={2.5} />
-            <span>
-              {!presence.connected
-                ? 'Đang kết nối máy chủ đồng bộ...'
-                : presence.remoteCount > 0
-                  ? `Đã ghép nối ${presence.remoteCount} điện thoại điều khiển`
-                  : 'Đang chờ điện thoại quét mã QR hoặc nhập mã phòng'}
-            </span>
+          <div className="min-w-0">
+            <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-ink">
+              <Wifi className="w-4 h-4 shrink-0" strokeWidth={2.5} />
+              <span>
+                {!presence.connected
+                  ? 'Đang kết nối kênh đồng bộ...'
+                  : presence.remoteCount > 0
+                    ? `Đã ghép nối ${presence.remoteCount} điện thoại điều khiển`
+                    : 'Sẵn sàng · Quét mã QR hoặc nhập mã phòng'}
+              </span>
+            </div>
+            <p className="text-[11px] font-bold text-slate mt-0.5 pl-6">
+              Kênh: {transportLabel}
+            </p>
           </div>
-          <span className="border-2 border-ink bg-white px-2 py-0.5 text-xs font-black tabular-nums">
+          <span className="border-2 border-ink bg-white px-2 py-0.5 text-xs font-black tabular-nums shrink-0">
             {presence.remoteCount}
           </span>
         </div>
@@ -168,7 +181,7 @@ export default function RemotePairingModal({
                 )}
               </button>
               <p className="text-[11px] font-medium text-slate leading-relaxed">
-                Cắm cáp USB bật <strong>Chia sẻ mạng USB</strong> hoặc dùng chung Wi-Fi/4G, sau đó quét mã QR bằng camera điện thoại để mở tay cầm điều khiển.
+                Tự động đồng bộ qua Cloud Relay trên Vercel &amp; Wi-Fi quán cafe. Nếu Wi-Fi chặn cổng, bạn vẫn có thể bật <strong>4G</strong> trên điện thoại hoặc cắm cáp bật <strong>Chia sẻ mạng USB</strong>.
               </p>
             </div>
           </div>
